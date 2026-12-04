@@ -88,6 +88,23 @@ powershell -ExecutionPolicy Bypass -File tools\update.ps1
 
 跑完看 `leftover.json` 里**新出现**的英文（脚本会打印总数变化），把新的那几条告诉我，我补译文后你再 `git push`。
 
+## 当前部署形态（已验证可用，2026-12-05）
+
+| 环节 | 值 |
+|---|---|
+| 插件源（卫月里填这个） | `https://raw.githubusercontent.com/qingsong-77/AutoRetainer-zh/main/repo/pluginmaster.json` |
+| 插件包下载 | `https://github.com/qingsong-77/AutoRetainer-zh/releases/download/zh/AutoRetainer.zip`（固定标签 `zh`，永远可下载） |
+| 编译用开发库 | 仓库内 `dalamud-dev/`（来自 `%APPDATA%\XIVLauncherCN\addon\Hooks\dev`） |
+| 安装方式 | 卫月 `/xlplugins` → 检查更新 → 安装（**不要**同时订阅官方 puni 源，同名冲突） |
+
+踩过的三个坑，别重复踩：
+
+1. **不能用国际服 `latest.zip` 编** —— 它是 API 16，卫月是 API 15，会报
+   `MissingMethodException: IPluginLog.set_MinimumLogLevel`。必须用 `dalamud-dev/`。
+2. **不能用 GitHub Pages 托管下载** —— Pages 没开就是 404（`DownloadPluginAsync` 报错）。用 Release 固定链接。
+3. **zip 内 manifest 必须带 `AssemblyVersion`** —— 否则卫月报
+   `Distributed plugin version does not match repo version, distributed: (空)`。
+
 ## 场景 4：上游改了 `Lang.cs`
 
 `overrides/AutoRetainer/Lang.cs` 是**整文件覆盖**。上游如果改了 `Lang.cs`，直接再 apply 会把上游的新逻辑冲掉。正确做法：
