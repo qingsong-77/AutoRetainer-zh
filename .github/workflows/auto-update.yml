@@ -70,10 +70,20 @@ jobs:
           "changed=true" | Out-File $env:GITHUB_OUTPUT -Append
           "version=$ver" | Out-File $env:GITHUB_OUTPUT -Append
 
-      # ---------- 2. 下载 Dalamud 开发库 ----------
-      - name: 下载 Dalamud 开发库
+      # ---------- 2. 准备 Dalamud 开发库 ----------
+      - name: 准备 Dalamud 开发库
         shell: pwsh
         run: |
+          # 优先用仓库内的卫月（XIVLauncherCN）开发库，保证与客户端完全一致
+          $local = Join-Path $env:GITHUB_WORKSPACE "dalamud-dev"
+          if (Test-Path (Join-Path $local "Dalamud.dll")) {
+            Write-Host "使用仓库内的卫月开发库：dalamud-dev\"
+            Get-ChildItem $local -Filter *.dll | Select-Object -First 5 -ExpandProperty Name
+            "DALAMUD_HOME=$local" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+            exit 0
+          }
+
+          Write-Host "仓库内没有 dalamud-dev\，回退到国际服最新开发库（可能与国服不兼容）" -ForegroundColor Yellow
           $dl  = Join-Path $env:RUNNER_TEMP "dalamud.zip"
           $tmp = Join-Path $env:RUNNER_TEMP "dalamud-extract"
           Invoke-WebRequest -Uri "https://goatcorp.github.io/dalamud-distrib/latest.zip" -OutFile $dl -UseBasicParsing
