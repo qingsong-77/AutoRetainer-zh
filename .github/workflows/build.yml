@@ -28,10 +28,42 @@ jobs:
       - name: 下载 Dalamud 开发库
         shell: pwsh
         run: |
-          New-Item -ItemType Directory -Force "$env:DALAMUD_HOME" | Out-Null
-          Invoke-WebRequest -Uri "https://goatcorp.github.io/dalamud-distrib/latest.zip" -OutFile "$env:RUNNER_TEMP\dalamud.zip"
-          Expand-Archive -Path "$env:RUNNER_TEMP\dalamud.zip" -DestinationPath "$env:DALAMUD_HOME" -Force
-          Get-ChildItem "$env:DALAMUD_HOME" -Filter *.dll | Select-Object -First 5 -ExpandProperty Name
+          $dl = Join-Path $env:RUNNER_TEMP "dalamud.zip"
+          $tmp = Join-Path $env:RUNNER_TEMP "dalamud-extract"
+          $urls = @(
+            "https://goatcorp.github.io/dalamud-distrib/latest.zip",
+            "https://github.com/goatcorp/dalamud-distrib/raw/main/latest.zip"
+          )
+          foreach ($u in $urls) {
+            try {
+              Invoke-WebRequest -Uri $u -OutFile $dl -UseBasicParsing
+              if ((Get-Item $dl).Length -gt 1000000) { Write-Host "下载成功: $u"; break }
+              Write-Host "文件过小，换下一个源: $u"
+            } catch { Write-Host "下载失败（继续尝试下一个）: $u -> $_" }
+          }
+          if (-not (Test-Path $dl)) { throw "Dalamud 开发库下载失败" }
+
+          Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
+          Expand-Archive -Path $dl -DestinationPath $tmp -Force
+
+          # 关键：不假设 zip 是平铺的，递归找 Dalamud.dll 所在的目录
+          $dalamud = Get-ChildItem -Path $tmp -Recurse -Filter "Dalamud.dll" | Select-Object -First 1
+          if (-not $dalamud) {
+            Write-Host "解压后的目录结构（前 40 项）："
+            Get-ChildItem -Path $tmp -Recurse | Select-Object -First 40 -ExpandProperty FullName
+            throw "解压后找不到 Dalamud.dll，zip 结构可能变了"
+          }
+          $dev = $dalamud.Directory.FullName
+          Write-Host "Dalamud 开发库目录: $dev"
+          $dlls = Get-ChildItem -Path $dev -Filter *.dll
+          Write-Host "该目录下 dll 数量: $($dlls.Count)"
+          foreach ($need in @("Dalamud.dll","Dalamud.Bindings.ImGui.dll","Lumina.dll","FFXIVClientStructs.dll","InteropGenerator.Runtime.dll")) {
+            $ok = Test-Path (Join-Path $dev $need)
+            Write-Host ("  {0} {1}" -f $(if ($ok) { "[OK]" } else { "[缺]" }), $need)
+          }
+          if (-not (Test-Path (Join-Path $dev "Dalamud.dll"))) { throw "开发库缺 Dalamud.dll" }
+
+          "DALAMUD_HOME=$dev" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
       - name: 拉取上游源码（含子模块）
         shell: pwsh
@@ -60,8 +92,18 @@ jobs:
       - name: 编译
         shell: pwsh
         run: |
-          dotnet build upstream/AutoRetainer/AutoRetainer.csproj -c Release
-          if ($LASTEXITCODE -ne 0) { throw "编译失败" }
+          Write-Host "DALAMUD_HOME = $env:DALAMUD_HOME"
+          Write-Host "Dalamud.dll 存在: $(Test-Path (Join-Path $env:DALAMUD_HOME 'Dalamud.dll'))"
+          dotnet --version
+          # 用全局属性显式指定开发库路径：global property 优先于 csproj 里的 PropertyGroup，
+          # 避免 $(appdata) / $(CI) 条件判断在 runner 上取到错误路径。
+          # 结尾用正斜杠：MSBuild 在 Windows 上也认，且不会被 PowerShell 的原生参数转义吃掉。
+          $lib = $env:DALAMUD_HOME.TrimEnd('\', '/') + '/'
+          dotnet build upstream/AutoRetainer/AutoRetainer.csproj -c Release -p:DalamudLibPath="$lib"
+          if ($LASTEXITCODE -ne 0) {
+            Write-Host "::error::编译失败，请查看上面的 error CS 行"
+            throw "编译失败"
+          }
 
       - name: 收集产物
         shell: pwsh
