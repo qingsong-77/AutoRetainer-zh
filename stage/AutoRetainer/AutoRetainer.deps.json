@@ -1,0 +1,258 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AutoRetainer/4.6.2.25": {
+        "dependencies": {
+          "AutoRetainerAPI": "4.6.2.25",
+          "CsvHelper": "33.1.0",
+          "ECommons": "4.6.2.25",
+          "ECommons.IPC": "4.6.2.25",
+          "MemoryPack": "1.21.4",
+          "NightmareUI": "4.6.2.25",
+          "NightmareUI.OtterGuiWrapper": "4.6.2.25",
+          "NotificationMasterAPI": "1.0.0.1",
+          "OtterGui": "4.6.2.25",
+          "PunishLib": "4.6.2.25"
+        },
+        "runtime": {
+          "AutoRetainer.dll": {}
+        }
+      },
+      "CsvHelper/33.1.0": {
+        "runtime": {
+          "lib/net9.0/CsvHelper.dll": {
+            "assemblyVersion": "33.0.0.0",
+            "fileVersion": "33.1.0.26",
+            "localPath": "CsvHelper.dll"
+          }
+        }
+      },
+      "JetBrains.Annotations/2024.3.0": {
+        "runtime": {
+          "lib/netstandard2.0/JetBrains.Annotations.dll": {
+            "assemblyVersion": "4242.42.42.42",
+            "fileVersion": "2024.3.0.0",
+            "localPath": "JetBrains.Annotations.dll"
+          }
+        }
+      },
+      "MemoryPack/1.21.4": {
+        "dependencies": {
+          "MemoryPack.Core": "1.21.4"
+        }
+      },
+      "MemoryPack.Core/1.21.4": {
+        "runtime": {
+          "lib/net8.0/MemoryPack.Core.dll": {
+            "assemblyVersion": "1.21.4.0",
+            "fileVersion": "1.21.4.0",
+            "localPath": "MemoryPack.Core.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/9.0.2": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.2"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.225.6610",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.2": {
+        "runtime": {
+          "lib/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.225.6610",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+          }
+        }
+      },
+      "NotificationMasterAPI/1.0.0.1": {
+        "runtime": {
+          "lib/net8.0-windows7.0/NotificationMasterAPI.dll": {
+            "assemblyVersion": "1.0.0.1",
+            "fileVersion": "1.0.0.1",
+            "localPath": "NotificationMasterAPI.dll"
+          }
+        }
+      },
+      "AutoRetainerAPI/4.6.2.25": {
+        "dependencies": {
+          "ECommons": "4.6.2.25"
+        },
+        "runtime": {
+          "AutoRetainerAPI.dll": {
+            "assemblyVersion": "1.0.0.4",
+            "fileVersion": "1.0.0.4"
+          }
+        }
+      },
+      "ECommons/4.6.2.25": {
+        "runtime": {
+          "ECommons.dll": {
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
+          }
+        }
+      },
+      "ECommons.IPC/4.6.2.25": {
+        "dependencies": {
+          "ECommons": "4.6.2.25"
+        },
+        "runtime": {
+          "ECommons.IPC.dll": {
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
+          }
+        }
+      },
+      "NightmareUI/4.6.2.25": {
+        "dependencies": {
+          "ECommons": "4.6.2.25"
+        },
+        "runtime": {
+          "NightmareUI.dll": {
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
+          }
+        }
+      },
+      "NightmareUI.OtterGuiWrapper/4.6.2.25": {
+        "dependencies": {
+          "ECommons": "4.6.2.25",
+          "NightmareUI": "4.6.2.25",
+          "OtterGui": "4.6.2.25"
+        },
+        "runtime": {
+          "NightmareUI.OtterGuiWrapper.dll": {
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
+          }
+        }
+      },
+      "OtterGui/4.6.2.25": {
+        "dependencies": {
+          "JetBrains.Annotations": "2024.3.0",
+          "Microsoft.Extensions.DependencyInjection": "9.0.2"
+        },
+        "runtime": {
+          "OtterGui.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PunishLib/4.6.2.25": {
+        "dependencies": {
+          "ECommons": "4.6.2.25"
+        },
+        "runtime": {
+          "PunishLib.dll": {
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AutoRetainer/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CsvHelper/33.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kqfTOZGrn7NarNeXgjh86JcpTHUoeQDMB8t9NVa/ZtlSYiV1rxfRnQ49WaJsob4AiGrbK0XDzpyKkBwai4F8eg==",
+      "path": "csvhelper/33.1.0",
+      "hashPath": "csvhelper.33.1.0.nupkg.sha512"
+    },
+    "JetBrains.Annotations/2024.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ox5pkeLQXjvJdyAB4b2sBYAlqZGLh3PjSnP1bQNVx72ONuTJ9+34/+Rq91Fc0dG29XG9RgZur9+NcP4riihTug==",
+      "path": "jetbrains.annotations/2024.3.0",
+      "hashPath": "jetbrains.annotations.2024.3.0.nupkg.sha512"
+    },
+    "MemoryPack/1.21.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wy3JTBNBsO8LfQcBvvYsWr3lm2Oakolrfu0UQ3oSJSEiD+7ye0GUhYTaXuYYBowqsXBXWD9gf2218ae0JRiYVQ==",
+      "path": "memorypack/1.21.4",
+      "hashPath": "memorypack.1.21.4.nupkg.sha512"
+    },
+    "MemoryPack.Core/1.21.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6RszGorZ0ejNmp37ZcboPBMvvPCuNW2jlrdQfcs/lMzE5b3pmPF6hsm/laDc34hRlbAST1ZxaX/DvYu2DF5sBQ==",
+      "path": "memorypack.core/1.21.4",
+      "hashPath": "memorypack.core.1.21.4.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/9.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZffbJrskOZ40JTzcTyKwFHS5eACSWp2bUQBBApIgGV+es8RaTD4OxUG7XxFr3RIPLXtYQ1jQzF2DjKB5fZn7Qg==",
+      "path": "microsoft.extensions.dependencyinjection/9.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.9.0.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MNe7GSTBf3jQx5vYrXF0NZvn6l7hUKF6J54ENfAgCO8y6xjN1XUmKKWG464LP2ye6QqDiA1dkaWEZBYnhoZzjg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.2.nupkg.sha512"
+    },
+    "NotificationMasterAPI/1.0.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ta+lQtxQzHkqPC3doDn3ud8MvtwNnTgTIeXqfqu92G4lAy+/UJZ6iEefFH4MRZmX8Z99nUmUJZ4zcRvVMABzjQ==",
+      "path": "notificationmasterapi/1.0.0.1",
+      "hashPath": "notificationmasterapi.1.0.0.1.nupkg.sha512"
+    },
+    "AutoRetainerAPI/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ECommons/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ECommons.IPC/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NightmareUI/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NightmareUI.OtterGuiWrapper/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OtterGui/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PunishLib/4.6.2.25": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
