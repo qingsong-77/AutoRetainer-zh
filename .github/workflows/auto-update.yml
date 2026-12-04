@@ -1,0 +1,199 @@
+# 自动：每天检查上游 → 同步源码 → 重放汉化 → 编译 → 发布 Release → 更新插件源 JSON
+#
+# 然后你在卫月的「自定义插件仓库」里填：
+#   https://raw.githubusercontent.com/qingsong-77/AutoRetainer-zh/main/repo/pluginmaster.json
+#
+# 手动跑：Actions → Auto Update & Publish → Run workflow
+name: Auto Update & Publish
+
+on:
+  schedule:
+    # UTC 18:00 = 北京时间 02:00，每天一次
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: windows-latest
+    env:
+      DALAMUD_HOME: ${{ github.workspace }}/dalamud-dev
+      REPO_SLUG: ${{ github.repository }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # ---------- 1. 同步上游 + 重放汉化 ----------
+      - name: 同步上游并重放汉化
+        shell: pwsh
+        run: |
+          powershell -ExecutionPolicy Bypass -File tools\update.ps1
+          if ($LASTEXITCODE -ne 0) { throw "update.ps1 失败" }
+          Write-Host "--- 变更文件数 ---"
+          (git status --porcelain | Measure-Object).Count
+
+      - name: 有新变化则提交回本仓库
+        id: commit
+        shell: pwsh
+        run: |
+          git config user.name  "auto-updater"
+          git config user.email "auto-updater@users.noreply.github.com"
+          $changed = (git status --porcelain | Measure-Object).Count
+          if ($changed -eq 0) {
+            Write-Host "上游无变化，跳过提交"
+            "changed=false" | Out-File $env:GITHUB_OUTPUT -Append
+            exit 0
+          }
+          $ver = (Get-Content tools\baseline.json -Raw | ConvertFrom-Json).version
+          git add -A
+          git commit -m "自动同步上游 $ver"
+          git push
+          "changed=true" | Out-File $env:GITHUB_OUTPUT -Append
+          "version=$ver" | Out-File $env:GITHUB_OUTPUT -Append
+
+      # ---------- 2. 下载 Dalamud 开发库 ----------
+      - name: 下载 Dalamud 开发库
+        shell: pwsh
+        run: |
+          $dl  = Join-Path $env:RUNNER_TEMP "dalamud.zip"
+          $tmp = Join-Path $env:RUNNER_TEMP "dalamud-extract"
+          Invoke-WebRequest -Uri "https://goatcorp.github.io/dalamud-distrib/latest.zip" -OutFile $dl -UseBasicParsing
+          Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
+          Expand-Archive -Path $dl -DestinationPath $tmp -Force
+          $d = Get-ChildItem -Path $tmp -Recurse -Filter "Dalamud.dll" | Select-Object -First 1
+          if (-not $d) { throw "解压后找不到 Dalamud.dll" }
+          "DALAMUD_HOME=$($d.Directory.FullName)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
+      # ---------- 3. 编译 ----------
+      - name: 拉取上游源码并覆盖汉化
+        shell: pwsh
+        run: |
+          git clone --recursive https://github.com/PunishXIV/AutoRetainer.git upstream
+          if ($LASTEXITCODE -ne 0) { throw "clone 上游失败" }
+          git -C upstream submodule update --init --recursive
+          $src = Join-Path $env:GITHUB_WORKSPACE "patched"
+          $dst = Join-Path $env:GITHUB_WORKSPACE "upstream"
+          Get-ChildItem -Recurse -File $src | ForEach-Object {
+            $rel = $_.FullName.Substring($src.Length).TrimStart('\')
+            $t = Join-Path $dst $rel
+            New-Item -ItemType Directory -Force (Split-Path $t) | Out-Null
+            Copy-Item -Force $_.FullName $t
+          }
+
+      - name: 计算版本号（上游版本 + 汉化修订号）
+        id: ver
+        shell: pwsh
+        run: |
+          $upstreamVer = (Select-String -Path "upstream\AutoRetainer\AutoRetainer.csproj" -Pattern '<Version>([^<]+)</Version>').Matches.Groups[1].Value
+          $prev = ""
+          $pm = "repo\pluginmaster.json"
+          if (Test-Path $pm) {
+            try { $prev = (Get-Content $pm -Raw | ConvertFrom-Json)[0].AssemblyVersion } catch {}
+          }
+          $releaseVer = $upstreamVer
+          if ($prev) {
+            $pv = [version]$prev
+            $uv = [version]$upstreamVer
+            if ($uv -gt $pv) { $releaseVer = $upstreamVer }
+            elseif ($uv -eq $pv -and $env:CHANGED -eq "true") {
+              # 上游没变但汉化内容变了 → 第 4 段 +1，让卫月能识别成"有更新"
+              $releaseVer = "$($pv.Major).$($pv.Minor).$($pv.Build).$($pv.Revision + 1)"
+            }
+          }
+          Write-Host "上游 $upstreamVer / 上次发布 '$prev' → 本次发布 $releaseVer"
+          "release=$releaseVer" | Out-File $env:GITHUB_OUTPUT -Append
+        env:
+          CHANGED: ${{ steps.commit.outputs.changed }}
+
+      - name: 编译（指定版本号）
+        shell: pwsh
+        run: |
+          $lib = $env:DALAMUD_HOME.TrimEnd('\', '/') + '/'
+          $v = "${{ steps.ver.outputs.release }}"
+          dotnet build upstream/AutoRetainer/AutoRetainer.csproj -c Release -p:Version=$v -p:DalamudLibPath="$lib"
+          if ($LASTEXITCODE -ne 0) { throw "编译失败" }
+
+      - name: 打包 zip
+        shell: pwsh
+        run: |
+          $out = "upstream\AutoRetainer\bin\Release"
+          $stage = "stage\AutoRetainer"
+          Remove-Item -Recurse -Force "stage" -ErrorAction SilentlyContinue
+          New-Item -ItemType Directory -Force $stage | Out-Null
+          Get-ChildItem $out -File | Where-Object { $_.Extension -in '.dll', '.json' } | Copy-Item -Destination $stage -Force
+          Copy-Item "overrides\AutoRetainer\AutoRetainer.json" $stage -Force
+          Compress-Archive -Path "$stage\*" -DestinationPath "AutoRetainer.zip" -Force
+          Get-ChildItem "AutoRetainer.zip" | Select-Object Name, Length
+
+      # ---------- 4. 发布到固定地址 ----------
+      - name: 发布 Release（固定标签 zh → 下载地址永远不变）
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $v = "${{ steps.ver.outputs.release }}"
+          $exists = gh release view zh 2>$null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create zh --title "国服简体中文汉化（自动构建）" --notes "自动跟随上游构建。版本 $v" AutoRetainer.zip
+          } else {
+            gh release upload zh AutoRetainer.zip --clobber
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Release 发布失败" }
+
+      # ---------- 5. 生成卫月订阅用的插件源 ----------
+      - name: 生成 pluginmaster.json 并提交
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.release }}"
+          $slug = $env:REPO_SLUG
+          $base = "https://github.com/$slug/releases/download/zh/AutoRetainer.zip"
+          $manifest = Get-Content "overrides\AutoRetainer\AutoRetainer.json" -Raw | ConvertFrom-Json
+          $entry = [ordered]@{
+            Author              = $manifest.Author
+            Name                = "AutoRetainer(汉化)"
+            InternalName        = $manifest.InternalName
+            AssemblyVersion     = $v
+            Description         = $manifest.Description
+            ApplicableVersion   = "any"
+            RepoUrl             = "https://github.com/$slug"
+            Tags                = @("retainer", "ventures", "汉化")
+            DalamudApiLevel     = [int]$manifest.DalamudApiLevel
+            DownloadLinkInstall = $base
+            DownloadLinkUpdate  = $base
+            DownloadCount       = 0
+            LastUpdate          = [int]([datetimeoffset]::UtcNow.ToUnixTimeSeconds())
+            IsHide              = $false
+            IsTestingExclusive  = $false
+            Punchline           = $manifest.Punchline
+            IconUrl             = $manifest.IconUrl
+          }
+          New-Item -ItemType Directory -Force "repo" | Out-Null
+          ,@($entry) | ConvertTo-Json -Depth 5 | Out-File "repo\pluginmaster.json" -Encoding utf8
+          Get-Content "repo\pluginmaster.json" -Raw
+
+          git add repo/pluginmaster.json
+          if ((git status --porcelain).Count -gt 0) {
+            git config user.name  "auto-updater"
+            git config user.email "auto-updater@users.noreply.github.com"
+            git commit -m "发布 $v"
+            git push
+          }
