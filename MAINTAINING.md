@@ -1,5 +1,23 @@
 # 维护手册
 
+## 编译用的开发库（重要）
+
+CI 编译时**优先使用仓库里的 `dalamud-dev/`**（就是卫月 `XIVLauncherCN\addon\Hooks\dev` 的内容）。
+原因：国际服 `latest.zip` 是 API 16，卫月是 API 15，用它编出来的 dll 会报
+`MissingMethodException: IPluginLog.set_MinimumLogLevel`，插件装得上但一启用就炸。
+
+所以**每次卫月更新 Dalamud 之后**（`%APPDATA%\XIVLauncherCN\addon\Hooks\` 下出现新版本号目录），要重新同步一次：
+
+```powershell
+$src = "$env:APPDATA\XIVLauncherCN\addon\Hooks\dev"
+$dst = "F:\DSH 空间\AutoRetainer-zh\dalamud-dev"
+Remove-Item $dst -Recurse -Force -ErrorAction SilentlyContinue
+New-Item -ItemType Directory -Force $dst | Out-Null
+Copy-Item "$src\*" $dst -Recurse -Force
+cd "F:\DSH 空间\AutoRetainer-zh"
+git add -A; git commit -m "同步卫月开发库"; git pull --rebase; git push
+```
+
 ## 这个仓库是什么结构
 
 ```
