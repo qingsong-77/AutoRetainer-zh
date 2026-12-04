@@ -5,11 +5,8 @@
 name: Build AutoRetainer (zh-CN)
 
 on:
+  # 只保留手动触发：自动流程由 auto-update.yml 负责，避免每次同步都重复编译
   workflow_dispatch:
-  push:
-    paths:
-      - 'patched/**'
-      - '.github/workflows/**'
 
 jobs:
   build:
