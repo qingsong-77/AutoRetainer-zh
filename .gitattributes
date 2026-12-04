@@ -1,0 +1,4 @@
+﻿* text=auto eol=lf
+# 上游原文存档需要逐字节一致，禁止换行转换
+raw/** -text
+*.dll binary
