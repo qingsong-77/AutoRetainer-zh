@@ -13,6 +13,11 @@
   },
   {
    "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+   "old": "using ECommons.Reflection;",
+   "new": "using ECommons.Reflection;\nusing AutoRetainerAPI.Configuration;"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
    "old": ".EnumComboFullWidth(null, \"Action on accessing retainer bell if no ventures available:\", () => ref C.OpenBellBehaviorNoVentures)",
    "new": ".EnumComboFullWidth(null, \"Action on accessing retainer bell if no ventures available:\", () => ref C.OpenBellBehaviorNoVentures, names: EnumZh.Dict<OpenBellBehavior>())"
   },
