@@ -1,0 +1,25 @@
+[
+  {
+    "Author": "NightmareXIV, kawaii",
+    "Name": "AutoRetainer(汉化)",
+    "InternalName": "AutoRetainer",
+    "AssemblyVersion": "4.6.2.25",
+    "Description": "一键收取并重新指派雇员的探险委托，顺带处理部署物、寄存与出售清单。国服简体中文汉化版（源码级汉化，非官方）。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/qingsong-77/AutoRetainer-zh",
+    "Tags": [
+      "retainer",
+      "ventures",
+      "汉化"
+    ],
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://qingsong-77.github.io/AutoRetainer-zh/AutoRetainer.zip",
+    "DownloadLinkUpdate": "https://qingsong-77.github.io/AutoRetainer-zh/AutoRetainer.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1796422206,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Punchline": "躺在床上收取并重新指派雇员的探险委托。",
+    "IconUrl": "https://s3.puni.sh/media/plugin/24/icon-drb6aywk5m9.png"
+  }
+]
