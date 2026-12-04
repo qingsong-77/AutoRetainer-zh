@@ -165,7 +165,11 @@ jobs:
         run: |
           $v = "${{ steps.ver.outputs.release }}"
           $slug = $env:REPO_SLUG
-          $base = "https://github.com/$slug/releases/download/zh/AutoRetainer.zip"
+          $owner = $slug.Split('/')[0]
+          $name  = $slug.Split('/')[1]
+          # GitHub Pages：JSON 与 zip 同源，不依赖 raw.githubusercontent.com
+          $pages = "https://$($owner.ToLower()).github.io/$name"
+          $base = "$pages/AutoRetainer.zip"
           $manifest = Get-Content "overrides\AutoRetainer\AutoRetainer.json" -Raw | ConvertFrom-Json
           $entry = [ordered]@{
             Author              = $manifest.Author
@@ -186,11 +190,17 @@ jobs:
             Punchline           = $manifest.Punchline
             IconUrl             = $manifest.IconUrl
           }
-          New-Item -ItemType Directory -Force "repo" | Out-Null
-          ,@($entry) | ConvertTo-Json -Depth 5 | Out-File "repo\pluginmaster.json" -Encoding utf8
-          Get-Content "repo\pluginmaster.json" -Raw
+          $json = ,@($entry) | ConvertTo-Json -Depth 5
+          # 同一份内容放两处：docs/（Pages 托管，主用）、repo/（raw 托管，备用）
+          foreach ($dir in @("docs", "repo")) {
+            New-Item -ItemType Directory -Force $dir | Out-Null
+            $json | Out-File "$dir\pluginmaster.json" -Encoding utf8
+          }
+          "" | Out-File "docs\.nojekyll" -Encoding utf8
+          Copy-Item "AutoRetainer.zip" "docs\AutoRetainer.zip" -Force
+          Get-Content "docs\pluginmaster.json" -Raw
 
-          git add repo/pluginmaster.json
+          git add docs repo
           if ((git status --porcelain).Count -gt 0) {
             git config user.name  "auto-updater"
             git config user.email "auto-updater@users.noreply.github.com"
