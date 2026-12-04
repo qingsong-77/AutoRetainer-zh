@@ -1,4 +1,4 @@
-﻿using AutoRetainerAPI.Configuration;
+using AutoRetainerAPI.Configuration;
 using Dalamud.Game.Text.SeStringHandling.Payloads;
 using Dalamud.Utility;
 using ECommons.ExcelServices.Sheets;
@@ -41,9 +41,9 @@ internal static class Lang
 
     internal static readonly ReadOnlyDictionary<UnlockMode, string> UnlockModeNames = new(new Dictionary<UnlockMode, string>()
     {
-        { UnlockMode.MultiSelect, "Pick max amount of destinations" },
-        { UnlockMode.SpamOne, "Spam one destination" },
-        { UnlockMode.WhileLevelling, "Include one unlock destination while levelling" },
+        { UnlockMode.MultiSelect, "选择最大数量的目的地" },
+        { UnlockMode.SpamOne, "重复同一目的地" },
+        { UnlockMode.WhileLevelling, "升级时包含一个解锁目的地" },
     });
 
     internal static readonly (string Normal, string GameFont) Digits = ("0123456789", "");
@@ -121,11 +121,9 @@ internal static class Lang
     internal static bool IsAddon(string text, params uint[] rows) => IsGameText(text, nameof(Addon), rows);
     internal static bool IsLogMessage(string text, params uint[] rows) => IsGameText(text, nameof(LogMessage), rows);
     internal static bool IsPanelAirship(string text) => IsGameText(text, AirshipDialogue, 1)
-        || text.Contains("請選擇飛空艇。", StringComparison.OrdinalIgnoreCase)
-        || text.Contains("请选择飞空艇。", StringComparison.OrdinalIgnoreCase);
+        || text.Contains("請選擇飛空艇。", StringComparison.OrdinalIgnoreCase);
     internal static bool IsPanelSubmersible(string text) => IsGameText(text, SubmarineDialogue, 2)
-        || text.Contains("請選擇潛水艇。", StringComparison.OrdinalIgnoreCase)
-        || text.Contains("请选择潜水艇。", StringComparison.OrdinalIgnoreCase);
+        || text.Contains("請選擇潛水艇。", StringComparison.OrdinalIgnoreCase);
     internal static bool IsHouseEntrance(string text) => IsGameText(text, nameof(Warp), 131148);
 
     private static string[] FuelNames => field ??= GetFuelNames();
@@ -150,11 +148,6 @@ internal static class Lang
         BellText(200),
         BellText(202),
         //zh-TW: row ids unverified on that client, so it stays a literal
-        "平地探索委託（需要2枚探險幣）",
-        "山岳探索委託（需要2枚探險幣）",
-        "森林探索委託（需要2枚探險幣）",
-        "水岸探索委託（需要2枚探險幣）",
-        //zh-CN: the same four entries on the Simplified Chinese client
         "平地探索委托（需要2枚探险币）",
         "山岳探索委托（需要2枚探险币）",
         "森林探索委托（需要2枚探险币）",
@@ -172,11 +165,6 @@ internal static class Lang
         BellText(199),
         BellText(201),
         //zh-TW: row ids unverified on that client, so it stays a literal
-        "狩獵籌集委託（需要1枚探險幣）",
-        "採礦籌集委託（需要1枚探險幣）",
-        "採伐籌集委託（需要1枚探險幣）",
-        "捕魚籌集委託（需要1枚探險幣）",
-        //zh-CN: the same four entries on the Simplified Chinese client
         "狩猎筹集委托（需要1枚探险币）",
         "采矿筹集委托（需要1枚探险币）",
         "采伐筹集委托（需要1枚探险币）",
@@ -184,20 +172,19 @@ internal static class Lang
     ];
 
     //402	TASK_CATEGORY_FORTUNE	Quick Exploration.
-    internal static string[] QuickExploration => field ??= [BellText(402), /*zh-TW: row id unverified, stays a literal*/ "自由尋寶委託（需要2枚探險幣）", /*zh-CN*/ "自由寻宝委托（需要2枚探险币）"];
+    internal static string[] QuickExploration => field ??= [BellText(402), /*zh-TW: row id unverified, stays a literal*/ "自由寻宝委托（需要2枚探险币）"];
 
-    internal static string[] Entrance => field ??= GameText(EObjText(2002737), EObjText(2002739), "進入房屋", /*zh-CN*/ "进入房屋");
+    internal static string[] Entrance => field ??= GameText(EObjText(2002737), EObjText(2002739), "進入房屋");
 
     internal static string ApartmentEntrance => Svc.Data.GetExcelSheet<EObjName>().GetRow(2007402).Singular.ToString();
 
     internal static bool ConfirmHouseEntrance(string text) => IsHouseEntrance(text)
-        || text.Contains("要進入這間房屋嗎？", StringComparison.OrdinalIgnoreCase)
-        || text.Contains("要进入这间房屋吗？", StringComparison.OrdinalIgnoreCase);
+        || text.Contains("要進入這間房屋嗎？", StringComparison.OrdinalIgnoreCase);
 
     //194	ASK_CATEGORY	Select a category.
-    internal static string[] RetainerAskCategoryText => field ??= [BellText(194), /*zh-TW: row id unverified, stays a literal*/ "請選擇要委託的探險", /*zh-CN*/ "请选择要委托的探险"];
+    internal static string[] RetainerAskCategoryText => field ??= [BellText(194), /*zh-TW: row id unverified, stays a literal*/ "请选择要委托的探险"];
 
-    internal static string[] BellName => [Svc.Data.GetExcelSheet<EObjName>().GetRow(2000401).Singular.GetText(), "リテイナーベル"];
+    internal static string[] BellName => [Svc.Data.GetExcelSheet<EObjName>().GetRow(2000401).Singular.GetText(), "传唤铃"];
 
     //0	TEXT_HOUFIXMANSIONENTRANCE_00359_HOUSINGAREA_MENU_ENTER_MYROOM	Go to your apartment
     //0	TEXT_HOUFIXMANSIONENTRANCE_00359_HOUSINGAREA_MENU_ENTER_MYROOM	自分の部屋に移動する
@@ -206,28 +193,27 @@ internal static class Lang
 
     internal static string[] GoToYourApartment => field ??= GameText(
         DialogueText("custom/003/HouFixMansionEntrance_00359", 0),
-        DialogueText("custom/003/HouFixMansionEntrance_00359", 4), "移動到自己的房間", /*zh-CN*/ "移动到自己的房间");
+        DialogueText("custom/003/HouFixMansionEntrance_00359", 4), "移動到自己的房間");
 
-    internal static string[] SkipCutsceneStr => field ??= GameText(AddonText(281), AddonText(5882), "要跳過這段過場動畫嗎？", /*zh-CN*/ "要跳过这段过场动画吗？");
+    internal static string[] SkipCutsceneStr => field ??= GameText(AddonText(281), AddonText(5882), "要跳過這段過場動畫嗎？");
     //11	TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_GOTO_WORKSHOP	Move to the company workshop
     //11	TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_GOTO_WORKSHOP	地下工房に移動する
     //11	TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_GOTO_WORKSHOP	Die Ge<SoftHyphen/>sell<SoftHyphen/>schaftswerkstätte betreten
     //11	TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_GOTO_WORKSHOP	Aller dans l'atelier de compagnie
-    internal static string[] EnterWorkshop => field ??= GameText(DialogueText("custom/001/CmnDefHousingPersonalRoomEntrance_00178", 11), "移動到部隊工房", /*zh-CN*/ "移动到部队工房");
+    internal static string[] EnterWorkshop => field ??= GameText(DialogueText("custom/001/CmnDefHousingPersonalRoomEntrance_00178", 11), "移動到部隊工房");
 
     internal static string[] AirshipManagement => field ??= GameText(
-        Svc.Data.GetExcelSheet<CustomTalk>()?.GetRowOrDefault(721154)?.MainOption.GetText() ?? "", "管理飛空艇", /*zh-CN*/ "管理飞空艇");
+        Svc.Data.GetExcelSheet<CustomTalk>()?.GetRowOrDefault(721154)?.MainOption.GetText() ?? "", "管理飛空艇");
     internal static string[] SubmarineManagement => field ??= GameText(
-        Svc.Data.GetExcelSheet<CustomTalk>()?.GetRowOrDefault(721343)?.MainOption.GetText() ?? "", "管理潛水艇", /*zh-CN*/ "管理潜水艇");
+        Svc.Data.GetExcelSheet<CustomTalk>()?.GetRowOrDefault(721343)?.MainOption.GetText() ?? "", "管理潛水艇");
     internal static string[] CancelVoyage => field ??= GameText(AddonText(2), "取消");
     internal static string[] NothingVoyage => field ??= GameText(DialogueText(SubmarineDialogue, 6), DialogueText(AirshipDialogue, 5), "取消");
-    internal static string[] DeployOnSubaquaticVoyage => field ??= GameText(DialogueText(SubmarineDialogue, 8), "出發", /*zh-CN*/ "出发");
-    internal static string[] ViewPrevVoyageLog => field ??= GameText(DialogueText(SubmarineDialogue, 9), DialogueText(AirshipDialogue, 8), "上次的遠航報告", /*zh-CN*/ "上次的远航报告");
+    internal static string[] DeployOnSubaquaticVoyage => field ??= GameText(DialogueText(SubmarineDialogue, 8), "出發");
+    internal static string[] ViewPrevVoyageLog => field ??= GameText(DialogueText(SubmarineDialogue, 9), DialogueText(AirshipDialogue, 8), "上次的遠航報告");
     internal static string[] VoyageQuitEntry => field ??= GameText(AddonText(5), "取消");
-    internal static string[] ChangeSubmersibleComponents => field ??= GameText(DialogueText(SubmarineDialogue, 10), "更換配件", /*zh-CN*/ "更换配件");
+    internal static string[] ChangeSubmersibleComponents => field ??= GameText(DialogueText(SubmarineDialogue, 10), "更換配件");
     internal static bool RegisterSub(string text) => IsGameText(text, SubmarineDialogue, 3)
-        || text.StartsWith("登記新的潛水艇", StringComparison.Ordinal)
-        || text.StartsWith("登记新的潜水艇", StringComparison.Ordinal);
+        || text.StartsWith("登記新的潛水艇", StringComparison.Ordinal);
     //2004353	entrance to additional chambers	0	entrances to additional chambers	0	1	1	0	0
     internal static string[] AdditionalChambersEntrance =>
     [
@@ -277,7 +263,7 @@ internal static class Lang
     */
 
     internal static bool WorkshopRepairConfirm(string text) => IsAddon(text, 6587)
-        || text.ContainsAny(StringComparison.OrdinalIgnoreCase, "要修理下列部件嗎", "要修理下列元件嗎", "要修理下列組件嗎", "要修理下列部件吗", "要修理下列元件吗", "要修理下列组件吗");
+        || text.ContainsAny(StringComparison.OrdinalIgnoreCase, "要修理下列部件嗎", "要修理下列元件嗎", "要修理下列組件嗎");
 
     // Use the components selected and <If(Equal(IntegerParameter(1),1))>the following item<Else/><Value>IntegerParameter(1)</Value> of the following items</If> to outfit and register your submersible?
     /* 6886 Das Tauchboot mit den gewählten Bauteilen registrieren?
@@ -290,8 +276,7 @@ internal static class Lang
     */
 
     internal static bool WorkshopRegisterConfirm(string text) => IsAddon(text, 6886)
-        || text.Contains("張下列道具登記新的潛水艇嗎", StringComparison.OrdinalIgnoreCase)
-        || text.Contains("张下列道具登记新的潜水艇吗", StringComparison.OrdinalIgnoreCase);
+        || text.Contains("張下列道具登記新的潛水艇嗎", StringComparison.OrdinalIgnoreCase);
 
     //Your retainer will be unable to process item buyback requests once recalled. Are you sure you wish to proceed?
     //215	TEXT_CMNDEFRETAINERCALL_00010_ASK_RETURN_WITH_BUYBACK	Wenn du deinen Gehilfen wegschickst, kannst du die von ihm verkauften Gegenstände nicht mehr zurückkaufen. Möchtest du trotzdem fortfahren?
@@ -306,10 +291,8 @@ internal static class Lang
     //3290	Acheter <Value>IntegerParameter(2)</Value> <SheetFr(Item,12,IntegerParameter(1),IntegerParameter(2),1)/> pour <Format(IntegerParameter(3),FF05021D0103)/> sceau<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>x</If><Indent/>?
 
     internal static bool GCSealExchangeConfirm(string text) => IsAddon(text, 3290)
-        || text.Contains("要交換嗎", StringComparison.OrdinalIgnoreCase)
-        || text.Contains("要交换吗", StringComparison.OrdinalIgnoreCase);
+        || text.Contains("要交換嗎", StringComparison.OrdinalIgnoreCase);
 
     internal static bool DiscardItem(string text) => IsAddon(text, 110, 153)
-        || text.Contains("確定要捨棄", StringComparison.OrdinalIgnoreCase)
-        || text.Contains("确定要舍弃", StringComparison.OrdinalIgnoreCase);
+        || text.Contains("確定要捨棄", StringComparison.OrdinalIgnoreCase);
 }
