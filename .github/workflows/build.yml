@@ -9,6 +9,7 @@ on:
   push:
     paths:
       - 'patched/**'
+      - '.github/workflows/**'
 
 jobs:
   build:
