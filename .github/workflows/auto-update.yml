@@ -183,11 +183,8 @@ jobs:
         run: |
           $v = "${{ steps.ver.outputs.release }}"
           $slug = $env:REPO_SLUG
-          $owner = $slug.Split('/')[0]
-          $name  = $slug.Split('/')[1]
-          # GitHub Pages：JSON 与 zip 同源，不依赖 raw.githubusercontent.com
-          $pages = "https://$($owner.ToLower()).github.io/$name"
-          $base = "$pages/AutoRetainer.zip"
+          # 下载地址用 Release 固定标签：已验证可用，不依赖 GitHub Pages
+          $base = "https://github.com/$slug/releases/download/zh/AutoRetainer.zip"
           $manifest = Get-Content "overrides\AutoRetainer\AutoRetainer.json" -Raw | ConvertFrom-Json
           $entry = [ordered]@{
             Author              = $manifest.Author
@@ -209,16 +206,13 @@ jobs:
             IconUrl             = $manifest.IconUrl
           }
           $json = ,@($entry) | ConvertTo-Json -Depth 5
-          # 同一份内容放两处：docs/（Pages 托管，主用）、repo/（raw 托管，备用）
-          foreach ($dir in @("docs", "repo")) {
-            New-Item -ItemType Directory -Force $dir | Out-Null
-            $json | Out-File "$dir\pluginmaster.json" -Encoding utf8
-          }
-          "" | Out-File "docs\.nojekyll" -Encoding utf8
-          Copy-Item "AutoRetainer.zip" "docs\AutoRetainer.zip" -Force
-          Get-Content "docs\pluginmaster.json" -Raw
+          New-Item -ItemType Directory -Force "repo" | Out-Null
+          $json | Out-File "repo\pluginmaster.json" -Encoding utf8
+          Get-Content "repo\pluginmaster.json" -Raw
 
-          git add docs repo
+          # 旧的 docs/（Pages 尝试）不再使用，顺手清掉，避免有人误订阅那个地址
+          if (Test-Path "docs") { Remove-Item "docs" -Recurse -Force }
+          git add -A
           if ((git status --porcelain).Count -gt 0) {
             git config user.name  "auto-updater"
             git config user.email "auto-updater@users.noreply.github.com"
