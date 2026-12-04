@@ -1,0 +1,242 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FfxivArgLauncher/1.0.0": {
+        "dependencies": {
+          "Iced": "1.17.0",
+          "PeNet": "2.6.4",
+          "Reloaded.Memory": "7.0.0",
+          "Reloaded.Memory.Buffers": "2.0.0",
+          "Reloaded.Memory.Sigscan": "3.0.0",
+          "Serilog": "4.0.2",
+          "Serilog.Sinks.Async": "1.5.0",
+          "Serilog.Sinks.Console": "6.0.0",
+          "Serilog.Sinks.File": "5.0.0"
+        },
+        "runtime": {
+          "FfxivArgLauncher.dll": {}
+        }
+      },
+      "Iced/1.17.0": {
+        "runtime": {
+          "lib/netstandard2.1/Iced.dll": {
+            "assemblyVersion": "1.17.0.0",
+            "fileVersion": "1.17.0.0"
+          }
+        }
+      },
+      "PeNet/2.6.4": {
+        "dependencies": {
+          "PeNet.Asn1": "1.5.1",
+          "System.Security.Cryptography.Pkcs": "5.0.1"
+        },
+        "runtime": {
+          "lib/net5.0/PeNet.dll": {
+            "assemblyVersion": "2.6.4.0",
+            "fileVersion": "2.6.4.0"
+          }
+        }
+      },
+      "PeNet.Asn1/1.5.1": {
+        "runtime": {
+          "lib/net5.0/PeNet.Asn1.dll": {
+            "assemblyVersion": "1.5.1.0",
+            "fileVersion": "1.5.1.0"
+          }
+        }
+      },
+      "Reloaded.Memory/7.0.0": {
+        "runtime": {
+          "lib/net6.0/Reloaded.Memory.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.0.0"
+          }
+        }
+      },
+      "Reloaded.Memory.Buffers/2.0.0": {
+        "dependencies": {
+          "Reloaded.Memory": "7.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/Reloaded.Memory.Buffers.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "Reloaded.Memory.Sigscan/3.0.0": {
+        "dependencies": {
+          "Reloaded.Memory": "7.0.0",
+          "Reloaded.Memory.Sigscan.Definitions": "1.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/Reloaded.Memory.Sigscan.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0"
+          }
+        }
+      },
+      "Reloaded.Memory.Sigscan.Definitions/1.0.0": {
+        "runtime": {
+          "lib/netcoreapp3.1/Reloaded.Memory.Sigscan.Definitions.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Serilog/4.0.2": {
+        "runtime": {
+          "lib/net8.0/Serilog.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.Async/1.5.0": {
+        "dependencies": {
+          "Serilog": "4.0.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Serilog.Sinks.Async.dll": {
+            "assemblyVersion": "1.5.0.0",
+            "fileVersion": "1.5.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.Console/6.0.0": {
+        "dependencies": {
+          "Serilog": "4.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.Console.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.File/5.0.0": {
+        "dependencies": {
+          "Serilog": "4.0.2"
+        },
+        "runtime": {
+          "lib/net5.0/Serilog.Sinks.File.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/5.0.1": {
+        "runtime": {
+          "lib/netcoreapp3.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "5.0.0.1",
+            "fileVersion": "5.0.120.57516"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/netcoreapp3.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "5.0.0.1",
+            "fileVersion": "5.0.120.57516"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FfxivArgLauncher/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Iced/1.17.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8x+HCVTl/HHTGpscH3vMBhV8sknN/muZFw9s3TsI8SA6+c43cOTCi2+jE4KsU8pNLbJ++iF2ZFcpcXHXtDglnw==",
+      "path": "iced/1.17.0",
+      "hashPath": "iced.1.17.0.nupkg.sha512"
+    },
+    "PeNet/2.6.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-V29SccQCNgxnM/zVLrTgP+qKjqUtyWBN48lKpmQu7QlYdnYj/sNzOY5G8vAvbd80R2EouklEjZUxjR6kBJ4lZw==",
+      "path": "penet/2.6.4",
+      "hashPath": "penet.2.6.4.nupkg.sha512"
+    },
+    "PeNet.Asn1/1.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ECi5WWiFLU5SnvC/QiG9zDKiqbISAx7sODJ/WnJCJKbldmJRBYCH1t7g/ATLx3T/cS4KXPyl/hsd33lq7ewKWQ==",
+      "path": "penet.asn1/1.5.1",
+      "hashPath": "penet.asn1.1.5.1.nupkg.sha512"
+    },
+    "Reloaded.Memory/7.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QGg022yKnymnOGvvWQbIa7s0ODm3YRf4epRtr4D9pQ3KBy7mq/pF5kqCgW1oCmocjKnCKNBOBIz2A4zgZkLNkQ==",
+      "path": "reloaded.memory/7.0.0",
+      "hashPath": "reloaded.memory.7.0.0.nupkg.sha512"
+    },
+    "Reloaded.Memory.Buffers/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LghMip4Q1mpr9+HsZCGYazlaxnZyMtbiGf87Ttao8Al2F+wvnRet1gPPA5qEaTWnBFg/3DNILwBBbC0W6o0tsw==",
+      "path": "reloaded.memory.buffers/2.0.0",
+      "hashPath": "reloaded.memory.buffers.2.0.0.nupkg.sha512"
+    },
+    "Reloaded.Memory.Sigscan/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a7P+Ujx4kpYL85q/lHOG5PT6b4kh/71ALVcFBC7vG+cd/thgeJwK+St1ERPhsygcKsYbT12r1w0mn5AYRU8l9g==",
+      "path": "reloaded.memory.sigscan/3.0.0",
+      "hashPath": "reloaded.memory.sigscan.3.0.0.nupkg.sha512"
+    },
+    "Reloaded.Memory.Sigscan.Definitions/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gyxFUCYQLVCqIo8EE97rXwOhcwC3GFvfpp1QSAimVCrgmECzELKB30EQbXxot7+qmlszuYxM90DTFseO1anKOg==",
+      "path": "reloaded.memory.sigscan.definitions/1.0.0",
+      "hashPath": "reloaded.memory.sigscan.definitions.1.0.0.nupkg.sha512"
+    },
+    "Serilog/4.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Vehq4uNYtURe/OnHEpWGvMgrvr5Vou7oZLdn3BuEH5FSCeHXDpNJtpzWoqywXsSvCTuiv0I65mZDRnJSeUvisA==",
+      "path": "serilog/4.0.2",
+      "hashPath": "serilog.4.0.2.nupkg.sha512"
+    },
+    "Serilog.Sinks.Async/1.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-csHYIqAwI4Gy9oAhXYRwxGrQEAtBg3Ep7WaCzsnA1cZuBZjVAU0n7hWaJhItjO7hbLHh/9gRVxALCUB4Dv+gZw==",
+      "path": "serilog.sinks.async/1.5.0",
+      "hashPath": "serilog.sinks.async.1.5.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.Console/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fQGWqVMClCP2yEyTXPIinSr5c+CBGUvBybPxjAGcf7ctDhadFhrQw03Mv8rJ07/wR5PDfFjewf2LimvXCDzpbA==",
+      "path": "serilog.sinks.console/6.0.0",
+      "hashPath": "serilog.sinks.console.6.0.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.File/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uwV5hdhWPwUH1szhO8PJpFiahqXmzPzJT/sOijH/kFgUx+cyoDTMM8MHD0adw9+Iem6itoibbUXHYslzXsLEAg==",
+      "path": "serilog.sinks.file/5.0.0",
+      "hashPath": "serilog.sinks.file.5.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/5.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9ualfJXOMrjW/E4z73cGHVcAvFMCCnMZQE+8xME9eX70bTZ0UAJCstG0khsMvL8B+9c9qw+ktowt1fN0BffMnQ==",
+      "path": "system.security.cryptography.pkcs/5.0.1",
+      "hashPath": "system.security.cryptography.pkcs.5.0.1.nupkg.sha512"
+    }
+  }
+}
