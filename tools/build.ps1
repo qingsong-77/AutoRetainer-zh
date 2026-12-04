@@ -3,15 +3,17 @@
 #   .\build.ps1                      # 用默认目录 ..\AR-build
 #   .\build.ps1 -Repo D:\AR-build    # 指定工作目录
 #   .\build.ps1 -SkipClone           # 已有源码，只覆盖 + 编译
+#   .\build.ps1 -DalamudPath "C:\...\addon\Hooks\dev"   # 手动指定 Dalamud 开发库目录
 #
 # 前置条件（缺一个就会给出对应提示，不会静默失败）：
 #   1) .NET SDK 10.x          —— 只有 runtime 不够，必须有 SDK
-#   2) Dalamud 开发库         —— %APPDATA%\XIVLauncher\addon\Hooks\dev\Dalamud.dll 等
-#                                装了 XIVLauncher 并启用 Dalamud 后才会出现
+#   2) Dalamud 开发库         —— 默认 %APPDATA%\XIVLauncher\addon\Hooks\dev\Dalamud.dll
+#                                卫月等叉子可能放在别处，用 -DalamudPath 指定
 #   3) 网络                   —— git clone 子模块 + NuGet restore
 
 param(
     [string]$Repo = (Join-Path (Split-Path $PSScriptRoot -Parent) "..\AR-build"),
+    [string]$DalamudPath = (Join-Path $env:APPDATA "XIVLauncher\addon\Hooks\dev"),
     [switch]$SkipClone,
     [switch]$SkipBuild
 )
@@ -20,7 +22,7 @@ param(
 # （git 进度条、dotnet restore 日志）当成终止性错误。统一改用 $LASTEXITCODE 判定。
 $zh = Split-Path $PSScriptRoot -Parent
 $patched = Join-Path $zh "patched"
-$dev = Join-Path $env:APPDATA "XIVLauncher\addon\Hooks\dev"
+$dev = $DalamudPath
 
 function Fail($msg, $hint) {
     Write-Host ""
@@ -86,7 +88,9 @@ if ($SkipBuild) { Write-Host "(-SkipBuild) 结束"; exit 0 }
 # ---------- 5. 编译 ----------
 Write-Host "[5/5] 编译 ..." -ForegroundColor Cyan
 $proj = Join-Path $Repo "AutoRetainer\AutoRetainer.csproj"
-& dotnet build $proj -c Release 2>&1 | ForEach-Object { Write-Host $_ }
+$lib = $dev.TrimEnd('\', '/') + '/'
+Write-Host "      使用开发库: $lib"
+& dotnet build $proj -c Release -p:DalamudLibPath="$lib" 2>&1 | ForEach-Object { Write-Host $_ }
 if ($LASTEXITCODE -ne 0) {
     Fail "编译失败（报错见上）" "把上面的 error 行贴出来，按国服 API 差异修"
 }
