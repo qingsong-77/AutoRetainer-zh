@@ -135,12 +135,20 @@ jobs:
       - name: 打包 zip
         shell: pwsh
         run: |
+          $v = "${{ steps.ver.outputs.release }}"
           $out = "upstream\AutoRetainer\bin\Release"
           $stage = "stage\AutoRetainer"
           Remove-Item -Recurse -Force "stage" -ErrorAction SilentlyContinue
           New-Item -ItemType Directory -Force $stage | Out-Null
           Get-ChildItem $out -File | Where-Object { $_.Extension -in '.dll', '.json' } | Copy-Item -Destination $stage -Force
-          Copy-Item "overrides\AutoRetainer\AutoRetainer.json" $stage -Force
+
+          # 关键：zip 内的 manifest 必须带 AssemblyVersion，否则卫月报
+          # "Distributed plugin version does not match repo version, distributed: (空) repo: x.y.z"
+          $m = Get-Content "overrides\AutoRetainer\AutoRetainer.json" -Raw | ConvertFrom-Json
+          $m | Add-Member -NotePropertyName AssemblyVersion -NotePropertyValue $v -Force
+          ($m | ConvertTo-Json -Depth 5) | Out-File "$stage\AutoRetainer.json" -Encoding utf8
+          Write-Host "manifest 版本: $((Get-Content "$stage\AutoRetainer.json" -Raw | ConvertFrom-Json).AssemblyVersion)"
+
           Compress-Archive -Path "$stage\*" -DestinationPath "AutoRetainer.zip" -Force
           Get-ChildItem "AutoRetainer.zip" | Select-Object Name, Length
 
