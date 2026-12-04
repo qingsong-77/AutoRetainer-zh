@@ -26,6 +26,8 @@ AutoRetainer-zh/
 └─ README.md
 ```
 
+> 日常维护（改译文、跟上游更新、安装/更新插件）见 [MAINTAINING.md](MAINTAINING.md)。
+
 ## 怎么用
 
 ### 1. 准备上游源码
