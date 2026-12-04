@@ -1,4 +1,4 @@
-# 把本目录推到你的 GitHub 仓库，然后触发 Actions 编译。
+﻿# 把本目录推到你的 GitHub 仓库，然后触发 Actions 编译。
 #
 #   .\push.ps1 -Remote https://github.com/<你的用户名>/AutoRetainer-zh.git
 #
