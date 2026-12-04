@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskQuitMenu.cs
+  期望字节数: 279
+  git blob sha: e1095ac9b29126fdecb30a510a584866364de6fb
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskQuitMenu.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskQuitMenu.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskQuitMenu.cs.json
+
+path: AutoRetainer/Internal/AirshipExplorationInputData.cs
+  期望字节数: 268
+  git blob sha: ef000b133c44b0279f36fdd4c1179f70b4871ea4
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/AirshipExplorationInputData.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\AirshipExplorationInputData.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\AirshipExplorationInputData.cs.json
+
+path: AutoRetainer/Modules/GcHandin/AutoGCHandinUI.cs
+  期望字节数: 250
+  git blob sha: c95f5a449032a10a415d59f4695665bc280284c0
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/GcHandin/AutoGCHandinUI.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\GcHandin\AutoGCHandinUI.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\GcHandin\AutoGCHandinUI.cs.json

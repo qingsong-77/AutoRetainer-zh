@@ -1,0 +1,39 @@
+### 文件: AutoRetainer/Modules/Statistics/StatisticsFileWrapper.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Statistics/StatisticsFileWrapper.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/09_StatisticsFileWrapper.json
+仍是英文的字面量：
+- en: "{CID:X16}_{RetainerName}.statistic.json"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Modules/Statistics/StatisticsManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Statistics/StatisticsManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/09_StatisticsManager.json
+仍是英文的字面量：
+- en: "Amount parsed: {amt}"
+  调用: DebugLog  比较语境: False
+- en: "Single item {x}"
+  调用: DebugLog  比较语境: False
+
+### 文件: AutoRetainer/Modules/TextAdvanceManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/TextAdvanceManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/09_TextAdvanceManager.json
+仍是英文的字面量：
+- en: "TextAdvance unlocked"
+  调用: DebugLog  比较语境: False
+- en: "TextAdvance locked"
+  调用: DebugLog  比较语境: False
+- en: "TextAdvance.StopRequests"
+  调用:   比较语境: False
+- en: "TextAdvance.StopRequests"
+  调用:   比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperScheduler.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperScheduler.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/09_PartSwapperScheduler.json
+仍是英文的字面量：
+- en: "Changing submersible plan"
+  调用: <arrow>  比较语境: False
+- en: "DoWorkshopPanelTick.RegisterSub"
+  调用: Throttle  比较语境: False
+- en: "ChangeTo {neededParts[slot]}"
+  调用: <arrow>  比较语境: False

@@ -1,0 +1,13 @@
+path: AutoRetainer/Scheduler/Tasks/TaskActivateSealSweetener.cs
+  期望字节数: 6379
+  git blob sha: d7a416cf7bd874726f8ba88c3879e6e756a389e6
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskActivateSealSweetener.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskActivateSealSweetener.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskActivateSealSweetener.cs.json
+
+path: AutoRetainer/Modules/QuickSellItems.cs
+  期望字节数: 6285
+  git blob sha: b598800c379c262568cef2962203b004c0fe5048
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/QuickSellItems.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\QuickSellItems.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\QuickSellItems.cs.json

@@ -1,0 +1,21 @@
+{
+  "file": "AutoRetainer/Services/AnomalyWindow.cs",
+  "entries": [
+    {
+      "en": "AutoRetainer has detected anomalies",
+      "zh": "AutoRetainer 检测到异常"
+    },
+    {
+      "en": "Date",
+      "zh": "日期"
+    },
+    {
+      "en": "~Description",
+      "zh": "~描述"
+    },
+    {
+      "en": "Character",
+      "zh": "角色"
+    }
+  ]
+}

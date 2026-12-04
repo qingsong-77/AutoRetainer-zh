@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Shutdown.cs
+  期望字节数: 1528
+  git blob sha: b2cacbbdacf02fb95014194a0be23cd87a5ef9d6
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Shutdown.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Shutdown.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Shutdown.cs.json
+
+path: AutoRetainer/UiHelpers/ReaderFreeCompanyCreditShop.cs
+  期望字节数: 1527
+  git blob sha: a110961b381d8741b1946766fc0fa6950a75e849
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/UiHelpers/ReaderFreeCompanyCreditShop.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\UiHelpers\ReaderFreeCompanyCreditShop.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\UiHelpers\ReaderFreeCompanyCreditShop.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskInteractWithNearestBell.cs
+  期望字节数: 1449
+  git blob sha: 6b46412095740a789f1ac89df2565276b1150a0b
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskInteractWithNearestBell.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskInteractWithNearestBell.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskInteractWithNearestBell.cs.json

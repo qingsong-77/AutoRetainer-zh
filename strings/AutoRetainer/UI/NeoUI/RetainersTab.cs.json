@@ -1,0 +1,26 @@
+{
+  "file": "AutoRetainer/UI/NeoUI/RetainersTab.cs",
+  "entries": [
+    { "en": "Retainers", "zh": "雇员" },
+    { "en": "Mass configuration change", "zh": "批量配置变更" },
+    { "en": "Select retainers:", "zh": "选择雇员：" },
+    { "en": "Selected {SelectedRetainers.Count}", "zh": "已选 {SelectedRetainers.Count}" },
+    { "en": "Character search", "zh": "角色搜索" },
+    { "en": "Deselect All", "zh": "取消全选" },
+    { "en": "Select All", "zh": "全选" },
+    { "en": "By level:", "zh": "按等级：" },
+    { "en": "Add retainers by level to selection", "zh": "按等级添加雇员至选择" },
+    { "en": "Actions:", "zh": "操作：" },
+    { "en": "None selected", "zh": "未选择" },
+    { "en": "Enable planner with venture plan", "zh": "为探险计划启用规划器" },
+    { "en": "Affected {num} retainers", "zh": "影响 {num} 名雇员" },
+    { "en": "Set entrust plan", "zh": "设置寄存计划" },
+    { "en": "Remove entrust plan from selected retainers", "zh": "移除所选雇员的寄存计划" },
+    { "en": "Disable venture planner for selected retainers", "zh": "禁用所选雇员的探险规划器" },
+    { "en": "Enable selected retainers", "zh": "启用所选雇员" },
+    { "en": "Disable selected retainers", "zh": "禁用所选雇员" },
+    { "en": "Affected {num} characters", "zh": "影响 {num} 个角色" },
+    { "en": "Enable retainer multi mode for owners of selected retainers", "zh": "为所选雇员的所属角色启用多开模式" },
+    { "en": "Disable retainer multi mode for owners of selected retainers", "zh": "为所选雇员的所属角色禁用多开模式" }
+  ]
+}

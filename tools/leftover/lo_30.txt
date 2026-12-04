@@ -1,0 +1,67 @@
+### 文件: AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/30_SubmarinePointPlanUI.json
+仍是英文的字面量：
+- en: "{x.Map.Value.Name}:"
+  调用: Text  比较语境: False
+- en: "{map.Value.Name}:"
+  调用: Text  比较语境: False
+- en: "{VoyageUtils.GetSubmarineExploration(SelectedPlan.Points[i])?.FancyDestination()}"
+  调用: Text  比较语境: False
+
+### 文件: AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/30_SubmarineUnlockPlanUI.json
+仍是英文的字面量：
+- en: "Voyage.MapUnlockedCheck.{map}"
+  调用: None  比较语境: False
+- en: "Voyage.MapExploredCheck.{map}"
+  调用: None  比较语境: False
+- en: "Here is the list of all points that can be unlocked. Whenever a plugin needs to select something to unlock, a first available destination will be chosen from this list. Please note that you can NOT simply specify end point of unlocking, you need to select ALL destinations on your way."
+  调用: Print  比较语境: False
+- en: "Unlock submarine slots. Current slots: {GetNumUnlockedSubs()?.ToString() ?? "
+  调用: Checkbox  比较语境: False
+- en: "{data?.FancyDestination()}"
+  调用: CollectionCheckbox  比较语境: False
+- en: "{data?.Map.ValueNullable?.Name}"
+  调用: TextV  比较语境: False
+- en: "{Svc.Data.GetExcelSheet<SubmarineExploration>().GetRowOrDefault(x.Value.Point)?.FancyDestination()}"
+  调用: TextV  比较语境: False
+- en: "{Svc.Data.GetExcelSheet<SubmarineExploration>().GetRowOrDefault(x.point)?.Destination} ({x.justification})"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/UI/Windows/VentureBrowser.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Windows/VentureBrowser.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/30_VentureBrowser.json
+仍是英文的字面量：
+- en: "{Censor.Character(SelectedCharacter.Name, SelectedCharacter.World)} - {Censor.Retainer(SelectedRetainer.Name)} - {SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)}"
+  调用: BeginCombo  比较语境: True
+- en: "{Lang.CharLevel}:"
+  调用: TextV  比较语境: False
+- en: "  {x.Amounts[0].FancyDigits()}  "
+  调用: TextCentered  比较语境: False
+- en: "  {n} {x.Requirements[1]} - {x.Requirements[2] - 1}  "
+  调用: TextCentered  比较语境: False
+- en: "  {x.Amounts[1].FancyDigits()}  "
+  调用: TextCentered  比较语境: False
+- en: "  {n} {x.Requirements[2]} - {x.Requirements[3] - 1}  "
+  调用: TextCentered  比较语境: False
+- en: "  {x.Amounts[2].FancyDigits()}  "
+  调用: TextCentered  比较语境: False
+- en: "  {n} {x.Requirements[3]} - {x.Requirements[4] - 1}  "
+  调用: TextCentered  比较语境: False
+- en: "  {x.Amounts[3].FancyDigits()}  "
+  调用: TextCentered  比较语境: False
+- en: "  {x.Amounts[4].FancyDigits()}  "
+  调用: TextCentered  比较语境: False
+
+### 文件: AutoRetainer/UI/Windows/VenturePlanner.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Windows/VenturePlanner.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/30_VenturePlanner.json
+仍是英文的字面量：
+- en: "{Censor.Character(SelectedCharacter.Name, SelectedCharacter.World)} - {Censor.Retainer(SelectedRetainer.Name)} - {SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)}"
+  调用: BeginCombo  比较语境: False
+- en: "{VentureUtils.GetFancyVentureName(v.ID, SelectedCharacter, SelectedRetainer, out _)}"
+  调用: Text  比较语境: False
+- en: "{Lang.CharDice}    Quick Exploration"
+  调用: Button  比较语境: False

@@ -1,0 +1,13 @@
+path: AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs
+  期望字节数: 5651
+  git blob sha: 6641bedb1608b00fe007282fa360c0d1eb12edfc
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\InventoryManagement\InventorySpaceManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\InventoryManagement\InventorySpaceManager.cs.json
+
+path: AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperTasks.cs
+  期望字节数: 5444
+  git blob sha: 4c16bb8ed01c0f9a3f156c6be4e59fc55d56aef2
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperTasks.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\PartSwapper\PartSwapperTasks.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\PartSwapper\PartSwapperTasks.cs.json

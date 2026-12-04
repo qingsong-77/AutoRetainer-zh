@@ -1,0 +1,83 @@
+### 文件: AutoRetainer/Services/TitleScreenButton.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/TitleScreenButton.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/24_TitleScreenButton.json
+仍是英文的字面量：
+- en: "autoretainer.png"
+  调用: Combine  比较语境: False
+
+### 文件: AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/24_AutoRetainerWindow.json
+仍是英文的字面量：
+- en: " [{SchedulerMain.Reason}]"
+  调用: None  比较语境: False
+- en: "{P.Name} {P.GetType().Assembly.GetName().Version}{prefix} | {FormatToken(tokenRem)}###AutoRetainer"
+  调用: None  比较语境: False
+- en: "Session expires in {time.Days} day{(time.Days == 1 ? "
+  调用: None  比较语境: False
+
+### 文件: AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/24_MultiModeUI.json
+仍是英文的字面量：
+- en: "{data.Name}@{data.World}"
+  调用: if  比较语境: True
+- en: "popup{data.CID}"
+  调用: OpenPopup  比较语境: False
+- en: "{data.Name}@{data.World}"
+  调用: Copy  比较语境: False
+- en: "popup{data.CID}"
+  调用: BeginPopup  比较语境: False
+- en: "{data.CID}{ret.Name}"
+  调用: TryGetValue  比较语境: False
+- en: "GetCurrentTargetCharacter: {MultiMode.GetCurrentTargetCharacter()}"
+  调用: Text  比较语境: False
+- en: "IsCurrentCharacterDone: {MultiMode.IsCurrentCharacterDone()}"
+  调用: Text  比较语境: False
+- en: "NextInteraction: {Math.Max(0, MultiMode.NextInteractionAt - Environment.TickCount64)}"
+  调用: Text  比较语境: False
+- en: "EnsureCharacterValidity: {MultiMode.EnsureCharacterValidity(true)}"
+  调用: Text  比较语境: False
+- en: "IsInteractionAllowed: {MultiMode.IsInteractionAllowed()}"
+  调用: Text  比较语境: False
+- en: "GetPreferredCharacter: {MultiMode.GetPreferredCharacter()}"
+  调用: Text  比较语境: False
+- en: "IsAllRetainersHaveMoreThan15Mins: {MultiMode.IsAllRetainersHaveMoreThan15Mins()}"
+  调用: Text  比较语境: False
+- en: "Target ?? Preferred: {MultiMode.GetCurrentTargetCharacter() ?? MultiMode.GetPreferredCharacter()}"
+  调用: Text  比较语境: False
+- en: "LastLongin: {MultiMode.LastLogin:X16}"
+  调用: Text  比较语境: False
+- en: "AnyRetainersAvailable: {MultiMode.AnyRetainersAvailable()}"
+  调用: Text  比较语境: False
+- en: "IsAnySelectedRetainerFinishesWithin, 60: {MultiMode.IsAnySelectedRetainerFinishesWithin(60)}"
+  调用: Text  比较语境: False
+- en: "IsAnySelectedRetainerFinishesWithin, 5*60: {MultiMode.IsAnySelectedRetainerFinishesWithin(5 * 60)}"
+  调用: Text  比较语境: False
+
+### 文件: AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/24_RetainerTable.json
+仍是英文的字面量：
+- en: "{Censor.Retainer(ret.Name)}"
+  调用: Checkbox  比较语境: False
+- en: "{data.CID}{ret.Name}"
+  调用: None  比较语境: False
+- en: "{Lang.CharLevel}{ret.Level}"
+  调用: None  比较语境: False
+- en: "{Lang.CharItemLevel}{adata.Ilvl}"
+  调用: None  比较语境: False
+- en: "{(parts.Level != 0 ? $"
+  调用: Text  比较语境: False
+- en: ")}{parts.Name}"
+  调用:   比较语境: False
+- en: "{(!ret.HasVenture ? "
+  调用: Text  比较语境: False
+- en: " : Utils.ToTimeString(ret.GetVentureSecondsRemaining(C.TimerAllowNegative)))}"
+  调用:   比较语境: False
+- en: "{data.CID} {ret.Name} settings"
+  调用: None  比较语境: False
+- en: "{data.CID} {ret.Name}"
+  调用: IconButton  比较语境: False
+- en: "{data.CID} {ret.Name} planner"
+  调用: IconButton  比较语境: False

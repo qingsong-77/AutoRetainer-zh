@@ -1,0 +1,39 @@
+### 文件: AutoRetainer/Modules/OfflineDataManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/OfflineDataManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/08_OfflineDataManager.json
+仍是英文的字面量：
+- en: "Periodic.CalculateItemLevel"
+  调用: Throttle  比较语境: False
+- en: "Periodic.WriteOfflineData"
+  调用: Throttle  比较语境: False
+- en: "Periodic.SaveData"
+  调用: Throttle  比较语境: False
+
+### 文件: AutoRetainer/Modules/PriorityManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/PriorityManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/08_PriorityManager.json
+仍是英文的字面量：
+- en: "Setting FFXIV process priority to high."
+  调用: DebugLog  比较语境: False
+- en: "Restoring FFXIV process priority."
+  调用: DebugLog  比较语境: False
+
+### 文件: AutoRetainer/Modules/QuickSellItems.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/QuickSellItems.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/08_QuickSellItems.json
+仍是英文的字面量：
+- en: "QuickSellItems enabled"
+  调用: Information  比较语境: False
+- en: "Inventory hook: {inventoryType}, {slot}"
+  调用: Verbose  比较语境: False
+- en: "QuickSellItems disabled"
+  调用: Information  比较语境: False
+
+### 文件: AutoRetainer/Modules/Statistics/StatisticsFile.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Statistics/StatisticsFile.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/08_StatisticsFile.json
+仍是英文的字面量：
+- en: "Unnamed{Guid.NewGuid()}"
+  调用: None  比较语境: False
+- en: "Unnamed{Guid.NewGuid()}"
+  调用: None  比较语境: False

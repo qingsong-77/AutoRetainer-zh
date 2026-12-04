@@ -1,0 +1,113 @@
+{
+  "file": "AutoRetainer/AutoRetainer.cs",
+  "entries": [
+    {
+      "en": "AutoRetainer Startup",
+      "zh": "AutoRetainer 启动"
+    },
+    {
+      "en": "Multi Mode will be enabled in {C.MultiModeOnPluginLoadDelay} seconds. Click here to cancel.",
+      "zh": "多开模式将在 {C.MultiModeOnPluginLoadDelay} 秒后启用。点击此处取消。"
+    },
+    {
+      "en": "Debug mode {(config.Verbose ? \"enabled\" : \"disabled\")}",
+      "zh": "调试模式{(config.Verbose ? \"已启用\" : \"已禁用\")}"
+    },
+    {
+      "en": "Night mode {(C.NightMode ? \"enabled\" : \"disabled\")}",
+      "zh": "夜间模式{(C.NightMode ? \"已启用\" : \"已禁用\")}"
+    },
+    {
+      "en": "Could not find target character",
+      "zh": "找不到目标角色"
+    },
+    {
+      "en": "Failed to find suitable house",
+      "zh": "未能找到合适的房屋"
+    },
+    {
+      "en": "Failed to enter workshop",
+      "zh": "未能进入工房"
+    },
+    {
+      "en": "No valid housing NPC or retainer bell were found, or AutoRetainer is busy, or sale function is disabled",
+      "zh": "未找到可用的房屋 NPC 或传唤铃，或 AutoRetainer 正忙，或出售功能已被禁用"
+    },
+    {
+      "en": "AutoRetainer is busy or player is occupied.",
+      "zh": "AutoRetainer 正忙或玩家正处于忙碌状态。"
+    },
+    {
+      "en": "Glamour Log plugin is required for this function.",
+      "zh": "此功能需要 Glamour Log 插件。"
+    },
+    {
+      "en": "Shutdown timer cleared",
+      "zh": "关机计时已清除"
+    },
+    {
+      "en": "Timer can't be less than 10 seconds",
+      "zh": "计时不能少于 10 秒"
+    },
+    {
+      "en": "Shutting down in {time}",
+      "zh": "将在 {time} 后关机"
+    },
+    {
+      "en": "Reset completed",
+      "zh": "重置完成"
+    },
+    {
+      "en": "Attempting to set {field}={value}",
+      "zh": "正在尝试设置 {field}={value}"
+    },
+    {
+      "en": "Set bool {field}={value}",
+      "zh": "已设置布尔值 {field}={value}"
+    },
+    {
+      "en": "Set int {field}={value}",
+      "zh": "已设置整数 {field}={value}"
+    },
+    {
+      "en": "Set uint {field}={value}",
+      "zh": "已设置无符号整数 {field}={value}"
+    },
+    {
+      "en": "Set float {field}={value}",
+      "zh": "已设置浮点数 {field}={value}"
+    },
+    {
+      "en": "Set double {field}={value}",
+      "zh": "已设置双精度浮点数 {field}={value}"
+    },
+    {
+      "en": "Set nint {field}={value}",
+      "zh": "已设置 nint {field}={value}"
+    },
+    {
+      "en": "Set long {field}={value}",
+      "zh": "已设置长整数 {field}={value}"
+    },
+    {
+      "en": "Set ulong {field}={value}",
+      "zh": "已设置无符号长整数 {field}={value}"
+    },
+    {
+      "en": "Set string {field}={value}",
+      "zh": "已设置字符串 {field}={value}"
+    },
+    {
+      "en": "Set enum {field}={value}",
+      "zh": "已设置枚举 {field}={value}"
+    },
+    {
+      "en": "Open bell action cancelled",
+      "zh": "已取消开启传唤铃的操作"
+    },
+    {
+      "en": "Character does not have enough gil for teleport (has {InventoryManager.Instance()->GetInventoryItemCount(1)} gil). Multi mode disabled on this character.",
+      "zh": "角色没有足够的金币进行传送（当前拥有 {InventoryManager.Instance()->GetInventoryItemCount(1)} 金币）。已对该角色禁用多开模式。"
+    }
+  ]
+}

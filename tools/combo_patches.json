@@ -1,0 +1,105 @@
+{
+ "note": "ImGuiEx.EnumCombo 两参调用 -> EnumZh.Combo",
+ "patches": [
+  {
+   "file": "AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs",
+   "old": "ImGuiEx.EnumCombo(\"##mode\", ref C.MultiModeType)",
+   "new": "EnumZh.Combo(\"##mode\", ref C.MultiModeType)"
+  },
+  {
+   "file": "AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs",
+   "old": "ImGuiEx.EnumCombo(\"##gcHandin\", ref data.GCDeliveryType)",
+   "new": "EnumZh.Combo(\"##gcHandin\", ref data.GCDeliveryType)"
+  },
+  {
+   "file": "AutoRetainer/UI/MainWindow/WorkshopUI.cs",
+   "old": "ImGuiEx.EnumCombo(\"##vbeh\", ref adata.VesselBehavior)",
+   "new": "EnumZh.Combo(\"##vbeh\", ref adata.VesselBehavior)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugInventoryManagement.cs",
+   "old": "ImGuiEx.EnumCombo($\"type\", ref Type)",
+   "new": "EnumZh.Combo($\"type\", ref Type)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs",
+   "old": "ImGuiEx.EnumCombo(\"data2\", ref data2)",
+   "new": "EnumZh.Combo(\"data2\", ref data2)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+   "old": "ImGuiEx.EnumCombo(text, ref C.CutsceneSkipMode)",
+   "new": "EnumZh.Combo(text, ref C.CutsceneSkipMode)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo(\"##behavior\", ref MassBehavior)",
+   "new": "EnumZh.Combo(\"##behavior\", ref MassBehavior)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##hull{entry.GUID}\", ref entry.Part1)",
+   "new": "EnumZh.Combo($\"##hull{entry.GUID}\", ref entry.Part1)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##stern{entry.GUID}\", ref entry.Part2)",
+   "new": "EnumZh.Combo($\"##stern{entry.GUID}\", ref entry.Part2)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##bow{entry.GUID}\", ref entry.Part3)",
+   "new": "EnumZh.Combo($\"##bow{entry.GUID}\", ref entry.Part3)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##bridge{entry.GUID}\", ref entry.Part4)",
+   "new": "EnumZh.Combo($\"##bridge{entry.GUID}\", ref entry.Part4)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##behavior{entry.GUID}\", ref entry.VesselBehavior)",
+   "new": "EnumZh.Combo($\"##behavior{entry.GUID}\", ref entry.VesselBehavior)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##unlockmode{entry.GUID}\", ref entry.UnlockMode)",
+   "new": "EnumZh.Combo($\"##unlockmode{entry.GUID}\", ref entry.UnlockMode)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##firstSubBehavior{entry.GUID}\", ref entry.FirstSubVesselBehavior)",
+   "new": "EnumZh.Combo($\"##firstSubBehavior{entry.GUID}\", ref entry.FirstSubVesselBehavior)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+   "old": "ImGuiEx.EnumCombo($\"##firstSubUnlockmode{entry.GUID}\", ref entry.FirstSubUnlockMode)",
+   "new": "EnumZh.Combo($\"##firstSubUnlockmode{entry.GUID}\", ref entry.FirstSubUnlockMode)"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs",
+   "old": "ImGuiEx.EnumCombo(\"##cat2\", ref SelectedCategory2, nullName: \"All Categories\")",
+   "new": "EnumZh.Combo(\"##cat2\", ref SelectedCategory2, nullName: \"All Categories\")"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs",
+   "old": "ImGuiEx.EnumCombo(\"##cat\", ref SelectedCategory, nullName: \"All Categories\")",
+   "new": "EnumZh.Combo(\"##cat\", ref SelectedCategory, nullName: \"All Categories\")"
+  },
+  {
+   "file": "AutoRetainer/UI/UIUtils.cs",
+   "old": "ImGuiEx.EnumCombo(\"##selkeyman\", ref key)",
+   "new": "EnumZh.Combo(\"##selkeyman\", ref key)"
+  },
+  {
+   "file": "AutoRetainer/UI/Windows/VenturePlanner.cs",
+   "old": "ImGuiEx.EnumCombo(\"##cBeh\", ref adata.VenturePlan.PlanCompleteBehavior)",
+   "new": "EnumZh.Combo(\"##cBeh\", ref adata.VenturePlan.PlanCompleteBehavior)"
+  },
+  {
+   "file": "AutoRetainer/UI/Windows/VenturePlanner.cs",
+   "old": "ImGuiEx.EnumCombo(\"##unavail\", ref C.UnavailableVentureDisplay)",
+   "new": "EnumZh.Combo(\"##unavail\", ref C.UnavailableVentureDisplay)"
+  }
+ ]
+}

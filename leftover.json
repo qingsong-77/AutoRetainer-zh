@@ -1,0 +1,7265 @@
+{
+ "AutoRetainer/AutoRetainer.cs": [
+  {
+   "en": "Using custom FFXIVClientStructs",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "FFXIV instances: {cnt}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.Started",
+   "callee": "TryGet",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer v{P.GetType().Assembly.GetName().Version} is ready.",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.WasLoaded",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "Recorded venture start time = {offlineRetainerData.VentureBeginsAt}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Forcing to check for gil",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Debug mode {(config.Verbose ? ",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Night mode {(C.NightMode ? ",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Night mode {(C.NightMode ? ",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{x.Name}@{x.World}",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "Shutdown timer cleared",
+   "callee": "Print",
+   "cmp": false
+  },
+  {
+   "en": "Shutting down in {time}",
+   "callee": "Print",
+   "cmp": false
+  },
+  {
+   "en": "External addition to soft vendor list: {ExcelItemHelper.GetName(id)}",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "External removal from soft vendor list: {ExcelItemHelper.GetName(id)}",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "Retainer {retainer.Name} current venture={LastVentureID}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Last venture ID reset",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "ConditionWasEnabled = true",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Writing logout offline data...",
+   "callee": "Verbose",
+   "cmp": false
+  },
+  {
+   "en": "ConditionWasEnabled = false;",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Enabling plugin because WasEnabled is true",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Disabling plugin because AutoDisable is on",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Helpers/Censor.cs": [
+  {
+   "en": "African glass catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "African lungfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Airbreathing catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Airsac catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Alaska blackfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Algae eater ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Alligator gar",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "American sole ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Amur pike",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lophius piscatorius",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Angler catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Antarctic cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Antarctic icefish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Antenna codlet ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Arctic char",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Armored gurnard ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Armored searobin ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Armorhead catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Armoured catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Arrowtooth eel ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Asian carp",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Asiatic glassfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atka mackerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atlantic bonito",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atlantic cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atlantic herring",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atlantic salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atlantic sharpnose shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atlantic saury",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Atlantic silverside",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Australasian salmon ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Australian grayling",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Australian herring",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Australian lungfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Australian prowfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ayu sweetfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Baikal oilfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bala shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ballan wrasse",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bamboo shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Banded killifish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Banjo fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Banjo catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Barbus barbus",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Barbeled dragonfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Barbeled houndshark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Barbel-less catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Barred danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Basking shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bat ray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Beaked salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Beaked sandfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Beluga sturgeon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bengal danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bicolor goat fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bigeye squaretail",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bighead carp",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bigmouth buffalo",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bigscale pomfret",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black angelfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black dragonfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blackfin Tuna",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black neon tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blacktip reef shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black mackerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black scalyfin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black sea bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black scabbardfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black swallower",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Black triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blind goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blind shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blue catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blue danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blue-redstripe danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bluefin tuna",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blue gourami",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blue shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blue triggerfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Blue whiting",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bluntnose knifefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bluntnose minnow",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bobtail snipe eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bocaccio rockfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bombay duck",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bonnethead shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bramble shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bristlenose catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Broadband dogfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bronze corydoras",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Brook lamprey",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Brook stickleback",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Brook trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Brown trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Buffalo fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bullhead shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bull shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bull trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Bumblebee goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Japanese amberjack",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Burma danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Burrowing goby ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pentapodus nagasakiensis",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Butterfly ray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "California flyingfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "California halibut",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Canary rockfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cardinal tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cat shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Celebes rainbowfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Central mudminnow",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Chain pickerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Channel bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Channel catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cherry salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Chinook salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Chum salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Climbing catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Climbing gourami",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Climbing perch ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Clown loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Clown triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cobbler #Fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Coho salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Collared carpetshark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Collared dogfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Colorado squawfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Combtail gourami",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Combtooth blenny",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Common carp",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Common tunny",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Conger eel ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Convict blenny",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Convict cichlid",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cookie-cutter shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Coolie loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cownose ray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cow shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Creek chub",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Crevice kelpfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Crocodile icefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Crocodile shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Crucian carp",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cuckoo wrasse",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cusk-eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cutthroat eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Cutthroat trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Common dab",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Daggertooth pike conger",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Death Valley pupfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Deep sea eel ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Deep sea smelt ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Deepwater cardinalfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Deepwater flathead ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Deepwater stingray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Delta smelt ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Denticle herring ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Desert pupfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Devil ray ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dogfish shark ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dogteeth tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dojo loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dolly Varden trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dolphin fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dorab wolf-herring ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dragon goby ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Driftwood catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Duckbill eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dusky grouper",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dusky shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dwarf gourami ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dwarf loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Eagle ray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Earthworm eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Eel cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Eel-goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Eeltail catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Electric catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Electric eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Electric knifefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Electric ray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Elephant fish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Elephantnose fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ember parrotfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Emerald catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Emperor angelfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Emperor bream",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Eucla cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "European chub",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "European eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "European flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "European minnow",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "European perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "False brotula",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "False cat shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "False moray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "False trevally",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Fathead sculpin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Fire goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Finback cat shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Fire bar danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Flabby whale fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Flashlight fish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Flathead catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Flying gurnard",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Flying fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Forehead brooder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Four-eyed fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "French angelfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Freshwater eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Freshwater hatchetfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Freshwater shark ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Frigate mackerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Frilled shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Frogmouth catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Fusilier fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Galjoen fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ganges shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Garden eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ghost flathead",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ghost knifefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ghost pipefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ghost shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Giant danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Giant gourami",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Giant sea bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Gila trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Gizzard shad",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Glass catfish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Glass knifefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Glowlight danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Goblin shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Golden dojo",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Golden loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Golden shiner",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Golden trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Gopher rockfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Grass carp",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Gray mullet",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Gray reef shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Great white shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Green swordtail",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Dichotomyctere nigroviridis",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ground shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Grunt sculpin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Gulf menhaden",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Hammerhead shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Hardhead catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Harelip sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Herring smelt",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Hickory Shad",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Hillstream loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Hog sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Horn shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Stenodus nelma",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Jack #Fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Jack #Fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Jack Dempsey ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Japanese eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Jellynose fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Jewel tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "John Dory",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Kafue pike",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Kelp perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "King of the herrings ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "King-of-the-salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Kissing gourami",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Kuhli loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Labyrinth fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lake chub",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lake trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lake whitefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Largemouth bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Leaf Fish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lefteye flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lemon shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lemon sole",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lemon tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Leopard danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lined sole",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ling cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Loach catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Loach goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Loach minnow",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longfin dragonfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longfin escolar",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longfin smelt",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Long-finned char",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Long-finned pike",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Long-finned sand diver",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longjaw mudsucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longneck eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longnose chimaera",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longnose dace",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longnose lancetfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longnose sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Longnose whiptail catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Long-whiskered catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Lost River sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Loweye catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Luminous hake",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mackerel shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mahi-mahi",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mail-cheeked fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mako shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Man-of-war fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Manta ray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Marine hatchetfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Masu salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Megamouth shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Merluccid hake",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mexican golden trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Midshipman fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Minnow of the deep ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Modoc sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mola mola",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Monkeyface prickleback",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Moorish idol",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Moray eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Morid cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Moses sole",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mozambique tilapia",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mud catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mud minnow ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Murray cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mustache triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Mustard eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Naked-back knifefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Neon tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "New World rivuline",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "New Zealand sand diver",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "New Zealand smelt",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Nibble fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "North American darter",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "North American freshwater catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "North Pacific daggertooth",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Northern anchovy",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Northern clingfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Northern lampfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Northern pike",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Northern sea robin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Northern squawfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Northern stargazer",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Nurse shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ocean perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ocean sunfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Oceanic whitetip shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Old World knifefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Olive flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Orange roughy",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Orangespine unicorn fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Orangestriped triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Orbicular batfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Orbicular velvetfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Oregon chub",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Oriental loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Owens pupfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific albacore",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific hake",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific herring",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific lamprey",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific rudderfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific saury",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pacific viperfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pancake batfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Iridescent shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Paradise fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Parasitic catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Peacock flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pearl danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pearl perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pelagic cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pelican eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pelican gulper",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pencil catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Peppered corydoras",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Peters' elephantnose fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pike conger",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pike eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pilot fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pink salmon ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pirate perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Plownose chimaera",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pompano dolphinfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Popeye catalufa",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Porbeagle shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Port Jackson shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Prickly shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Pygmy sunfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Queen danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Queen parrotfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Queen triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Raccoon butterfly fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rainbow trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rock gunnel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Razorback sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Red grouper",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Red salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Red Snapper ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Redfin perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Redhorse sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Redlip blenny",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Redmouth whalefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Redtooth triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Red velvetfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Red whalefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Reef triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Requiem shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ribbon eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Ribbon sawtail fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rice eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Riffle dace",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Righteye flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rio Grande perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "River loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "River shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "River stingray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Roach #Animals",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Roanoke bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rock bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rock beauty",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rock cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rocket danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rockweed gunnel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rough scad",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Rough sculpin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Round herring",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Round stingray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Round whitefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Russian sturgeon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sabretooth #Animals",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Saber-toothed blenny",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sabertooth fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sacramento blackfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sacramento splittail",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sailfin silverside",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Salmon shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sandbar shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand dab",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand diver ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand knifefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand lance",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand stargazer",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand tiger",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sand tilefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sandbar shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sarcastic fringehead",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sargassum fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Saw shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sawtooth eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Scabbard fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Scaly dragonfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Scissortail rasbora ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea bass ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea bream",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea chub",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea devil ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Common seadragon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea lamprey",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea raven",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sea toad",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sevan trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sergeant major ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sharpnose puffer",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sheepshead minnow",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Shortnose chimaera",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Shortnose sucker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Shovelnose sturgeon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Siamese fighting fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Silver carp",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Silver dollar ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Silver dory",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Silver hake",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Silvertip tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sind danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sixgill ray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sixgill shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Skipjack tuna",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Slender mola",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Slender snipe eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sleeper #Biology",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sleeper shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Slimy mackerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Slimy sculpin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Smalleye squaretail",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Smalltooth sawfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Smelt-whiting",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Smooth dogfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Snake eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Snake mackerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Snipe eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Snubnose eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Snubnose parasitic eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sockeye salmon",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "South American darter",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "South American lungfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Southern Dolly Varden",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Southern flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Southern hake",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Southern sandfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Southern smelt",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spaghetti eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spanish mackerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Speckled trout ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spiny basslet",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spiny dogfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spiny dwarf catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spiny eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spotted climbing perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spotted danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Spottail pinfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Squarehead catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Staghorn sculpin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Starry flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Stoneroller minnow",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Stream catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Striped bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Striped burrfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Suckermouth armored catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Summer flounder",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Sundaland noodlefish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Surf sardine",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Swamp-eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tadpole cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tadpole fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Temperate bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Temperate ocean-bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Temperate perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tenuis tetra",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Thorny catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Threadfin bream",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Thread-tail",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Three spot gourami",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Threespine stickleback",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Three-toothed puffer",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Thresher shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tidewater goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tiger barb",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tiger shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tiger shovelnose catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Titan triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tommy ruff",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tompot blenny",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Torrent catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Torrent fish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Triplefin blenny",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tripod fish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Trout cod",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Trout-perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tube-eye",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tube-snout ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Tui chub",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Two spotted goby",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Unicorn fish ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Upside-down catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Velvet belly lanternshark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Velvet catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Vermilion snapper",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Walking catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Walleye pollock",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Warty angler",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Weasel shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Wels catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Whale catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Whale shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "White croaker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "White marlin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "White shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Whitetip reef shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Wolf-eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Wolf-herring",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Worm eel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow-and-black triplefin",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowback fusilier",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowbanded perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow bass",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowedge grouper",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow-edged moray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow-eye mullet",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowhead jawfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowfin croaker",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowfin cutthroat trout",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowfin grouper",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowfin tuna",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowfin pike",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowfin surgeonfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowfin tuna",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow jack",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowmargin triggerfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow moray",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow perch",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowtail amberjack",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowtail barracuda",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowtail clownfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowtail horse mackerel",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowtail kingfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowtail snapper",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow tang",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellow weaver ",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Yellowtail catfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra bullhead shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra danio",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra lionfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra loach",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra oto",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra pleco",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra shark",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra tilapia",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Zebra turkeyfish",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{Adjectives[n1]} {Animals[n2]}@{Worlds[w]}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{name}@{world}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{Adjectives[n1]} {Animals[n2]}",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Helpers/Utils.cs": [
+  {
+   "en": "Submersible-enabled characters count: {cnt.Count()}, grandfathering result: {C.ShouldGrandfatherSubmarineCharacterCount}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Submersible-enabled characters count: {cnt.Count()}, grandfathering result: {C.ShouldGrandfatherSubmarineCharacterCount}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{itemId}_mirageset",
+   "callee": "Get",
+   "cmp": false
+  },
+  {
+   "en": "this function",
+   "callee": "NotifyIfLifestreamIsNotInstalled",
+   "cmp": false
+  },
+  {
+   "en": "{thisRef.Name}@{thisRef.World}",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "Cleanup plan: {thisRef.InventoryCleanupPlan}",
+   "callee": "Trace",
+   "cmp": false
+  },
+  {
+   "en": "Cleanup plan found: {plan.DisplayName} - {plan.GUID}",
+   "callee": "Trace",
+   "cmp": false
+  },
+  {
+   "en": "Default IM settings",
+   "callee": "Trace",
+   "cmp": false
+  },
+  {
+   "en": "DoesInventoryHaveMatchingItems: Found category: {data.ItemUICategory.ValueNullable?.Name} ({data.ItemUICategory.RowId}) count: {cnt}>{x.AmountToKeep} from item {data.GetName(true)}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "DoesInventoryHaveMatchingItems: Found item: {ExcelItemHelper.GetName(x, true)}, amount {cnt}>{plan.EntrustItemsAmountToKeep.SafeSelect(x)}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "Could not determite accessed grand company",
+   "callee": "InvalidOperationException",
+   "cmp": false
+  },
+  {
+   "en": "[TED] [CrystalDebugData] in {type} slot {i} found incomplete stack: {ExcelItemHelper.GetName(itemId, true)} q={item->Quantity} canFit={ret}",
+   "callee": "Add",
+   "cmp": false
+  },
+  {
+   "en": "[TED] [DebugData] in {type} slot {i} found incomplete stack: {ExcelItemHelper.GetName(itemId, true)} q={item->Quantity} canFit={ret}",
+   "callee": "Add",
+   "cmp": false
+  },
+  {
+   "en": "[TED] [DebugData] in {type} slot {i} is empty, canFit={data.Value.StackSize}",
+   "callee": "Add",
+   "cmp": false
+  },
+  {
+   "en": "IsItemSellableByHardList: {ExcelItemHelper.GetName(item)} x{quantity}",
+   "callee": "Trace",
+   "cmp": false
+  },
+  {
+   "en": "Step 3 : {Data.GetIMSettings().IMAutoVendorHardIgnoreStack.Select(x => ExcelItemHelper.GetName(x, true)).Print()}",
+   "callee": "Trace",
+   "cmp": false
+  },
+  {
+   "en": "Step 4 ({ret})",
+   "callee": "Trace",
+   "cmp": false
+  },
+  {
+   "en": "Random regenerated: {Random}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "{s.Value->Name.Read()}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "Entries: {new AddonMaster.SelectString(addon).Entries.Select(x => x.Text).Print(",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "Entry found: {entry}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TrySelectSpecificEntry: selecting {entry}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "NotificationMaster.TrayIconManager",
+   "callee": "GetType",
+   "cmp": false
+  },
+  {
+   "en": "SelectYesno {text} addon {i} by predicate",
+   "callee": "Verbose",
+   "cmp": false
+  },
+  {
+   "en": "SelectYesno {s.Print()} addon {i}",
+   "callee": "Verbose",
+   "cmp": false
+  },
+  {
+   "en": "{t.Hours:D2}{d}{t.Minutes:D2}{d}{t.Seconds:D2}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "GetNearestWorkshopEntrance: Begin",
+   "callee": "ExtraLog",
+   "cmp": false
+  },
+  {
+   "en": "GetNearestWorkshopEntrance: Scanning object table: object={x}, targetable={x.IsTargetable}",
+   "callee": "ExtraLog",
+   "cmp": false
+  },
+  {
+   "en": "GetNearestWorkshopEntrance: check passed, object={x}, targetable={x.IsTargetable}, distance={distance}",
+   "callee": "ExtraLog",
+   "cmp": false
+  },
+  {
+   "en": "GetNearestWorkshopEntrance: distance is less than current {currentDistance}, assigning from {currentObject}, object={x}, targetable={x.IsTargetable}, distance={distance}",
+   "callee": "ExtraLog",
+   "cmp": false
+  },
+  {
+   "en": "GetNearestWorkshopEntrance: End with distance={currentDistance}, obj={currentObject}",
+   "callee": "ExtraLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Helpers/VentureUtils.cs": [
+  {
+   "en": "{VentureUtils.GetFancyVentureName(v, data, ret, out _)}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{VentureUtils.GetFancyVentureName(v, data, ret, out _)}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{VentureUtils.GetFancyVentureName(v, data, ret, out _)}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "Adjusted venture ID {next}->{adj}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Not completed or restarting",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Venture id is not zero, next={next}, ventureID={ret.VentureID}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Assigning field exploration: {next}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Assigning quick: {next}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Assigning hunt: {next}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Venture not assigned",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Assigning field exploration: {next}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Assigning quick: {next}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Assigning hunt: {next}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "{Lang.CharLevel}{r.Level} ",
+   "callee": null,
+   "cmp": true
+  },
+  {
+   "en": "x{r.Yield} {r.YieldStars}",
+   "callee": null,
+   "cmp": true
+  },
+  {
+   "en": "{left}{lvls}{r.Name}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": ".Repeat(retp.YieldRate)}{",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": ".Repeat(4 - retp.YieldRate)}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<RetainerTaskRandom>().GetRowOrDefault(task.Value.Task.RowId)?.Name.ToDalamudString().GetText()}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<RetainerTaskNormal>().GetRowOrDefault(task.Value.Task.RowId)?.Item.ValueNullable?.Name.ToDalamudString().GetText()}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": " {x.Min}-{x.Max}.",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "  {x.Min}～{x.Max}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": " {x.Min} - {x.Max}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": " {x.Min} à {x.Max}",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Helpers/YesAlready.cs": [
+  {
+   "en": "Yes Already",
+   "callee": "TryGetDalamudPlugin",
+   "cmp": false
+  },
+  {
+   "en": "YesAlready.Service",
+   "callee": "GetStaticFoP",
+   "cmp": false
+  },
+  {
+   "en": "Yes Already",
+   "callee": "TryGetDalamudPlugin",
+   "cmp": false
+  },
+  {
+   "en": "YesAlready.Service",
+   "callee": "GetStaticFoP",
+   "cmp": false
+  },
+  {
+   "en": "Yes Already",
+   "callee": "TryGetDalamudPlugin",
+   "cmp": false
+  },
+  {
+   "en": "YesAlready.Service",
+   "callee": "GetStaticFoP",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Internal/FFXIVInstanceMonitor.cs": [
+  {
+   "en": "session.lock",
+   "callee": "Combine",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs": [
+  {
+   "en": "Sold slot {Task}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Enqueueing {task} for soft sale",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Enqueueing {task} for hard sale",
+   "callee": "Information",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Internal/InventoryManagement/NpcSaleManager.cs": [
+  {
+   "en": "Could not find housing NPC",
+   "callee": "InvalidOperationException",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Internal/InventoryManagement/SellSlotTask.cs": [
+  {
+   "en": "[InventoryType={InventoryType},Slot={Slot},Item={ExcelItemHelper.GetName(ItemID, true)} x{Quantity}]",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Internal/Memory.cs": [
+  {
+   "en": "RetainerItemCommandDetour: {AgentRetainerItemCommandModule:X16}, slot={slot}, type={inventoryType}, a4={a4}, command={command}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "SellItemDetour: {inventorySlot}, {a2}, {a3}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Attempted to sell protected item: {ExcelItemHelper.GetName(slotPtr->ItemId)}",
+   "callee": "InvalidOperationException",
+   "cmp": true
+  },
+  {
+   "en": "Could not find Shop.",
+   "callee": "InvalidOperationException",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/BailoutManager.cs": [
+  {
+   "en": "Character postprocess locked by {SchedulerMain.CharacterPostProcessLocked}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Retainer postprocess locked by {SchedulerMain.RetainerPostProcessLocked}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "\\nPrompt: {new AddonMaster.SelectYesno(addon).Text}",
+   "callee": null,
+   "cmp": true
+  },
+  {
+   "en": "\\nPrompt: {new AddonMaster.SelectString(addon).Text}",
+   "callee": null,
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/Modules/EzIPCManagers/IPC_GCContinuation.cs": [
+  {
+   "en": "{Svc.PluginInterface.InternalName}.GC",
+   "callee": "Init",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/EzIPCManagers/IPC_PluginState.cs": [
+  {
+   "en": "{Svc.PluginInterface.InternalName}.PluginState",
+   "callee": "Init",
+   "cmp": false
+  },
+  {
+   "en": "{x.Name}@{x.World}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/FCPointsUpdater.cs": [
+  {
+   "en": "Clicking button {num}",
+   "callee": "Debug",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/FPSManager.cs": [
+  {
+   "en": "FPS restrictions restored",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "FPS restrictions removed",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "FPS restrictions restored",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "ChillFrames.StopRequests",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "ChillFrames.StopRequests",
+   "callee": "",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/GcHandin/AutoGCHandin.cs": [
+  {
+   "en": "Handin.HandleConfirmation",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Delivering Item",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Handin.Yesno",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "SelectYesno encountered: {str}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Selecting yes",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Handin.HandleConfirmation",
+   "callee": "Check",
+   "cmp": false
+  },
+  {
+   "en": "Item {itemName} was not found in inventory",
+   "callee": "GCHandinInterruptedException",
+   "cmp": false
+  },
+  {
+   "en": "Handing in item {itemName} for {nextItem.Value.Seals} seals (index={nextItem.Value.Index})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Auto GC handin completed",
+   "callee": "GCHandinInterruptedException",
+   "cmp": false
+  },
+  {
+   "en": "Too many seals, please spend them",
+   "callee": "GCHandinInterruptedException",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/GcHandin/GCContinuation.cs": [
+  {
+   "en": "Don't use it",
+   "callee": "Obsolete",
+   "cmp": false
+  },
+  {
+   "en": "Don't use it",
+   "callee": "Obsolete",
+   "cmp": false
+  },
+  {
+   "en": "Don't use it",
+   "callee": "Obsolete",
+   "cmp": false
+  },
+  {
+   "en": "Venture amount is too low, is {set}, expected 1 or more",
+   "callee": "Exception",
+   "cmp": false
+  },
+  {
+   "en": "Setting {set} ventures",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "GCCont.OpenItem",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/IPC.cs": [
+  {
+   "en": "IPC init",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.Init",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetSuppressed",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.SetSuppressed",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetMultiModeEnabled",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.SetMultiModeEnabled",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.SetVenture",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetOfflineCharacterData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.WriteOfflineCharacterData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetAdditionalRetainerData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.WriteAdditionalRetainerData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetRegisteredCIDs",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "IPC Shutdown",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.Init",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetSuppressed",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.SetSuppressed",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetMultiModeEnabled",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.SetMultiModeEnabled",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.SetVenture",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetOfflineCharacterData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.WriteOfflineCharacterData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetAdditionalRetainerData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.WriteAdditionalRetainerData",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.GetRegisteredCIDs",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "Received retainer postprocess request finish",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Received character postprocess request finish",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Retainer Postprocess request from {pluginName} already exist",
+   "callee": "Exception",
+   "cmp": false
+  },
+  {
+   "en": "Retainer Postprocess requested from {pluginName}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Character Postprocess request from {pluginName} already exist",
+   "callee": "Exception",
+   "cmp": false
+  },
+  {
+   "en": "Character Postprocess requested from {pluginName}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Setting {field.Name} to {field.GetValue(data)}",
+   "callee": "Verbose",
+   "cmp": false
+  },
+  {
+   "en": "Setting {field.Name} to {field.GetValue(data)}",
+   "callee": "Verbose",
+   "cmp": false
+  },
+  {
+   "en": "Firing FireSendRetainerToVentureEvent for {retainer}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Firing FireRetainerPostprocessTaskRequestEvent for {retainer}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Firing FireRetainerPostprocessEvent for {retainer} for plugin {pluginName}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Firing FireCharacterPostprocessTaskRequestEvent",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Firing FireCharacterPostprocessEvent for plugin {pluginName}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/MiniTA.cs": [
+  {
+   "en": "Skip_Yesno_{m.Text}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Confirming repair",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Confirming registration",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Selecting cutscene skipping",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Ok: {m.Text} || {m.Text.ContainsPartOf(Svc.Data.GetExcelSheet<Lobby>().GetRow(618).Text)}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "Addon{(nint)m.Addon}",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Multi/HouseEnterTask.cs": [
+  {
+   "en": "Enabling automove",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "HET.SelectYesno",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Select yes",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "HET.SelectYesno",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Confirmed going to apartment",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "HET.LockonBell",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "HET.SetTargetBell",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Setting bell target ({bell})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Dist {Vector3.Distance(Player.Object.Position, bell.Position)}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "Disabling automove",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Multi/MultiMode.cs": [
+  {
+   "en": "ExpertDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "CabinetDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "MirageDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "ProperOnLogin: {Svc.ClientState.LocalPlayer}, residential area, scheduling HET",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "ExpertDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "CabinetDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "MirageDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "Multi Mode",
+   "callee": "NotifyIfLifestreamIsNotInstalled",
+   "cmp": false
+  },
+  {
+   "en": "Could not shutdown the game normally, forcing exit",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "Error while automatically logging in: {error}",
+   "callee": "Error",
+   "cmp": false
+  },
+  {
+   "en": "ExpertDeliver_{Data.Identity}",
+   "callee": "Check",
+   "cmp": false
+  },
+  {
+   "en": "CabinetDeliver_{Data.Identity}",
+   "callee": "Check",
+   "cmp": false
+  },
+  {
+   "en": "MirageDeliver_{Data.Identity}",
+   "callee": "Check",
+   "cmp": false
+  },
+  {
+   "en": "CabinetDeliver_{Data.Identity}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "MirageDeliver_{Data.Identity}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "ExpertDeliver_{Data.Identity}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Single MultiMode is finished.",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Enqueueing relog",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Relog command success",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Added interaction because of relogging (state: {Interactions.Print()})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Enqueueing logoff",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Logoff command success",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Added interaction because of logging off (state: {Interactions.Print()})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "ExpertDeliver_{Data.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "CabinetDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "MirageDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "Enqueueing interaction with panel",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Added interaction because of interacting (state: {Interactions.Print()})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "ExpertDeliver_{Data.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "CabinetDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "MirageDeliver_{Data?.Identity}",
+   "callee": "Reset",
+   "cmp": false
+  },
+  {
+   "en": "Enqueueing interaction with bell",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Added interaction because of interacting (state: {Interactions.Print()})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Would change character to {data?.NameWithWorldCensored ?? ",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.WasLoaded",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{s.Name}@{s.World}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Multi/TaskNeoHET.cs": [
+  {
+   "en": "Enqueued HouseEnterTask from {new StackTrace().GetFrames().Select(x => x.GetMethod()?.Name).Prepend(",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Wait Until entered workshop",
+   "callee": "<arrow>",
+   "cmp": true
+  },
+  {
+   "en": "Select tab {i}",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "Wait for FC chest ready {i}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/NewYesAlreadyManager.cs": [
+  {
+   "en": "YesAlready unlocked",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "YesAlready locked",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "YesAlready.StopRequests",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "YesAlready.StopRequests",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "YesAlready.StopRequests",
+   "callee": "",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/OfflineDataManager.cs": [
+  {
+   "en": "Periodic.CalculateItemLevel",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Periodic.WriteOfflineData",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Periodic.SaveData",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/PriorityManager.cs": [
+  {
+   "en": "Setting FFXIV process priority to high.",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Restoring FFXIV process priority.",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/QuickSellItems.cs": [
+  {
+   "en": "QuickSellItems enabled",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Inventory hook: {inventoryType}, {slot}",
+   "callee": "Verbose",
+   "cmp": false
+  },
+  {
+   "en": "QuickSellItems disabled",
+   "callee": "Information",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Statistics/StatisticsFile.cs": [
+  {
+   "en": "Unnamed{Guid.NewGuid()}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Unnamed{Guid.NewGuid()}",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Statistics/StatisticsFileWrapper.cs": [
+  {
+   "en": "{CID:X16}_{RetainerName}.statistic.json",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Statistics/StatisticsManager.cs": [
+  {
+   "en": "Amount parsed: {amt}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Single item {x}",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/TextAdvanceManager.cs": [
+  {
+   "en": "TextAdvance unlocked",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "TextAdvance locked",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "TextAdvance.StopRequests",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "TextAdvance.StopRequests",
+   "callee": "",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperScheduler.cs": [
+  {
+   "en": "Changing submersible plan",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "DoWorkshopPanelTick.RegisterSub",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "ChangeTo {neededParts[slot]}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperTasks.cs": [
+  {
+   "en": "Voyage.SelectManagement",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.RegisterSub",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Found yesno, register request success",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Registering sub",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "VoyageScheduler.ChangeComponent{slot}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Executing ContextIconMenu change request on slot {slot} ",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Executing CompanyCraftSupply request on slot {slot} ",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Closing components window (CompanyCraftSupply)",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs": [
+  {
+   "en": "Airship part swap not implemented yet",
+   "callee": "NotImplementedException",
+   "cmp": true
+  },
+  {
+   "en": "Change: {vesselName}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Change - {partsData.GUID}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "index: {slotIndex}, id: {slot->ItemId}, swap: {requiredPart}",
+   "callee": "Add",
+   "cmp": false
+  },
+  {
+   "en": "Invalid slot index",
+   "callee": "ArgumentOutOfRangeException",
+   "cmp": true
+  },
+  {
+   "en": "Invalid slot index",
+   "callee": "ArgumentOutOfRangeException",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskCalculateAndPickBestExpRoute)} (plan: {unlock})",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Prioritized point list: {prioList.Select(x => $",
+   "callee": "Log",
+   "cmp": true
+  },
+  {
+   "en": "Could not calculate best path.",
+   "callee": "Exception",
+   "cmp": false
+  },
+  {
+   "en": "Adding point: {VoyageUtils.GetSubmarineExplorationName(prioList[0].point)} ({prioList[0].justification})",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Path {best.Value.path.Select(z => $",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Map {map} skipped because it has no zones to unlock",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Path was null. Retrying without plan...",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Path {path.Select(z => $",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskChangeComponents.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskChangeComponents)}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Change {index}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskContinueHET.cs": [
+  {
+   "en": "HET.SelectEnterWorkshop",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Confirmed going to workhop",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskDeployAndSkipCutscene.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskDeployAndSkipCutscene)} validate={validate}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskCalculateAndPickBestExpRoute)} (plan: {unlock})",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.SelectDeploy",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Deploy",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Deploy",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnPointPlan.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskDeployOnPointPlan)} (plan: {unlock})",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "PickFromPlan({unlock})",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "points: {points.Select(x => $",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnUnlockRoute.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskDeployOnUnlockRoute)} (plan: {unlock})",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "PickFromPlanOrCalc({unlock}, {mode})",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "GetPrioritizedPointList: {points.Select(x => $",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskFinalizeVessel.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskFinalizeVessel)} name={name}, type={type}, quit={quit}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentComponentsChange.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskIntelligentComponentsChange)}, name={name}, type={type}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Change check log: {(log.Count > 0 ? log.Join(",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentRepair.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskIntelligentRepair)}, name={name}, type={type}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Repair check log: {log.Join(",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskInteractWithNearestPanel)} interact={interact}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskPickSubmarineRoute.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskPickSubmarineRoute)}, map={map}, points={points.Print()}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "PickMap({map})",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "PickPoint({name})",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "Task enqueued (immediate): {nameof(TaskPickSubmarineRoute)}, map={map}, points={points.Print()}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "PickMap({map})",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "PickPoint({name})",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskQuitMenu.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskQuitMenu)}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskRedeployPreviousLog)}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskRedeployVessel.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskRedeployVessel)} name={name}, type={type}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskRepairAll.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskRepairAll)}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Repair {itemIndex}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/Tasks/TaskSelectVesselByName.cs": [
+  {
+   "en": "Task enqueued: {nameof(TaskSelectVesselByName)} ({name})",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "TaskSelectVesselByName: {name}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageCalculator/Build.cs": [
+  {
+   "en": "{HullIdentifier}{SternIdentifier}{BowIdentifier}{BridgeIdentifier}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{identifier.Replace(",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{Rank} - {this}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{HullIdentifier}{SternIdentifier}{BowIdentifier}{BridgeIdentifier}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{identifier.Replace(",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{ToIdentifier((ushort)(partId - 20))}+",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "{ToIdentifier((ushort)(partId - 20))}+",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "{ToIdentifier((ushort)(partId - 20))}+",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "{ToIdentifier((ushort)(partId - 20))}+",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "{ToIdentifier((ushort)(partId - 20))}+",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs": [
+  {
+   "en": "Starting to get best path for map {mapId}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs": [
+  {
+   "en": "Map {x}: {best.Value.path.Select(z => $",
+   "callee": "Information",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageCalculator/SubmarineExplorationPretty.cs": [
+  {
+   "en": "{Svc.Data.GetExcelSheet<SubmarineExploration>(ClientLanguage.Japanese).GetRowOrDefault(Row.RowId)?.Location}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "[{Svc.Data.GetExcelSheet<SubmarineExploration>(ClientLanguage.Japanese).GetRowOrDefault(Row.RowId)?.Location}] ",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs": [
+  {
+   "en": "{span.Minutes:D2}:{span.Seconds:D2}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageMain.cs": [
+  {
+   "en": "Entered voyage panel",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "<!> Enabled voyage scheduler",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "<!> Exited voyage panel, disabled voyage scheduler",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.WriteOfflineData",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "DoWorkshopPanelTick.EnqueuePanelSelector",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "DoWorkshopPanelTick.EnqueuePanelSelector",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "DoWorkshopPanelTick.EnqueuePanelSelector",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Offline vessel data for {next}, {type} is null",
+   "callee": "NullReferenceException",
+   "cmp": false
+  },
+  {
+   "en": "DoWorkshopPanelTick.ScheduleResend",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "DoWorkshopPanelTick.ScheduleResend",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Unlock plan {x.Name} is set as enforced",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Enforcing plan {x.Name} on current submarine",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Override unlock mode to {UnlockMode.SpamOne}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Enqueued submersible registration",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "DoWorkshopPanelTick.ScheduleResendQuitPanel",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageScheduler.cs": [
+  {
+   "en": "Closing repair window (CompanyCraftSupply)",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Closing repair window (AirShipPartsMenu)",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "VoyageScheduler.TryRepair{slot}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Found yesno, repair request success",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Executing CompanyCraftSupply repair request on slot {slot} ",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Executing AirShipPartsMenu repair request on slot {slot} ",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Targeting workshop CP",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Locking on workshop CP",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Interact",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Interacting with workshop CP",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.SelectManagement",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.SelectManagement",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.ExitMainPanel",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.SelectViewPreviousLog",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Redeploy",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Redeploy_{(nint)addon}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Redeploy_{(nint)addon}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Deploy",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.CancelDeploy",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Voyage.Quit",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Modules/Voyage/VoyageUtils.cs": [
+  {
+   "en": "submarine slot from {VoyageUtils.GetSubmarineExplorationName(x.Key)}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{GetSubmarineExplorationName(x.Item1)} on the path to {GetSubmarineExplorationName(unlock.Key)} not unlocked",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageUtils.GetSubmarineExplorationName(x.Key)} not unlocked",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "No or unknown plan selected",
+   "callee": null,
+   "cmp": true
+  },
+  {
+   "en": "Plan {plan.GUID}",
+   "callee": null,
+   "cmp": true
+  },
+  {
+   "en": "{plan.GetMap()?.Name}: {plan.Points.Select(x => Svc.Data.GetExcelSheet<SubmarineExploration>(ClientLanguage.Japanese).GetRow(x).Location.ToString()).Join(",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "[Voyage] {text}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "index: {i}, id: {slot->ItemId}, cond: {slot->Condition}",
+   "callee": "Add",
+   "cmp": false
+  },
+  {
+   "en": "Item id for airship component was 0 ({i})",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "Could not retrieve vessel's index: {name} {type}",
+   "callee": "Exception",
+   "cmp": false
+  },
+  {
+   "en": "Could not retrieve vessel's index: {name} {type}",
+   "callee": "Exception",
+   "cmp": false
+  },
+  {
+   "en": "{t.Hours:D2}{dlm}{t.Minutes:D2}{dlm}{t.Seconds:D2}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Requested selection of {FullOrShortName} point.",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "  Reader initialized with {reader.Destinations.Count} destinations: {reader.Destinations.Select(x => $",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "  Comparing {i} {dest} with {FullOrShortName}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "    Found {FullOrShortName}, CanBeSelected = {dest.CanBeSelected}",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "    Negative comparison result",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "Requested selection of point by ID={which}.",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "  Reader initialized with {reader.Destinations.Count} destinations: {reader.Destinations.Select(x => $",
+   "callee": "Log",
+   "cmp": false
+  },
+  {
+   "en": "  Destination {dest}",
+   "callee": "Log",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/ArtisanManager.cs": [
+  {
+   "en": "Enabling AutoRetainer because of Artisan integration",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Handlers/PlayerWorldHandlers.cs": [
+  {
+   "en": "Set target to {x}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Interacted with {x}",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Handlers/RetainerHandlers.cs": [
+  {
+   "en": "Enforcing {Action.GetType().FullName} ",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "ClickResultReassign.WaitForButtonEnabled",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Clicked reassign",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskResult.WaitForButtonEnabled",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Clicked confirm",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "ClickAskAssign.WaitForButtonEnabled",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Clicked assign",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "ClickAskReturn.WaitForButtonEnabled",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Clicked return",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Clicked entrust duplicates {invName.Name} {invName.EntrustDuplicatesIndex}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Clicked duplicates confirm",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Clicked transfer progress close",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Percent must be between 1 and 100",
+   "callee": "ArgumentOutOfRangeException",
+   "cmp": true
+  },
+  {
+   "en": "Gil: {numGil}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Set gil to withdraw {gilToWithdraw} (total: {numGil})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Percent must be between 1 and 100",
+   "callee": "ArgumentOutOfRangeException",
+   "cmp": true
+  },
+  {
+   "en": "Gil: {numGil}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Set gil to deposit {gilToDeposit} (total: {numGil})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Amount must be 1 or higher",
+   "callee": "ArgumentOutOfRangeException",
+   "cmp": true
+  },
+  {
+   "en": "Gil: {numGil}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Set gil to deposit {gilToDeposit} (total: {numGil})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Swapping withdraw mode",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Clicked cancel",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply.InitWait",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply waiting (2)...",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply.InitWait",
+   "callee": "Check",
+   "cmp": false
+  },
+  {
+   "en": "Cnt: {list->ListLength}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Text: {text}, name: {name}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply.InitWait",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply waiting...",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply.InitWait",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply waiting (2)...",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply.InitWait",
+   "callee": "Check",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply.InitWait",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "RetainerTaskSupply waiting...",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Handlers/RetainerListHandlers.cs": [
+  {
+   "en": "Name can not be null or empty",
+   "callee": "Exception",
+   "cmp": false
+  },
+  {
+   "en": "Selecting retainer {retainer.Name} with index {retainer.Index}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Closing retainer window",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/SchedulerMain.cs": [
+  {
+   "en": "Plugin is enabled, reason: {reason}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Plugin disabled",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Using VentureOverride = {VentureOverride}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Next planned venture: {next}, current venture: {ret.VentureID}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Is last planned venture: {completed}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Next venture ID is zero, planner is to be disabled",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "Completed and behavior is {adata.VenturePlan.PlanCompleteBehavior}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Reassigning this venture and disabling planner",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Assigning quick venture",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Now disabling planner",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Scheduling closing and disabling plugin as MultiMode is running",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Scheduling closing as Artisan is running",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Scheduling plugin disabling (behavior={behavior})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Scheduling retainer list closing (behavior={behavior})",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Scheduling retainer list closing (multi mode)",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Behavior: {behavior}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Scheduling retainer list closing (behavior={behavior})",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs": [
+  {
+   "en": "GenericSelectByName({Lang.HuntingVentureNames})",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs": [
+  {
+   "en": "Wait until teleportation completed",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "Initiate GC delivery",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskDesynthItems.cs": [
+  {
+   "en": "Desynthing {ExcelItemHelper.GetName(ExcelItemHelper.Get(item->ItemId), true)} [Container={item->Container},Slot={item->Slot}]",
+   "callee": "Info",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskEntrustDuplicates.cs": [
+  {
+   "en": "Set WasOpen = false",
+   "callee": "Enqueue",
+   "cmp": false
+  },
+  {
+   "en": "Set WasOpen = false",
+   "callee": "Enqueue",
+   "cmp": false
+  },
+  {
+   "en": "Processing input numeric: {result} (max: {maxAmount})",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "[TED] From EntrustItems added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "[TED] From EntrustCategories added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "[TED] From retainer multistack duplicate added: {ExcelItemHelper.GetName(item->ItemId, true)}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "[TED] Item count for {ExcelItemHelper.GetName(item->ItemId, true)} = {itemCount}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "Processing input numeric: {result} (max: {maxAmount})",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "[TED] From EntrustItems added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "[TED] From EntrustCategories added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "[TED] From retainer multistack duplicate added: {ExcelItemHelper.GetName(item->ItemId, true)}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "[TED] Item count for {ExcelItemHelper.GetName(item->ItemId, true)} = {itemCount}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "REI SelectEntrust",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "SelectEntrust triggered",
+   "callee": "DebugLog",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskPostprocessCharacterIPC.cs": [
+  {
+   "en": "SchedulerMain.CharacterPostprocess contains: {SchedulerMain.CharacterPostprocess.Print()}, pluginToProcess = {pluginToProcess}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Character Postprocess task from {x}",
+   "callee": "<arrow>",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskPostprocessRetainerIPC.cs": [
+  {
+   "en": "SchedulerMain.RetainerPostprocess contains: {SchedulerMain.RetainerPostprocess.Print()}, pluginToProcess = {pluginToProcess}",
+   "callee": "DebugLog",
+   "cmp": false
+  },
+  {
+   "en": "Retainer Postprocess task from {x}",
+   "callee": "<arrow>",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskRecursiveItemDiscard.cs": [
+  {
+   "en": "{nameof(TaskRecursiveItemDiscard)} master task",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs": [
+  {
+   "en": "Finished purchasing Ceruleum Tanks",
+   "callee": "TryNotify",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskSelectRetainer.cs": [
+  {
+   "en": "RetainerListHandlers.SelectRetainerByName({name})",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "Utils.TryGetCurrentRetainer",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskTeleportToProperty.cs": [
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Already in workshop",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Fail because already next to retainer bell",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "CanShared: {canShared}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Teleport: fc=true, canShared={canShared}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Teleport: fc=false, canShared={canShared}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Simple Teleport: fc=true, canShared={canShared}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Simple Teleport: fc=false, canShared={canShared}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging.",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "Upon returning home, apartment not found. Aborting and retrying.",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging.",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Success, going to inn",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Success, fallback enqueue HET into house",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Success, fallback enqueue HET into apartment",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Failed, completely fell through logic",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Failed, already in house",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Success, enter house and skip teleport",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging.",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Success, full sequence",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Simple failed, no property found",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Simple failed, already in house",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Simple success, enqueued HET",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging.",
+   "callee": "Warning",
+   "cmp": false
+  },
+  {
+   "en": "TeleportTask: {isSubmersibleOperation} | Simple success, full sequence",
+   "callee": "Debug",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Scheduler/Tasks/TaskVendorItems.cs": [
+  {
+   "en": "InventorySpaceManager.SafeSellSlot({x})",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/AddonWatcher.cs": [
+  {
+   "en": "Setting exchange mode to {Data.GCDeliveryType} ({*ptr}->{newValue})",
+   "callee": "Information",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/AetherBagsManager.cs": [
+  {
+   "en": "{Svc.PluginInterface.Manifest.InternalName}_{ECommonsMain.InstanceUniqueId:X8}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/AnomalyWindow.cs": [
+  {
+   "en": "{x.Date.ToLocalTime()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{Censor.Character(x.Character)}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/CabinetManager.cs": [
+  {
+   "en": "Store cabinet item {ExcelItemHelper.GetName(cabItem.Value.Item.RowId, true)}, result={result}",
+   "callee": "Debug",
+   "cmp": false
+  },
+  {
+   "en": "StoreCabinet{cabItem}",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/IpcConfigValuesProvider.cs": [
+  {
+   "en": "AutoRetainer.GetConfig.{fieldName}",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/MirageManager.cs": [
+  {
+   "en": "Close{name}addon",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/PluginTerminator.cs": [
+  {
+   "en": "Bossmod presets shutdown",
+   "callee": "Debug",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/Services/TitleScreenButton.cs": [
+  {
+   "en": "autoretainer.png",
+   "callee": "Combine",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs": [
+  {
+   "en": " [{SchedulerMain.Reason}]",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{P.Name} {P.GetType().Assembly.GetName().Version}{prefix} | {FormatToken(tokenRem)}###AutoRetainer",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs": [
+  {
+   "en": "{data.Name}@{data.World}",
+   "callee": "if",
+   "cmp": true
+  },
+  {
+   "en": "popup{data.CID}",
+   "callee": "OpenPopup",
+   "cmp": false
+  },
+  {
+   "en": "{data.Name}@{data.World}",
+   "callee": "Copy",
+   "cmp": false
+  },
+  {
+   "en": "popup{data.CID}",
+   "callee": "BeginPopup",
+   "cmp": false
+  },
+  {
+   "en": "{data.CID}{ret.Name}",
+   "callee": "TryGetValue",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs": [
+  {
+   "en": "{Censor.Retainer(ret.Name)}",
+   "callee": "Checkbox",
+   "cmp": false
+  },
+  {
+   "en": "{data.CID}{ret.Name}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{Lang.CharLevel}{ret.Level}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{Lang.CharItemLevel}{adata.Ilvl}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{(parts.Level != 0 ? $",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": ")}{parts.Name}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{(!ret.HasVenture ? ",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": " : Utils.ToTimeString(ret.GetVentureSecondsRemaining(C.TimerAllowNegative)))}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{data.CID} {ret.Name} settings",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{data.CID} {ret.Name}",
+   "callee": "IconButton",
+   "cmp": false
+  },
+  {
+   "en": "{data.CID} {ret.Name} planner",
+   "callee": "IconButton",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/MainWindow/SharedUI.cs": [
+  {
+   "en": "{Censor.Character(data.Name)} {overrideTitle ?? ",
+   "callee": "CollapsingHeader",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/MainWindow/TroubleshootingUI.cs": [
+  {
+   "en": "{x.Name}@{x.World}",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "{x.Name}@{x.World}",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "{Censor.Character(x.Name)} - {Censor.Retainer(ret.Name)}",
+   "callee": "Add",
+   "cmp": true
+  },
+  {
+   "en": "{Censor.Character(x.Name)} - {Censor.Retainer(ret.Name)}",
+   "callee": "Add",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/UI/MainWindow/WorkshopUI.cs": [
+  {
+   "en": "{data.Name}@{data.World}",
+   "callee": "if",
+   "cmp": true
+  },
+  {
+   "en": "Player{data.CID}",
+   "callee": "PushID",
+   "cmp": false
+  },
+  {
+   "en": "popup{data.CID}",
+   "callee": "OpenPopup",
+   "cmp": false
+  },
+  {
+   "en": "popup{data.CID}",
+   "callee": "BeginPopup",
+   "cmp": false
+  },
+  {
+   "en": "WorkshopUI planner button",
+   "callee": "LineCentered",
+   "cmp": false
+  },
+  {
+   "en": "{vessel.Name}##sub",
+   "callee": "CollectionCheckbox",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageUtils.GetSubmarineExploration(x)?.FancyDestination()}",
+   "callee": "<arrow>",
+   "cmp": false
+  },
+  {
+   "en": "{plan.Points.Select(x => VoyageUtils.GetSubmarineExploration(x)?.FirstLetter()).Print(",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{adata.Level}",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageUtils.Seconds2Time(vessel.GetRemainingSeconds())}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageUtils.Seconds2Time(vessel.GetRemainingSeconds())}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{data.CID} {vessel.Name} settings",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{data.CID} {vessel.Name}",
+   "callee": "IconButton",
+   "cmp": false
+  },
+  {
+   "en": "{x.Name}##{x.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{x.GetPointPlanName()}##{x.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/CharacterSync.cs": [
+  {
+   "en": "{ocd.NameWithWorld}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Update Character List",
+   "callee": "if",
+   "cmp": true
+  },
+  {
+   "en": "{chara}@{world}",
+   "callee": null,
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugAddonMaster.cs": [
+  {
+   "en": "{x.Name}, {x.IsActive}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{AgentLobby.Instance()->LobbyUpdateStage}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{AgentLobby.Instance()->HoveredCharacterContentId}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugCabinet.cs": [
+  {
+   "en": "{((nint)(&UIState.Instance()->Cabinet) + 4):X}",
+   "callee": "TextCopy",
+   "cmp": false
+  },
+  {
+   "en": "{ExcelItemHelper.GetName(x.Item.RowId, true)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Cached: {itemsCached}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{ExcelItemHelper.GetName(x.Item.RowId, true)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{ExcelItemHelper.GetName(x.Item.RowId, true)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{data.RowId} {data.Name}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "CanDeliverCabinet: {S.CabinetManager.CanDeliverCabinet()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Cached: {cached}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugGCAuto.cs": [
+  {
+   "en": "Expert items",
+   "callee": "CollapsingHeader",
+   "cmp": false
+  },
+  {
+   "en": "Step off",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{(nint)(&ptr[i])}",
+   "callee": "TextCopy",
+   "cmp": false
+  },
+  {
+   "en": "GetGCSealMultiplier: {Utils.GetGCSealMultiplier()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{GCContinuation.SelectExchange()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.ConfirmExchange()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.SelectGCExchangeVerticalTab(0)}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.SelectGCExchangeHorizontalTab(2)}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.InteractWithShop()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.InteractWithExchange()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.SelectProvisioningMission()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.SelectSupplyListTab(2)}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.EnableDeliveringIfPossible()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.CloseSupplyList()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.CloseSelectString()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.CloseExchange()}",
+   "callee": "Information",
+   "cmp": true
+  },
+  {
+   "en": "{GCContinuation.OpenSeals()}",
+   "callee": "Information",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugInventoryManagement.cs": [
+  {
+   "en": "{i}: {ExcelItemHelper.GetName(slot->ItemId)} x{slot->Quantity} {slot->Flags}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x}: {Svc.Data.GetExcelSheet<ENpcResident>().GetRowOrDefault(x)?.Plural}",
+   "callee": "Text",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs": [
+  {
+   "en": "FC rank: {InfoProxyFreeCompany.Instance()->Rank}, chest num: {S.FCPointsUpdater.GetFCChestNum()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "EnableSingleMultiMode (subs)",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{x}: {BailoutManager.AddonOpenedAt[x]} ({Environment.TickCount64 - BailoutManager.AddonOpenedAt[x]} ago)",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "OfflineSubmarineData.Count {Data.OfflineSubmarineData.Count}, NumSubSlots {Data.NumSubSlots}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "FC Rank: {Utils.FCRank}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{P.API.Config.FCData}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x}: SentVentures: {C.OfflineData.Select(c => c.SentVenturesByDay.SafeSelect(x)).Sum()},  SentVoyages: {C.OfflineData.Select(c => c.SentVoyagesByDay.SafeSelect(x)).Sum()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x.NameWithWorld}: SentVentures: {x.SentVenturesByDay.Sum(s => s.Value)}, SentVoyages: {x.SentVoyagesByDay.Sum(s => s.Value)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Num: {TaskActivateSealSweetener.NumActions}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "TaskActivateSealSweetener.Enqueue",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "TaskActivateSealSweetener.EnqueueThrottled",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{pl.Type}: {pl.ToString()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{i} ({slot->GetItemId()}): {ExcelItemHelper.GetName(slot->GetItemId() % 1000000)}, gathering: {slot->GetStat(BaseParamEnum.Gathering)} [{slot->GetStatCap(BaseParamEnum.Gathering)}], perception: {slot->GetStat(BaseParamEnum.Perception)} [{slot->GetStatCap(BaseParamEnum.Perception)}]",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "WriterTest.json",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "FC points: {Utils.FCPoints}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "GetCurrentDivision {h->GetCurrentDivision()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "GetCurrentHouseId {h->GetCurrentIndoorHouseId()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "GetCurrentPlot {h->GetCurrentPlot()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "GetCurrentRoom {h->GetCurrentRoom()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "GetCurrentWard {h->GetCurrentWard()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "IsEstateResident {i}: {P.Memory.OutdoorTerritory_IsEstateResident((nint)h->OutdoorTerritory, (byte)i)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{(nint)(&TargetSystem.Instance()->Target):X16}",
+   "callee": "TextCopy",
+   "cmp": false
+  },
+  {
+   "en": "CSFramework.Instance()->FrameCounter: {CSFramework.Instance()->FrameCounter}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Lockon: {*(byte*)((nint)TargetSystem.Instance() + 309)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "CSFramework.Instance()->WindowInactive: {CSFramework.Instance()->WindowInactive}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "IsKeyPressed(C.TempCollectB): {IsKeyPressed(C.TempCollectB)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Bitmask.IsBitSet(User32.GetKeyState((int)C.TempCollectB), 15): {Bitmask.IsBitSet(TerraFX.Interop.Windows.Windows.GetKeyState((int)C.TempCollectB), 15)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x.Name}@{x.World}: {x.Gil + x.RetainerData.Sum(z => z.Gil)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Level array:",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Utils.GetActiveRetainerInventoryName(): {inv.Name} {inv.EntrustDuplicatesIndex}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "ConditionWasEnabled={P.ConditionWasEnabled}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Busy: {P.TaskManager.IsBusy}, abort in {P.TaskManager.RemainingTimeMS}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "QSI status: {P.quickSellItems?.openInventoryContextHook?.IsEnabled}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "QuickSellItems.IsReadyToUse: {QuickSellItems.IsReadyToUse()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x.Key} : {x.Value}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x.Key} : {x.Value}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "IsSelectedFilterValid: {AutoGCHandin.IsSelectedFilterValid(addon)}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMulti.cs": [
+  {
+   "en": "{MultiMode.GetRetainerSortedOfflineDatas(true).Where(x => !x.ExcludeRetainer).Select(x => $",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.WasLoaded",
+   "callee": "DeleteSharedData",
+   "cmp": false
+  },
+  {
+   "en": "CID：{Player.CID}",
+   "callee": "TextCopy",
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<Addon>()?.GetRow(115).Text.ToDalamudString().GetText()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x.Name}@{x.World}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugScheduler.cs": [
+  {
+   "en": "TaskWithdrawGil.forceCheck",
+   "callee": "Checkbox",
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<LogMessage>().GetRow(4578).Text.ToDalamudString().GetText(true)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.CloseAgentRetainer()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Utils.AnyRetainersAvailableCurrentChara(): {Utils.AnyRetainersAvailableCurrentChara()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SelectAssignVenture()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SelectQuit()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SelectViewVentureReport()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ClickResultReassign()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ClickResultConfirm()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ClickAskAssign()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SelectQuickExploration()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SelectEntrustItems()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SelectEntrustGil()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ClickEntrustDuplicates()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ClickEntrustDuplicatesConfirm()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ClickCloseEntrustWindow()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.CloseAgentRetainer()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.CloseAgentRetainer()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetWithdrawGilAmount(1)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetWithdrawGilAmount(50)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetWithdrawGilAmount(99)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetWithdrawGilAmount(100)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ProcessBankOrCancel()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "WithdrawGilOrCancel (force cancel)",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.ProcessBankOrCancel(true)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SwapBankMode()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetDepositGilAmount(1)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetDepositGilAmount(50)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetDepositGilAmount(99)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerHandlers.SetDepositGilAmount(100)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{RetainerListHandlers.SelectRetainerByName(dbgRetName)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Stage focus: {ptr}",
+   "callee": "Print",
+   "cmp": false
+  },
+  {
+   "en": "{x.Type}: {x.ToString()}",
+   "callee": "Information",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVenture.cs": [
+  {
+   "en": "{(nint)agent:X16}",
+   "callee": "TextCopy",
+   "cmp": false
+  },
+  {
+   "en": "{*(ushort*)((uint)agent + 456)}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{i}: {str.GetText()}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs": [
+  {
+   "en": "{VoyageUtils.GetVesselIndexByName(data1, VoyageType.Submersible)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "Enabled subs: {Data.GetVesselData(VoyageType.Submersible).Select(x => $",
+   "callee": "TextWrapped",
+   "cmp": false
+  },
+  {
+   "en": "IsRetainerBlockedByVoyage: {VoyageUtils.IsRetainerBlockedByVoyage()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Curnet: {(nint)CurrentSubmarine.Get()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Name: {CurrentSubmarine.Get()->Name.Read()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Hull: {CurrentSubmarine.Get()->HullId}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "->SternId: {CurrentSubmarine.Get()->SternId}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "BridgeId: {CurrentSubmarine.Get()->BridgeId}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "BowId: {CurrentSubmarine.Get()->BowId}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "RankId: {CurrentSubmarine.Get()->RankId}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Points: {CurrentSubmarine.Get()->CurrentExplorationPoints.ToArray().Print()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Points: {CurrentSubmarine.Get()->CurrentExplorationPoints.ToArray().Select(x => VoyageUtils.GetSubmarineExplorationName(x)).Print()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Plot ID: {*curPlotId:X16}",
+   "callee": "TextCopy",
+   "cmp": false
+  },
+  {
+   "en": "HID: {HousingManager.Instance()->GetCurrentIndoorHouseId()}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Num air: {HousingManager.Instance()->WorkshopTerritory->Airship.AirshipCount}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Air: {d.Name.Read()}, returns at {d.GetReturnTime()}, current: {d.CurrentExp}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Sub: {d.Value->Name.Read()}, returns at {d.Value->GetReturnTime()}, current: {d.Value->CurrentExp}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.Lockon)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.Lockon()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.Approach)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.Approach()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.AutomoveOffPanel)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.AutomoveOffPanel()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.InteractWithVoyagePanel)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.InteractWithVoyagePanel()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.SelectAirshipManagement)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.SelectAirshipManagement()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.SelectSubManagement)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.SelectSubManagement()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.SelectVesselByName)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.SelectVesselByName(data1, VoyageType.Submersible)}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.RedeployVessel)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.RedeployVessel()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.DeployVessel)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.DeployVessel()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(TaskDeployOnBestExpVoyage.Deploy)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{TaskDeployOnBestExpVoyage.Deploy()}",
+   "callee": "Information",
+   "cmp": false
+  },
+  {
+   "en": "{nameof(VoyageScheduler.Approach)}",
+   "callee": "Button",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageScheduler.Approach}",
+   "callee": "Information",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/RetainersOld.cs": [
+  {
+   "en": "{(ret.VentureID == 0 ? ",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": " : Utils.ToTimeString(ret.GetVentureSecondsRemaining(false)))}",
+   "callee": "",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs": [
+  {
+   "en": "Backup_{DateTimeOffset.Now.ToUnixTimeMilliseconds()}.json",
+   "callee": "SaveConfiguration",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/DeployablesTab.cs": [
+  {
+   "en": "Rank {x.MinRank}-{x.MaxRank}, {(x.ConfigurationsInvert ? ",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": ")} {x.Configurations.Print()}",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "{points.Join(",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{name}.csv",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "{x.Name}@{x.World}",
+   "callee": "if",
+   "cmp": false
+  },
+  {
+   "en": "{plan.Name}##{plan.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageUtils.GetPointPlanName(plan)}##{plan.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{entry.GetPlanBuild()}：{entry.MinLevel} - {entry.MaxLevel} ###{entry.GUID}",
+   "callee": "CollapsingHeader",
+   "cmp": false
+  },
+  {
+   "en": "{plan.Name}##{entry.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{plan.GetPointPlanName()}##{entry.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{plan.Name}##firstSub{entry.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{plan.GetPointPlanName()}##firstSub{entry.GUID}",
+   "callee": "Selectable",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs": [
+  {
+   "en": "{charas.Select(x => x.NameWithWorldCensored).Print(",
+   "callee": "Tooltip",
+   "cmp": false
+  },
+  {
+   "en": "{plan.ID}filter",
+   "callee": "Get",
+   "cmp": false
+  },
+  {
+   "en": "{plan.ID}onlySel",
+   "callee": "Get",
+   "cmp": false
+  },
+  {
+   "en": "{plan.ID}filter2",
+   "callee": "Get",
+   "cmp": false
+  },
+  {
+   "en": "{meta.Data.Name.GetText()}",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "{meta.Data.LevelItem.RowId}",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "{meta.Seals}",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "{meta.Category}",
+   "callee": "TextV",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/FastAddition.cs": [
+  {
+   "en": "Error_{error}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Error_{error}",
+   "callee": "Throttle",
+   "cmp": false
+  },
+  {
+   "en": "Error_{error}",
+   "callee": "Throttle",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/InventoryCleanupCommon.cs": [
+  {
+   "en": "{charas.Select(x => x.NameWithWorldCensored).Print(",
+   "callee": "Tooltip",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryManagementCommon.cs": [
+  {
+   "en": "{x.Name}##{x.RowId}",
+   "callee": "CollectionCheckbox",
+   "cmp": false
+  },
+  {
+   "en": "{Rarities.Print()}",
+   "callee": "BeginCombo",
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<ItemUICategory>().GetRow(cat.Key).Name}###name",
+   "callee": "TableSetupColumn",
+   "cmp": false
+  },
+  {
+   "en": "{item.Name}",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "IMList.{cat.Key}",
+   "callee": "Pagination",
+   "cmp": false
+  },
+  {
+   "en": "ARDiscard.json",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "ARDiscard.json",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<ItemUICategory>().GetRowOrDefault(x.Key)?.Name.GetText() ?? x.Key.ToString()}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{data.GetName()}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs": [
+  {
+   "en": "{chr.Name}@{chr.World}",
+   "callee": "",
+   "cmp": true
+  },
+  {
+   "en": "{d.Name} ({d.CID:X16})",
+   "callee": "TextV",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeCommon.cs": [
+  {
+   "en": "{s.Name}@{s.World}",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/NeoUI/RetainersTab.cs": [
+  {
+   "en": "{plan.Name}##{plan.Guid}",
+   "callee": "Selectable",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Overlays/LoginOverlay.cs": [
+  {
+   "en": "{x.Name}@{x.World}",
+   "callee": "if",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/UI/Overlays/MultiModeOverlay.cs": [
+  {
+   "en": "bailoutTitleRestart.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading bailoutTitleRestart.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "timer.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading timer.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "processing.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading multi.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "processing.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading multi.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "bellalert.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading bellalert.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "multi.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading multi.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "single.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading multi.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "Night.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading Night.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "submarine.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading submarine.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "bellcrossed.png",
+   "callee": "Combine",
+   "cmp": true
+  },
+  {
+   "en": "bell.png",
+   "callee": "Combine",
+   "cmp": true
+  },
+  {
+   "en": "loading bell.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "notify.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading notify.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "wait.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading wait.png",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "wait.png",
+   "callee": "Combine",
+   "cmp": false
+  },
+  {
+   "en": "loading wait.png",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Overlays/RetainerListOverlay.cs": [
+  {
+   "en": "{Lang.IconSettings}##Open plugin interface",
+   "callee": "IconButton",
+   "cmp": false
+  },
+  {
+   "en": "{Lang.IconDuplicate}##Entrust all duplicates",
+   "callee": "IconButton",
+   "cmp": false
+  },
+  {
+   "en": "{FontAwesomeIcon.ArrowRightToBracket.ToIconString()}##EntrustManually",
+   "callee": "IconButton",
+   "cmp": false
+  },
+  {
+   "en": "{selectedPlan.Name}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{FontAwesomeIcon.ArrowRightFromBracket.ToIconString()}##ReverseEntrust",
+   "callee": "IconButton",
+   "cmp": false
+  },
+  {
+   "en": "{selectedPlan.Name}",
+   "callee": "Selectable",
+   "cmp": false
+  },
+  {
+   "en": "{Lang.IconGil}##WithdrawGil",
+   "callee": "IconButton",
+   "cmp": false
+  },
+  {
+   "en": "{Lang.IconFire}##vendoritems",
+   "callee": "IconButton",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Statistics/FcDataManager.cs": [
+  {
+   "en": "{x.Value.Gil:N0}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x.Value.FCPoints:N0}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{x.Key}Dele",
+   "callee": "IconButton",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Statistics/GilDisplayManager.cs": [
+  {
+   "en": "{c.Name}@{c.World}",
+   "callee": "if",
+   "cmp": true
+  },
+  {
+   "en": "    {Censor.Character(c.Name, c.World)}: {c.Gil:N0}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "        {Censor.Retainer(r.Name)}: {r.Gil:N0}",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "    {Censor.Character(c.Name, c.World)}{(fcdata != null && fcdata.Gil > 0 ? ",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": ")} total: {charTotal:N0}",
+   "callee": "",
+   "cmp": true
+  }
+ ],
+ "AutoRetainer/UI/Statistics/VentureStatsManager.cs": [
+  {
+   "en": "{Svc.Data.GetExcelSheet<Item>().GetRow(c.Key).Name}",
+   "callee": "<arrow>",
+   "cmp": true
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<Item>().GetRow(c.Key).Name}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "             {iName}: {(C.StatsUnifyHQ ? c.Value.Amount + c.Value.AmountHQ : $",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": ".statistic.json",
+   "callee": "EndsWith",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs": [
+  {
+   "en": "{x.Map.Value.Name}:",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{map.Value.Name}:",
+   "callee": "Text",
+   "cmp": false
+  },
+  {
+   "en": "{VoyageUtils.GetSubmarineExploration(SelectedPlan.Points[i])?.FancyDestination()}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs": [
+  {
+   "en": "Voyage.MapUnlockedCheck.{map}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Voyage.MapExploredCheck.{map}",
+   "callee": null,
+   "cmp": false
+  },
+  {
+   "en": "Here is the list of all points that can be unlocked. Whenever a plugin needs to select something to unlock, a first available destination will be chosen from this list. Please note that you can NOT simply specify end point of unlocking, you need to select ALL destinations on your way.",
+   "callee": "Print",
+   "cmp": false
+  },
+  {
+   "en": "{data?.FancyDestination()}",
+   "callee": "CollectionCheckbox",
+   "cmp": false
+  },
+  {
+   "en": "{data?.Map.ValueNullable?.Name}",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<SubmarineExploration>().GetRowOrDefault(x.Value.Point)?.FancyDestination()}",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "{Svc.Data.GetExcelSheet<SubmarineExploration>().GetRowOrDefault(x.point)?.Destination} ({x.justification})",
+   "callee": "<arrow>",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Windows/VentureBrowser.cs": [
+  {
+   "en": "{Censor.Character(SelectedCharacter.Name, SelectedCharacter.World)} - {Censor.Retainer(SelectedRetainer.Name)} - {SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)}",
+   "callee": "BeginCombo",
+   "cmp": true
+  },
+  {
+   "en": "{Lang.CharLevel}:",
+   "callee": "TextV",
+   "cmp": false
+  },
+  {
+   "en": "  {x.Amounts[0].FancyDigits()}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  },
+  {
+   "en": "  {n} {x.Requirements[1]} - {x.Requirements[2] - 1}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  },
+  {
+   "en": "  {x.Amounts[1].FancyDigits()}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  },
+  {
+   "en": "  {n} {x.Requirements[2]} - {x.Requirements[3] - 1}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  },
+  {
+   "en": "  {x.Amounts[2].FancyDigits()}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  },
+  {
+   "en": "  {n} {x.Requirements[3]} - {x.Requirements[4] - 1}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  },
+  {
+   "en": "  {x.Amounts[3].FancyDigits()}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  },
+  {
+   "en": "  {x.Amounts[4].FancyDigits()}  ",
+   "callee": "TextCentered",
+   "cmp": false
+  }
+ ],
+ "AutoRetainer/UI/Windows/VenturePlanner.cs": [
+  {
+   "en": "{Censor.Character(SelectedCharacter.Name, SelectedCharacter.World)} - {Censor.Retainer(SelectedRetainer.Name)} - {SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)}",
+   "callee": "BeginCombo",
+   "cmp": false
+  },
+  {
+   "en": "{VentureUtils.GetFancyVentureName(v.ID, SelectedCharacter, SelectedRetainer, out _)}",
+   "callee": "Text",
+   "cmp": false
+  }
+ ],
+ "VentureOverrideTest.cs": [
+  {
+   "en": "AutoRetainer.OnSendRetainerToVenture",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.OnSendRetainerToVenture",
+   "callee": "",
+   "cmp": false
+  },
+  {
+   "en": "AutoRetainer.SetVenture",
+   "callee": "",
+   "cmp": false
+  }
+ ]
+}

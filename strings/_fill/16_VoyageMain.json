@@ -1,0 +1,1 @@
+{"file":"AutoRetainer/Modules/Voyage/VoyageMain.cs","entries":[{"en":"You lack sufficient permissions to resend submarines. Character excluded from submarines. (FC {(Player.Available?Player.Object.Struct()->FreeCompanyTagString:","zh":"权限不足，无法重新派遣潜水艇。该角色已被排除在潜水艇处理之外。（部队 {(Player.Available?Player.Object.Struct()->FreeCompanyTagString:"}]}

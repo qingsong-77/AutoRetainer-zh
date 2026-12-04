@@ -1,0 +1,6 @@
+path: AutoRetainer/Scheduler/SchedulerMain.cs
+  期望字节数: 17928
+  git blob sha: f611a800b398c6a3c0f3f271f52fda43528f4d2e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/SchedulerMain.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\SchedulerMain.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\SchedulerMain.cs.json

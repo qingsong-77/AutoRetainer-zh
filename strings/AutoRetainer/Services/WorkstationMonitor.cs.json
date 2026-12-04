@@ -1,0 +1,1 @@
+{"file":"AutoRetainer/Services/WorkstationMonitor.cs","entries":[{"en":"Workstation locked ({DateTimeOffset.Now})","zh":"工作站已锁定（{DateTimeOffset.Now}）"},{"en":"Workstation unlocked ({DateTimeOffset.Now})","zh":"工作站已解锁（{DateTimeOffset.Now}）"}]}

@@ -1,0 +1,277 @@
+{
+  "file": "AutoRetainer/UI/MainWindow/TroubleshootingUI.cs",
+  "entries": [
+    {
+      "en": "This tab checks your configuration for common issues that you can resolve yourself before contacting support.",
+      "zh": "本标签页会检查你的配置中可能存在的常见问题，你可以在联系支持之前先行自行解决。"
+    },
+    {
+      "en": "Can not troubleshoot when not logged in.",
+      "zh": "未登录时无法进行故障排查。"
+    },
+    {
+      "en": "Inn cutscene skip module is set to {C.CutsceneSkipMode}. Inn cutscene will be skipped by AutoRetainer.",
+      "zh": "旅馆过场动画跳过模块已设置为 {C.CutsceneSkipMode}，AutoRetainer 将跳过旅馆过场动画。"
+    },
+    {
+      "en": "No data available for current character. Access retainer bell, deployables panel or logout to create data.",
+      "zh": "当前角色没有可用数据。请访问传唤铃、部署物面板或登出以生成数据。"
+    },
+    {
+      "en": "Ignore GC rank check is enabled. Disable it for normal plugin operation. (/ays set IgnoreGCRankCheck false)",
+      "zh": "已启用忽略大国防联军军衔检查。请关闭它以保证插件正常运行。（/ays set IgnoreGCRankCheck false）"
+    },
+    {
+      "en": "Local publisher client detected. AutoRetainer was not tested to work with local publisher's FFXIV clients. Some or all functions may not work. Additionally, keep in mind that ottercorp's Chinese Dalamud fork collects telemetry about your pc, characters, used plugins and Dalamud configuration without your consent and without a possibility to opt-out.",
+      "zh": "检测到本地发行版客户端。AutoRetainer 未针对本地发行版的 FFXIV 客户端进行测试，部分或全部功能可能无法使用。此外请注意，ottercorp 的国服 Dalamud 分支会在未经你同意、且无法选择退出的情况下，收集有关你的电脑、角色、所用插件以及 Dalamud 配置的遥测数据。"
+    },
+    {
+      "en": "DontLogout debug option is enabled",
+      "zh": "已启用 DontLogout 调试选项"
+    },
+    {
+      "en": "Multi Mode expert delivery free inventory slot trigger value is set to {C.FullAutoGCDeliveryInventory} while submersible module is enabled. It is recommended to set it to at least 50 to avoid inventory overflow issues.",
+      "zh": "潜水艇模块已启用，而多开模式的专家委托寄存空闲背包格触发值被设为 {C.FullAutoGCDeliveryInventory}。建议至少设为 50，以避免背包溢出问题。"
+    },
+    {
+      "en": "Some of your multi-mode enabled characters have {maxRetainersWhenGcDelivery} retainers enabled, and Multi Mode expert delivery free inventory slot trigger value is set to {C.FullAutoGCDeliveryInventory}. It is strongly recommended that you set it to at least {C.FullAutoGCDeliveryInventory * maxRetainersWhenGcDelivery} (5 slots per retainer).",
+      "zh": "你部分已启用多开模式的角色启用了 {maxRetainersWhenGcDelivery} 名雇员，而多开模式的专家委托寄存空闲背包格触发值被设为 {C.FullAutoGCDeliveryInventory}。强烈建议将其至少设为 {C.FullAutoGCDeliveryInventory * maxRetainersWhenGcDelivery}（每名雇员 5 格）。"
+    },
+    {
+      "en": "Character {Censor.Character(x.Name, x.World)} has duplicate submersible names. Submersible names must be unique.",
+      "zh": "角色 {Censor.Character(x.Name, x.World)} 存在重名的潜水艇。潜水艇名称必须唯一。"
+    },
+    {
+      "en": "\\\"Teleportation is enabled but Lifestream plugin is not installed/loaded. AutoRetainer can not function in this configuration. Either disable teleportation or install Lifestream plugin.",
+      "zh": "\\\"已启用传送功能，但未安装或未加载 Lifestream 插件。在此配置下 AutoRetainer 无法运行。请禁用传送功能或安装 Lifestream 插件。"
+    },
+    {
+      "en": "Submarine unlock plan {x.Name.NullWhenEmpty() ?? x.GUID} is set as enforced and will override any submarine settings if there is anything to unlock.",
+      "zh": "潜水艇解锁方案 {x.Name.NullWhenEmpty() ?? x.GUID} 已设为强制执行，只要存在可解锁内容，就会覆盖所有潜水艇设置。"
+    },
+    {
+      "en": "Submarine unlock plan {x.Name.NullWhenEmpty() ?? x.GUID} is set to deploy on single point in Deep sea site, and it will ignore unlock behavior that is manually set.",
+      "zh": "潜水艇解锁方案 {x.Name.NullWhenEmpty() ?? x.GUID} 已设为在深海站点单点部署，并将忽略手动设置的解锁行为。"
+    },
+    {
+      "en": "Non-release Dalamud branch detected. This may cause issues. If possible, please open branch switcher by typing /xlbranch, change to \\\"release\\\" and restart your game.",
+      "zh": "检测到非正式版 Dalamud 分支。这可能导致问题。如有可能，请输入 /xlbranch 打开分支切换器，切换到 \\\"release\\\" 后重启游戏。"
+    },
+    {
+      "en": "You are visiting another world. You must return to your home world before AutoRetainer can continue working on this character.",
+      "zh": "你正在访问其他服务器。你必须返回所属服务器，AutoRetainer 才能继续为该角色工作。"
+    },
+    {
+      "en": "Your current character is excluded from AutoRetainer completely, prevenging it from being processed in any way. Go to settings - exclusions to change it.",
+      "zh": "当前角色已被完全排除在 AutoRetainer 之外，任何处理都不会涉及该角色。请前往 设置 - 排除 进行修改。"
+    },
+    {
+      "en": "Your current character is excluded from retainer list. Go to settings - exclusions to change it.",
+      "zh": "当前角色已被排除在雇员列表之外。请前往 设置 - 排除 进行修改。"
+    },
+    {
+      "en": "Your current character is excluded from deployable list. Go to settings - exclusions to change it.",
+      "zh": "当前角色已被排除在部署物列表之外。请前往 设置 - 排除 进行修改。"
+    },
+    {
+      "en": "For some of your characters, teleportation options are customized. Hover to see list.",
+      "zh": "你部分角色的传送选项已被自定义。悬停可查看列表。"
+    },
+    {
+      "en": "Teleporting or entering house/apartment is disabled when character is next to retainer bell. Pay attention to house demolition timer.",
+      "zh": "当角色位于传唤铃旁时，传送或进入房屋/公寓将被禁用。请注意房屋拆除倒计时。"
+    },
+    {
+      "en": "Simple Teleport option is enabled. It's less reliable than registering your houses with Lifestream. If you are experiencing issues with teleportation, consider disabling this option and registering your property with Lifestream.",
+      "zh": "已启用简单传送选项。它不如在 Lifestream 中登记房屋可靠。如果你遇到传送问题，建议关闭此选项并在 Lifestream 中登记你的房产。"
+    },
+    {
+      "en": "Entrust manager is globally disabled, while some retainers have their entrust plans assigned. Entrust plans will only be processed manually.",
+      "zh": "寄存管理器已全局禁用，但部分雇员仍分配有寄存方案。寄存方案将只能手动处理。"
+    },
+    {
+      "en": "Extra logging option active. It will spam your log. Only use it when collecting debug information.",
+      "zh": "已启用额外日志选项。它会大量刷屏日志。仅在收集调试信息时使用。"
+    },
+    {
+      "en": "Time Desynchronization Compensation is set too high (>-5). This may cause issues.",
+      "zh": "时间不同步补偿设置过高（>-5）。这可能导致问题。"
+    },
+    {
+      "en": "Your target frame rate when idling is set too low (<10). This may cause issues.",
+      "zh": "空闲时的目标帧率设置过低（<10）。这可能导致问题。"
+    },
+    {
+      "en": "Your target frame rate when operating is set too low (<20). This may cause issues.",
+      "zh": "运行时的目标帧率设置过低（<20）。这可能导致问题。"
+    },
+    {
+      "en": "Allow selling items from Armory Chest is enabled. Make sure to add your savage gear and ultimate weapons to protection list.",
+      "zh": "已启用允许从兵装库出售物品。请务必将你的零式装备和绝境武器加入保护列表。"
+    },
+    {
+      "en": "Some of your characters are not enabled for Retainer Multi Mode even though they have retainers. Hover to see list.",
+      "zh": "你部分角色拥有雇员，但尚未启用雇员多开模式。悬停可查看列表。"
+    },
+    {
+      "en": "Some of your characters have not all retainers enabled for processing. Hover to see list.",
+      "zh": "你部分角色并未启用全部雇员进行处理。悬停可查看列表。"
+    },
+    {
+      "en": "Some of your characters are not enabled for Deployables Multi Mode even though they have deployables registered. Hover to see list.",
+      "zh": "你部分角色已登记部署物，但尚未启用部署物多开模式。悬停可查看列表。"
+    },
+    {
+      "en": "Some of your characters have not all deployables enabled for processing. Hover to see list.",
+      "zh": "你部分角色并未启用全部部署物进行处理。悬停可查看列表。"
+    },
+    {
+      "en": "Your MultiMode type is set to {C.MultiModeType}. This will limit functions that AutoRetainer will perform.",
+      "zh": "你的多开模式类型被设为 {C.MultiModeType}。这会限制 AutoRetainer 可执行的功能。"
+    },
+    {
+      "en": "Some characters have \\\"Wait For All Pending Deployables\\\" option enabled. This means that for these characters AutoRetainer will wait for all deployables to return before processing them. Hover to see complete list of characters with enabled option.",
+      "zh": "部分角色已启用 \\\"等待所有待归部署物\\\" 选项。这意味着对这些角色，AutoRetainer 会等待所有部署物返回后再进行处理。悬停可查看启用该选项的完整角色列表。"
+    },
+    {
+      "en": "Global option \\\"Wait For Venture Completion\\\" is enabled. This means that for all characters AutoRetainer will wait for all deployables to return before processing them, even for these whose per-character option is disabled.",
+      "zh": "全局选项 \\\"等待探险完成\\\" 已启用。这意味着对所有角色，AutoRetainer 都会等待所有部署物返回后再进行处理，即使是已关闭单角色选项的角色也是如此。"
+    },
+    {
+      "en": "Option \\\"Wait even when already logged in\\\" is enabled for deployables. This means that AutoRetainer will wait for all deployables on a character to be completed before processing them even when you are logged in.",
+      "zh": "部署物选项 \\\"即使已登录也等待\\\" 已启用。这意味着即使你已登录，AutoRetainer 也会等待某角色的所有部署物完成后才进行处理。"
+    },
+    {
+      "en": "Option \\\"Retainer venture processing cutoff\\\" is set to abnormally high value. You may experience significant delays with resending retainers when deployables are soon to be available.",
+      "zh": "选项 \\\"雇员探险处理截止时间\\\" 被设为异常高的值。当部署物即将可用时，重新派遣雇员可能出现明显延迟。"
+    },
+    {
+      "en": "Option \\\"Retainer venture processing cutoff\\\" is enabled. You may experience delays with resending retainers when deployables are soon to be available.",
+      "zh": "选项 \\\"雇员探险处理截止时间\\\" 已启用。当部署物即将可用时，重新派遣雇员可能出现延迟。"
+    },
+    {
+      "en": "Option \\\"Wait For Venture Completion\\\" is enabled. This means that AutoRetainer will wait for all ventures from all retainers on a character to be completed before logging in to process them.",
+      "zh": "选项 \\\"等待探险完成\\\" 已启用。这意味着 AutoRetainer 会等待某角色上所有雇员的探险全部完成后，才登录进行处理。"
+    },
+    {
+      "en": "Option \\\"Wait even when already logged in\\\" is enabled for retainers. This means that AutoRetainer will wait for all ventures from all retainers on a character to be completed before processing them even when you are logged in.",
+      "zh": "雇员选项 \\\"即使已登录也等待\\\" 已启用。这意味着即使你已登录，AutoRetainer 也会等待某角色上所有雇员的探险全部完成后才进行处理。"
+    },
+    {
+      "en": "Some of your retainers have manual entrust plans set. These plans won't be processed automatically after resending retainer for venture, but only manually upon clicking button in overlay. Hover to see the list.",
+      "zh": "你的部分雇员设置了手动寄存方案。这些方案在重新派遣雇员进行探险后不会自动处理，只能在悬浮窗中点击按钮手动处理。悬停可查看列表。"
+    },
+    {
+      "en": "Some of your retainers' entrust plans were deleted before. Retainers with deleted entrust plans will not entrust anything. Hover to see list.",
+      "zh": "你的部分雇员的寄存方案此前已被删除。寄存方案已被删除的雇员不会寄存任何物品。悬停可查看列表。"
+    },
+    {
+      "en": "You have \\\"Do not warn about second game instance running from same directory\\\" option enabled, which will skip AutoRetainer's loading on 2nd instance of the game running with the same Dalamud directory automatically.",
+      "zh": "你已启用 \\\"不再提示从同一目录启动第二个游戏实例\\\" 选项，这将在以相同 Dalamud 目录运行的第二个游戏实例上自动跳过 AutoRetainer 的加载。"
+    },
+    {
+      "en": "Simple Tweaks plugin detected. Any tweaks related to retainers or submarines may affect AutoRetainer functions negatively. Please ensure that tweaks are configured in a way to not interfere with AutoRetainer functions.",
+      "zh": "检测到 Simple Tweaks 插件。任何与雇员或潜水艇相关的调整项都可能对 AutoRetainer 的功能产生负面影响。请确保这些调整项的配置不会干扰 AutoRetainer 的功能。"
+    },
+    {
+      "en": "Pandora's Box plugin detected. Automatic use of actions while AutoRetainer is enabled may affect AutoRetainer functions negatively. Please ensure that Pandora's Box is configured in a way to not automatically use actions while AutoRetainer is active.",
+      "zh": "检测到 Pandora's Box 插件。在启用 AutoRetainer 时自动使用技能可能会对 AutoRetainer 的功能产生负面影响。请确保 Pandora's Box 已配置为在 AutoRetainer 启用时不自动使用技能。"
+    },
+    {
+      "en": "Automaton plugin detected. Automatic use of actions and automatic numeric inputs while AutoRetainer is enabled may affect AutoRetainer functions negatively. Please ensure that Automaton is configured in a way to not use automatically actions while AutoRetainer is active.",
+      "zh": "检测到 Automaton 插件。在启用 AutoRetainer 时自动使用技能及自动输入数字可能会对 AutoRetainer 的功能产生负面影响。请确保 Automaton 已配置为在 AutoRetainer 启用时不自动使用技能。"
+    },
+    {
+      "en": "RotationSolver plugin detected. Automatic use of actions while AutoRetainer is enabled may affect AutoRetainer functions negatively. Please ensure that RotationSolver is configured in a way to not automatically use actions while AutoRetainer is active.",
+      "zh": "检测到 RotationSolver 插件。在启用 AutoRetainer 时自动使用技能可能会对 AutoRetainer 的功能产生负面影响。请确保 RotationSolver 已配置为在 AutoRetainer 启用时不自动使用技能。"
+    },
+    {
+      "en": "BossMod plugin detected. Automatic use of actions while AutoRetainer is enabled may affect AutoRetainer functions negatively. Please ensure that BossMod is configured in a way to not automatically use actions while AutoRetainer is active.",
+      "zh": "检测到 BossMod 插件。在启用 AutoRetainer 时自动使用技能可能会对 AutoRetainer 的功能产生负面影响。请确保 BossMod 已配置为在 AutoRetainer 启用时不自动使用技能。"
+    },
+    {
+      "en": "Expert settings alter behavior that was intended by developer. Please check that your issue is not related to incorrectly configured expert settings.",
+      "zh": "专家设置会改变开发者原本设定的行为。请确认你的问题与错误配置的专家设置无关。"
+    },
+    {
+      "en": "Action on accessing retainer bell if no ventures available",
+      "zh": "无可用探险时点击传唤铃的行为"
+    },
+    {
+      "en": "Action on accessing retainer bell if any ventures available",
+      "zh": "有可用探险时点击传唤铃的行为"
+    },
+    {
+      "en": "Task completion behavior after accessing bell",
+      "zh": "访问传唤铃后的任务完成行为"
+    },
+    {
+      "en": "Task completion behavior after manual enabling",
+      "zh": "手动启用后的任务完成行为"
+    },
+    {
+      "en": "Stay in retainer menu if there are retainers to finish ventures within 5 minutes or less",
+      "zh": "若有雇员将在 5 分钟内完成探险则停留在雇员菜单"
+    },
+    {
+      "en": "Auto-disable plugin when closing retainer list",
+      "zh": "关闭雇员列表时自动禁用插件"
+    },
+    {
+      "en": "Do not show plugin status icons",
+      "zh": "不显示插件状态图标"
+    },
+    {
+      "en": "Display multi mode type selector",
+      "zh": "显示多开模式类型选择器"
+    },
+    {
+      "en": "Display deployables checkbox in workshop",
+      "zh": "在工房中显示部署物复选框"
+    },
+    {
+      "en": "Enable bailout module",
+      "zh": "启用救急模块"
+    },
+    {
+      "en": "Timeout before AutoRetainer will attempt to unstuck, seconds",
+      "zh": "AutoRetainer 尝试解除卡死前的超时秒数"
+    },
+    {
+      "en": "Disable sorting and collapsing/expanding",
+      "zh": "禁用排序与折叠/展开"
+    },
+    {
+      "en": "Show MultiMode checkbox on plugin UI bar",
+      "zh": "在插件 UI 栏显示多开模式复选框"
+    },
+    {
+      "en": "Retainer menu delay, seconds",
+      "zh": "雇员菜单延迟秒数"
+    },
+    {
+      "en": "Do not error check venture planner",
+      "zh": "不检查探险规划器的错误"
+    },
+    {
+      "en": "Upon activating Multi Mode, attempt to enter nearby house",
+      "zh": "启用多开模式时尝试进入附近房屋"
+    },
+    {
+      "en": "Artisan integration",
+      "zh": "Artisan 集成"
+    },
+    {
+      "en": "Use server time instead of PC time",
+      "zh": "使用服务器时间而非本机时间"
+    },
+    {
+      "en": "Expert setting \\\"{setting}\\\" differs from default",
+      "zh": "专家设置 \\\"{setting}\\\" 与默认值不同"
+    },
+    {
+      "en": "Default is \\\"{original}\\\", current is \\\"{current}\\\".",
+      "zh": "默认值为 \\\"{original}\\\"，当前值为 \\\"{current}\\\"。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ItemRarity": {
+    "White": "白色（普通）",
+    "Green": "绿色（优良）",
+    "Blue": "蓝色（稀有）",
+    "Purple": "紫色（遗物）",
+    "Pink": "粉色（特殊）"
+  },
+  "GrandCompany": {
+    "Unemployed": "未加入",
+    "Maelstrom": "黑涡团",
+    "TwinAdder": "双蛇党",
+    "ImmortalFlames": "恒辉队"
+  }
+}

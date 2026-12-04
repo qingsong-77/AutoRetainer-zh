@@ -1,0 +1,6 @@
+path: AutoRetainer/Helpers/VentureUtils.cs
+  期望字节数: 19111
+  git blob sha: 43cd2ce3df112d69243fa1c0c4fb7be19226bda3
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Helpers/VentureUtils.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Helpers\VentureUtils.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Helpers\VentureUtils.cs.json

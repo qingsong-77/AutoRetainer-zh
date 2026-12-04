@@ -1,0 +1,37 @@
+### 文件: AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/02_InventorySpaceManager.json
+仍是英文的字面量：
+- en: "Sold slot {Task}"
+  调用: DebugLog  比较语境: False
+- en: "Enqueueing {task} for soft sale"
+  调用: Information  比较语境: False
+- en: "Enqueueing {task} for hard sale"
+  调用: Information  比较语境: False
+
+### 文件: AutoRetainer/Internal/InventoryManagement/NpcSaleManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Internal/InventoryManagement/NpcSaleManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/02_NpcSaleManager.json
+仍是英文的字面量：
+- en: "Could not find housing NPC"
+  调用: InvalidOperationException  比较语境: False
+
+### 文件: AutoRetainer/Internal/InventoryManagement/SellSlotTask.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Internal/InventoryManagement/SellSlotTask.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/02_SellSlotTask.json
+仍是英文的字面量：
+- en: "[InventoryType={InventoryType},Slot={Slot},Item={ExcelItemHelper.GetName(ItemID, true)} x{Quantity}]"
+  调用: None  比较语境: False
+
+### 文件: AutoRetainer/Internal/Memory.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Internal/Memory.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/02_Memory.json
+仍是英文的字面量：
+- en: "RetainerItemCommandDetour: {AgentRetainerItemCommandModule:X16}, slot={slot}, type={inventoryType}, a4={a4}, command={command}"
+  调用: DebugLog  比较语境: False
+- en: "SellItemDetour: {inventorySlot}, {a2}, {a3}"
+  调用: DebugLog  比较语境: False
+- en: "Attempted to sell protected item: {ExcelItemHelper.GetName(slotPtr->ItemId)}"
+  调用: InvalidOperationException  比较语境: True
+- en: "Could not find Shop."
+  调用: InvalidOperationException  比较语境: False

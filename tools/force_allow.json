@@ -1,0 +1,25 @@
+{
+  "note": "这些字面量虽然不在 UI 调用点白名单上（因为它们出现在元组列表、字符串拼接或三元表达式里），但已人工确认为玩家可见文案，允许替换。[文件名, 英文原文]",
+  "allow": [
+    ["AutoRetainerWindow.cs", " {time.Hours} hours"],
+    ["AutoRetainerWindow.cs", "Retainers"],
+    ["AutoRetainerWindow.cs", "Deployables"],
+    ["AutoRetainerWindow.cs", "Troubleshooting"],
+    ["AutoRetainerWindow.cs", "Statistics"],
+    ["AutoRetainerWindow.cs", "About"],
+    ["MultiModeUI.cs", "G: {Utils.FormatGil(data.Gil)}"],
+    ["MultiModeUI.cs", "V: {data.Ventures}"],
+    ["MultiModeUI.cs", "I: {data.InventorySpace}"],
+    ["MultiModeUI.cs", "C: {MultiMode.CharaCnt.GetOrDefault(data.CID)}"],
+    ["RetainerTable.cs", "\\nThis is manual processing plan"],
+    ["RetainerTable.cs", "\\nClick to Entrust."],
+    ["WorkshopUI.cs", "G: {Utils.FormatGil(data.Gil)}"],
+    ["WorkshopUI.cs", "R: {data.RepairKits}"],
+    ["WorkshopUI.cs", "C: {data.Ceruleum}"],
+    ["WorkshopUI.cs", "I: {data.InventorySpace}"],
+    ["WorkshopUI.cs", " (default)"],
+    ["DeployablesTab.cs", "Comma-separated values"],
+    ["DeployablesTab.cs", "not selected"],
+    ["ExchangeLists.cs", " (unavailable)"]
+  ]
+}

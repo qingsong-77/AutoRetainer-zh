@@ -1,0 +1,23 @@
+{
+  "file": "AutoRetainer/UI/Windows/VenturePlanner.cs",
+  "entries": [
+    { "en": "Venture Planner", "zh": "探险规划器" },
+    { "en": "Select a retainer...", "zh": "选择雇员..." },
+    { "en": "Enable planner", "zh": "启用计划" },
+    { "en": "Load saved plan...", "zh": "载入已保存计划..." },
+    { "en": "Delete plan", "zh": "删除计划" },
+    { "en": "On plan completion:", "zh": "计划完成时：" },
+    { "en": "Enter plan name...", "zh": "输入计划名称..." },
+    { "en": "Plan {adata.VenturePlan.Name} saved!", "zh": "计划 {adata.VenturePlan.Name} 已保存！" },
+    { "en": "Overwrite Existing Venture Plan", "zh": "覆盖现有探险计划" },
+    { "en": "Save Venture Plan", "zh": "保存探险计划" },
+    { "en": "Add venture...", "zh": "添加探险..." },
+    { "en": "Filter...", "zh": "筛选..." },
+    { "en": "Level range:", "zh": "等级范围：" },
+    { "en": "Unavailable ventures:", "zh": "不可用探险：" },
+    { "en": "Cancels remaining ventures from this plan and starts from the beginning", "zh": "取消此计划剩余的探险并从头开始" },
+    { "en": "Debug", "zh": "调试" },
+    { "en": "Index", "zh": "索引" },
+    { "en": "This retainer's venture plan is shared with different retainer's venture plan.", "zh": "该雇员的探险计划已与其他雇员的探险计划共享。" }
+  ]
+}

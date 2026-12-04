@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/PriorityManager.cs
+  期望字节数: 1049
+  git blob sha: edca6082abfdf71f97041d3d464a304f1957686d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/PriorityManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\PriorityManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\PriorityManager.cs.json
+
+path: AutoRetainer/Services/WorkstationMonitor.cs
+  期望字节数: 1019
+  git blob sha: 0aee453641838d77f53ab3f626e24fb4fc3bad15
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/WorkstationMonitor.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\WorkstationMonitor.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\WorkstationMonitor.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskReassignVenture.cs
+  期望字节数: 985
+  git blob sha: d49e8e00b401e9f17993c2eb99cd9a2cafca0a8e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskReassignVenture.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskReassignVenture.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskReassignVenture.cs.json

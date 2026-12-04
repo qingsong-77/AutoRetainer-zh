@@ -1,0 +1,65 @@
+{
+  "file": "AutoRetainer/UI/Windows/VentureBrowser.cs",
+  "entries": [
+    {
+      "en": "Venture Browser",
+      "zh": "探险浏览器"
+    },
+    {
+      "en": "Select a retainer...",
+      "zh": "选择雇员..."
+    },
+    {
+      "en": "{Censor.Character(x.Name, x.World)} - {Censor.Retainer(r.Name)} - Lv{r.Level} {ExcelJobHelper.GetJobNameById(r.Job)}",
+      "zh": "{Censor.Character(x.Name, x.World)} - {Censor.Retainer(r.Name)} - 等级{r.Level} {ExcelJobHelper.GetJobNameById(r.Job)}"
+    },
+    {
+      "en": "{Lang.CharLevel}{SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)} | Gathering: {adata.Gathering} ({adata.Gathering / (float)MaxGathering:P0}) | Perception: {adata.Perception} ({adata.Perception / (float)MaxPerception:P0})",
+      "zh": "{Lang.CharLevel}{SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)} | 采集力: {adata.Gathering} ({adata.Gathering / (float)MaxGathering:P0}) | 鉴别力: {adata.Perception} ({adata.Perception / (float)MaxPerception:P0})"
+    },
+    {
+      "en": "{Lang.CharLevel}{SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)} | Item Level: {adata.Ilvl} ({adata.Ilvl / (float)MaxPerception:P0})",
+      "zh": "{Lang.CharLevel}{SelectedRetainer.Level} {ExcelJobHelper.GetJobNameById(SelectedRetainer.Job)} | 物品品级: {adata.Ilvl} ({adata.Ilvl / (float)MaxPerception:P0})"
+    },
+    {
+      "en": "Filter...",
+      "zh": "筛选..."
+    },
+    {
+      "en": "Data is absent for this retainer. Access retainer bell and select that retainer to populate data.",
+      "zh": "该雇员暂无数据。请打开传唤铃并选择该雇员以读取数据。"
+    },
+    {
+      "en": "Name",
+      "zh": "名称"
+    },
+    {
+      "en": "Unlocked",
+      "zh": "已解锁"
+    },
+    {
+      "en": "To planner##{x.ID}",
+      "zh": "加入计划##{x.ID}"
+    },
+    {
+      "en": "Check price##{x.ID}",
+      "zh": "查询价格##{x.ID}"
+    },
+    {
+      "en": "Yes",
+      "zh": "是"
+    },
+    {
+      "en": "No",
+      "zh": "否"
+    },
+    {
+      "en": "Gather##{x.ID}",
+      "zh": "采集##{x.ID}"
+    },
+    {
+      "en": "Always",
+      "zh": "始终"
+    }
+  ]
+}

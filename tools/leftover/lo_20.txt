@@ -1,0 +1,69 @@
+### 文件: AutoRetainer/Scheduler/Tasks/TaskEntrustDuplicates.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskEntrustDuplicates.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/20_TaskEntrustDuplicates.json
+仍是英文的字面量：
+- en: "Set WasOpen = false"
+  调用: Enqueue  比较语境: False
+- en: "Wait until addon SelectString ready"
+  调用: <arrow>  比较语境: False
+- en: "Recursivelty entrust items ({plan.Guid} | {plan.Name})"
+  调用: <arrow>  比较语境: False
+- en: "Set WasOpen = false"
+  调用: Enqueue  比较语境: False
+- en: "Wait until addon SelectString ready"
+  调用: <arrow>  比较语境: False
+- en: "Recursivelty reverse entrust items ({plan.Guid} | {plan.Name})"
+  调用: <arrow>  比较语境: False
+- en: "Processing input numeric: {result} (max: {maxAmount})"
+  调用: Information  比较语境: False
+- en: "[TED] From EntrustItems added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}"
+  调用: Debug  比较语境: False
+- en: "[TED] From EntrustCategories added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}"
+  调用: Debug  比较语境: False
+- en: "[TED] From retainer multistack duplicate added: {ExcelItemHelper.GetName(item->ItemId, true)}"
+  调用: Debug  比较语境: False
+- en: "[TED] Item count for {ExcelItemHelper.GetName(item->ItemId, true)} = {itemCount}"
+  调用: Debug  比较语境: False
+- en: "Processing input numeric: {result} (max: {maxAmount})"
+  调用: Information  比较语境: False
+- en: "[TED] From EntrustItems added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}"
+  调用: Debug  比较语境: False
+- en: "[TED] From EntrustCategories added item: {ExcelItemHelper.GetName(add.Item1, true)} toKeep={add.Item2}"
+  调用: Debug  比较语境: False
+- en: "[TED] From retainer multistack duplicate added: {ExcelItemHelper.GetName(item->ItemId, true)}"
+  调用: Debug  比较语境: False
+- en: "[TED] Item count for {ExcelItemHelper.GetName(item->ItemId, true)} = {itemCount}"
+  调用: Debug  比较语境: False
+- en: "REI SelectEntrust"
+  调用: Throttle  比较语境: False
+- en: "SelectEntrust triggered"
+  调用: DebugLog  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskInteractWithNearestBell.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskInteractWithNearestBell.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/20_TaskInteractWithNearestBell.json
+仍是英文的字面量：
+- en: "Mark interaction as automatic"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskPostprocessCharacterIPC.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskPostprocessCharacterIPC.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/20_TaskPostprocessCharacterIPC.json
+仍是英文的字面量：
+- en: "SchedulerMain.CharacterPostprocess contains: {SchedulerMain.CharacterPostprocess.Print()}, pluginToProcess = {pluginToProcess}"
+  调用: DebugLog  比较语境: False
+- en: "Character Postprocess request from {x}"
+  调用: <arrow>  比较语境: False
+- en: "Character Postprocess task from {x}"
+  调用: <arrow>  比较语境: True
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskPostprocessRetainerIPC.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskPostprocessRetainerIPC.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/20_TaskPostprocessRetainerIPC.json
+仍是英文的字面量：
+- en: "SchedulerMain.RetainerPostprocess contains: {SchedulerMain.RetainerPostprocess.Print()}, pluginToProcess = {pluginToProcess}"
+  调用: DebugLog  比较语境: False
+- en: "Retainer Postprocess request from {x}"
+  调用: <arrow>  比较语境: False
+- en: "Retainer Postprocess task from {x}"
+  调用: <arrow>  比较语境: True

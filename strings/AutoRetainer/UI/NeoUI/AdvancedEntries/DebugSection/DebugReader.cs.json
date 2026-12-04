@@ -1,0 +1,10 @@
+{"file":"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugReader.cs","entries":[
+{"en":"Rank: {reader.FCRank}\nCredits: {reader.Credits}\nCount: {reader.Count}","zh":"等级：{reader.FCRank}\n信用点：{reader.Credits}\n数量：{reader.Count}"},
+{"en":"Run task","zh":"执行任务"},
+{"en":"Item {r.ItemID}, isHQ = {r.IsHQ}","zh":"物品 {r.ItemID}，HQ = {r.IsHQ}"},
+{"en":"Distance: {reader.Distance}","zh":"距离：{reader.Distance}"},
+{"en":"Fuel: {reader.Fuel}","zh":"燃料：{reader.Fuel}"},
+{"en":"Destination {r.NameFull}, rank={r.RequiredRank}, status={r.StatusFlag}, canBeSelected={r.CanBeSelected}","zh":"目的地 {r.NameFull}，等级={r.RequiredRank}，状态={r.StatusFlag}，可选择={r.CanBeSelected}"},
+{"en":"Current rank: {reader.SubmarineRank}","zh":"当前等级：{reader.SubmarineRank}"},
+{"en":"Map {r.Name}, rank={r.RequiredRank}","zh":"地图 {r.Name}，等级={r.RequiredRank}"}
+]}

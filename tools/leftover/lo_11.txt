@@ -1,0 +1,39 @@
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskContinueHET.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskContinueHET.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/11_TaskContinueHET.json
+仍是英文的字面量：
+- en: "HET.SelectEnterWorkshop"
+  调用: Throttle  比较语境: False
+- en: "Confirmed going to workhop"
+  调用: DebugLog  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskDeployAndSkipCutscene.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskDeployAndSkipCutscene.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/11_TaskDeployAndSkipCutscene.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskDeployAndSkipCutscene)} validate={validate}"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/11_TaskDeployOnBestExpVoyage.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskCalculateAndPickBestExpRoute)} (plan: {unlock})"
+  调用: Log  比较语境: False
+- en: "Voyage.SelectDeploy"
+  调用: Throttle  比较语境: False
+- en: "Voyage.Deploy"
+  调用: Throttle  比较语境: False
+- en: "Voyage.Deploy"
+  调用: Throttle  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnPointPlan.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnPointPlan.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/11_TaskDeployOnPointPlan.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskDeployOnPointPlan)} (plan: {unlock})"
+  调用: Log  比较语境: False
+- en: "PickFromPlan({unlock})"
+  调用: <arrow>  比较语境: False
+- en: "points: {points.Select(x => $"
+  调用: Log  比较语境: False

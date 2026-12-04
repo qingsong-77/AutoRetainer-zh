@@ -1,0 +1,29 @@
+### 文件: AutoRetainer/Scheduler/Tasks/TaskVendorItems.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskVendorItems.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/22_TaskVendorItems.json
+仍是英文的字面量：
+- en: "InventorySpaceManager.SafeSellSlot({x})"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Services/AddonWatcher.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/AddonWatcher.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/22_AddonWatcher.json
+仍是英文的字面量：
+- en: "Setting exchange mode to {Data.GCDeliveryType} ({*ptr}->{newValue})"
+  调用: Information  比较语境: False
+
+### 文件: AutoRetainer/Services/AetherBagsManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/AetherBagsManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/22_AetherBagsManager.json
+仍是英文的字面量：
+- en: "{Svc.PluginInterface.Manifest.InternalName}_{ECommonsMain.InstanceUniqueId:X8}"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Services/AnomalyWindow.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/AnomalyWindow.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/22_AnomalyWindow.json
+仍是英文的字面量：
+- en: "{x.Date.ToLocalTime()}"
+  调用: Text  比较语境: False
+- en: "{Censor.Character(x.Character)}"
+  调用: Text  比较语境: False

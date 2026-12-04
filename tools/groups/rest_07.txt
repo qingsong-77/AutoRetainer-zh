@@ -1,0 +1,6 @@
+path: AutoRetainer/Scheduler/Handlers/RetainerHandlers.cs
+  期望字节数: 21837
+  git blob sha: eee53d4e52922989a3b7f7053912f7d67e17d501
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Handlers/RetainerHandlers.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Handlers\RetainerHandlers.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Handlers\RetainerHandlers.cs.json

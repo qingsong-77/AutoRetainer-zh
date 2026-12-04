@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/GcHandin/GCHandinInterruptedException.cs
+  期望字节数: 189
+  git blob sha: ac8032db18143eff5785cf9242cfafb62ba38a1c
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/GcHandin/GCHandinInterruptedException.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\GcHandin\GCHandinInterruptedException.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\GcHandin\GCHandinInterruptedException.cs.json
+
+path: AutoRetainer/Internal/AirshipExplorationInputData3.cs
+  期望字节数: 162
+  git blob sha: 533c14cebc1cfd704708a79b1a10647c02e4ff53
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/AirshipExplorationInputData3.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\AirshipExplorationInputData3.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\AirshipExplorationInputData3.cs.json
+
+path: AutoRetainer/Modules/Statistics/StatisticsData.cs
+  期望字节数: 143
+  git blob sha: a24f44735f2bebadead6b704641a550ef5a04348
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Statistics/StatisticsData.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Statistics\StatisticsData.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Statistics\StatisticsData.cs.json

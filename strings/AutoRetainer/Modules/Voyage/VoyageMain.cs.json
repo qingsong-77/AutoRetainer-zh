@@ -1,0 +1,33 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/VoyageMain.cs",
+  "entries": [
+    {
+      "en": "You lack sufficient permissions to resend submarines. Character excluded from submarines. (FC {(Player.Available?Player.Object.Struct()->FreeCompanyTagString:\"\")})",
+      "zh": "你缺乏重新派遣潜水艇的权限。该角色已被排除在潜水艇功能之外。（部队 {(Player.Available?Player.Object.Struct()->FreeCompanyTagString:\"\")}）"
+    },
+    {
+      "en": "Your inventory is full. Character excluded from submarines.",
+      "zh": "你的背包已满。该角色已被排除在潜水艇功能之外。"
+    },
+    {
+      "en": "[Voyage] You are out of repair components!",
+      "zh": "[探险] 你的修理材料已耗尽！"
+    },
+    {
+      "en": "Out of repair materials, could not repair {TaskRepairAll.Type} {TaskRepairAll.Name}",
+      "zh": "修理材料不足，无法修理 {TaskRepairAll.Type} {TaskRepairAll.Name}"
+    },
+    {
+      "en": "No operation was requested by user",
+      "zh": "用户未请求任何操作"
+    },
+    {
+      "en": "Warning!\\nDeployables were not enabled as there are nothing to process yet",
+      "zh": "警告！\\n由于目前没有需要处理的部署物，因此未启用部署物功能"
+    },
+    {
+      "en": "Invalid plan selected (Points.Count={plan.Points.Count})",
+      "zh": "所选计划无效（Points.Count={plan.Points.Count}）"
+    }
+  ]
+}

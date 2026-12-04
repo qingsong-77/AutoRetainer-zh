@@ -1,0 +1,25 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs",
+  "entries": [
+    {
+      "en": "Could not calculate best path.",
+      "zh": "无法计算最佳路径。"
+    },
+    {
+      "en": "Adding point: {VoyageUtils.GetSubmarineExplorationName(prioList[0].point)} ({prioList[0].justification})",
+      "zh": "正在添加航点：{VoyageUtils.GetSubmarineExplorationName(prioList[0].point)}（{prioList[0].justification}）"
+    },
+    {
+      "en": "Map {map} skipped because it has no zones to unlock",
+      "zh": "地图 {map} 已跳过，因为它没有可解锁的区域"
+    },
+    {
+      "en": "Path was null. Retrying without plan...",
+      "zh": "路径为空。正在不使用计划重试……"
+    },
+    {
+      "en": "Critical error occurred during path optimization: {e.Message}",
+      "zh": "路径优化过程中发生严重错误：{e.Message}"
+    }
+  ]
+}

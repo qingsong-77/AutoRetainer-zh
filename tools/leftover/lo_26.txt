@@ -1,0 +1,103 @@
+### 文件: AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/26_ExpertTab.json
+仍是英文的字面量：
+- en: "Backup_{DateTimeOffset.Now.ToUnixTimeMilliseconds()}.json"
+  调用: SaveConfiguration  比较语境: False
+
+### 文件: AutoRetainer/UI/NeoUI/DeployablesTab.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/NeoUI/DeployablesTab.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/26_DeployablesTab.json
+仍是英文的字面量：
+- en: "Rank {x.MinRank}-{x.MaxRank}, {(x.ConfigurationsInvert ? "
+  调用: Text  比较语境: False
+- en: ")} {x.Configurations.Print()}"
+  调用:   比较语境: False
+- en: "{points.Join("
+  调用: None  比较语境: False
+- en: "{name}.csv"
+  调用: None  比较语境: False
+- en: "{x.Name}@{x.World}"
+  调用: if  比较语境: False
+- en: "{plan.Name}##{plan.GUID}"
+  调用: Selectable  比较语境: False
+- en: "{VoyageUtils.GetPointPlanName(plan)}##{plan.GUID}"
+  调用: Selectable  比较语境: False
+- en: "{entry.GetPlanBuild()}：{entry.MinLevel} - {entry.MaxLevel} ###{entry.GUID}"
+  调用: CollapsingHeader  比较语境: False
+- en: "{plan.Name}##{entry.GUID}"
+  调用: Selectable  比较语境: False
+- en: "{plan.GetPointPlanName()}##{entry.GUID}"
+  调用: Selectable  比较语境: False
+- en: "{plan.Name}##firstSub{entry.GUID}"
+  调用: Selectable  比较语境: False
+- en: "{plan.GetPointPlanName()}##firstSub{entry.GUID}"
+  调用: Selectable  比较语境: False
+
+### 文件: AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/26_ExchangeLists.json
+仍是英文的字面量：
+- en: "{charas.Select(x => x.NameWithWorldCensored).Print("
+  调用: Tooltip  比较语境: False
+- en: "{plan.ID}filter"
+  调用: Get  比较语境: False
+- en: "{plan.ID}onlySel"
+  调用: Get  比较语境: False
+- en: "{plan.ID}filter2"
+  调用: Get  比较语境: False
+- en: "{meta.Data.Name.GetText()}"
+  调用: TextV  比较语境: False
+- en: "{meta.Data.LevelItem.RowId}"
+  调用: TextV  比较语境: False
+- en: "{meta.Seals}"
+  调用: TextV  比较语境: False
+- en: "{meta.Category}"
+  调用: TextV  比较语境: False
+
+### 文件: AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/26_GeneralSettings.json
+仍是英文的字面量：
+- en: "General Settings"
+  调用: Section  比较语境: False
+- en: "Enable Expert Delivery continuation"
+  调用: Checkbox  比较语境: False
+- en: "Multi Mode Expert Delivery"
+  调用: Section  比较语境: False
+- en: "Enable Multi Mode Expert Delivery"
+  调用: Checkbox  比较语境: False
+- en: "Only when workstation is not locked"
+  调用: Checkbox  比较语境: False
+- en: "Inventory slots remaining to trigger delivery, less or equal"
+  调用: InputInt  比较语境: False
+- en: "Only primary inventory is accounted for, not armory"
+  调用: <arrow>  比较语境: False
+- en: "Trigger on venture exhaustion"
+  调用: Checkbox  比较语境: False
+- en: "This may cause situation where you will just go to GC exchange every login. Make sure you have a purchase plan to buy enough ventures set. "
+  调用: <arrow>  比较语境: False
+- en: "Ventures remaining to trigger delivery, less or equal"
+  调用: InputInt  比较语境: False
+- en: "Trigger on ceruleum tanks and FC seals exhaustion"
+  调用: Checkbox  比较语境: False
+- en: "This may cause situation where you will just go to GC exchange every login."
+  调用: <arrow>  比较语境: False
+- en: "Ceruleum tanks remaining to trigger delivery, less or equal"
+  调用: InputInt  比较语境: False
+- en: "FC points remaining to trigger delivery, less or equal"
+  调用: InputInt  比较语境: False
+- en: "Use Priority seal allowance, if possible"
+  调用: Checkbox  比较语境: False
+- en: "Exclude {Data.NameWithWorldCensored}##item"
+  调用: Checkbox  比较语境: False
+- en: "Use Free Company seal buff, if possible"
+  调用: Checkbox  比较语境: False
+- en: "Exclude {Data.NameWithWorldCensored}"
+  调用: Checkbox  比较语境: False
+- en: "Buy buff if needed"
+  调用: Checkbox  比较语境: False
+- en: "Exclude {Data.NameWithWorldCensored} from buff purchase"
+  调用: Checkbox  比较语境: False
+- en: "Only when Multi Mode is active"
+  调用: Checkbox  比较语境: False

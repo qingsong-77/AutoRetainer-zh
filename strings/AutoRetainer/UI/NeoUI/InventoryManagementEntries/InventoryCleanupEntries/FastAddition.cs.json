@@ -1,0 +1,19 @@
+{"file":"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/FastAddition.cs","entries":[
+{"en":"Inventory Cleanup/Fast Addition and Removal","zh":"背包清理/快速添加与移除"},
+{"en":"While this text is visible, hover over items while holding:","zh":"当此文本可见时，按住对应按键并将鼠标悬停在物品上："},
+{"en":"Shift - add to Quick Venture Sell List","zh":"Shift - 添加到快速探险出售列表"},
+{"en":"* Items that already in Unconditional Sell List or Discard List WILL NOT BE ADDED to Quick Venture Sell List","zh":"* 已在无条件出售列表或丢弃列表中的物品不会被添加到快速探险出售列表"},
+{"en":"Ctrl - add to Unconditional Sell List","zh":"Ctrl - 添加到无条件出售列表"},
+{"en":"* Items that already in other lists WILL BE MOVED to Unconditional Sell List","zh":"* 已在其他列表中的物品会被移动到无条件出售列表"},
+{"en":"Tab - add to Discard List","zh":"Tab - 添加到丢弃列表"},
+{"en":"* Items that already in other lists WILL BE MOVED to Discard List","zh":"* 已在其他列表中的物品会被移动到丢弃列表"},
+{"en":"Alt - delete from any list","zh":"Alt - 从任意列表删除"},
+{"en":"\\nItems that are protected are unaffected by these actions","zh":"\\n受保护的物品不受这些操作影响"},
+{"en":"Added {ExcelItemHelper.GetName(id)} to Quick Venture Sell List","zh":"已将{ExcelItemHelper.GetName(id)}添加到快速探险出售列表"},
+{"en":"Added {ExcelItemHelper.GetName(id)} to Unconditional Sell List","zh":"已将{ExcelItemHelper.GetName(id)}添加到无条件出售列表"},
+{"en":"Added {ExcelItemHelper.GetName(id)} to Discard List","zh":"已将{ExcelItemHelper.GetName(id)}添加到丢弃列表"},
+{"en":"Removed {ExcelItemHelper.GetName(id)} from Quick Venture Sell List","zh":"已将{ExcelItemHelper.GetName(id)}从快速探险出售列表移除"},
+{"en":"Removed {ExcelItemHelper.GetName(id)} from Unconditional Sell List","zh":"已将{ExcelItemHelper.GetName(id)}从无条件出售列表移除"},
+{"en":"Removed {ExcelItemHelper.GetName(id)} from Discard List","zh":"已将{ExcelItemHelper.GetName(id)}从丢弃列表移除"},
+{"en":"Removed {ExcelItemHelper.GetName(id)} from Desynthesis List","zh":"已将{ExcelItemHelper.GetName(id)}从分解列表移除"}
+]}

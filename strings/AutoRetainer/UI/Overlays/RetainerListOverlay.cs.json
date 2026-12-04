@@ -1,0 +1,61 @@
+{
+  "file": "AutoRetainer/UI/Overlays/RetainerListOverlay.cs",
+  "entries": [
+    {
+      "en": "AutoRetainer retainerlist overlay",
+      "zh": "AutoRetainer 雇员列表悬浮窗"
+    },
+    {
+      "en": "Enable AutoRetainer",
+      "zh": "启用 AutoRetainer"
+    },
+    {
+      "en": "MultiMode controls this option. Hold CTRL to override.",
+      "zh": "多开模式控制此选项。按住 CTRL 可强制修改。"
+    },
+    {
+      "en": "Paused",
+      "zh": "已暂停"
+    },
+    {
+      "en": "MultiMode",
+      "zh": "多开模式"
+    },
+    {
+      "en": "Open Plugin Settings",
+      "zh": "打开插件设置"
+    },
+    {
+      "en": "Quick Entrust",
+      "zh": "快速寄存"
+    },
+    {
+      "en": "Run a specific entrust plan",
+      "zh": "运行指定寄存方案"
+    },
+    {
+      "en": "Reverse run a specific entrust plan (withdraw items according to entrust plan from retainers)",
+      "zh": "反向运行指定寄存方案（按寄存方案从雇员处取出物品）"
+    },
+    {
+      "en": "Quick Withdraw Gil",
+      "zh": "快速提取金币"
+    },
+    {
+      "en": "Quick Vendor Items",
+      "zh": "快速出售物品"
+    },
+    {
+      "en": "Sell items from Quick Venture List",
+      "zh": "出售快速探险列表中的物品"
+    },
+    {
+      "en": "No items in inventory to entrust",
+      "zh": "背包中没有可寄存的物品"
+    },
+    {
+      "en": "No entrust plan found for retainer {ret.Name}",
+      "zh": "未找到 {ret.Name} 的寄存方案"
+    }
+  ]
+}

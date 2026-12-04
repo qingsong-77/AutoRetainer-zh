@@ -1,0 +1,13 @@
+{
+  "file": "AutoRetainer/Modules/NewYesAlreadyManager.cs",
+  "entries": [
+    {
+      "en": "YesAlready unlocked",
+      "zh": "YesAlready 已解锁"
+    },
+    {
+      "en": "YesAlready locked",
+      "zh": "YesAlready 已锁定"
+    }
+  ]
+}

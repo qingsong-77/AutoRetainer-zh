@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/FPSManager.cs
+  期望字节数: 1923
+  git blob sha: 5d728a62ed509c46a55c4beaf5f7fa2fe7152c2c
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/FPSManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\FPSManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\FPSManager.cs.json
+
+path: AutoRetainer/Internal/GameRetainerManager.cs
+  期望字节数: 1909
+  git blob sha: 39f857bb80553567bf0f7f39351df4977791e710
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/GameRetainerManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\GameRetainerManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\GameRetainerManager.cs.json
+
+path: AutoRetainer/Services/InnCutsceneSkip.cs
+  期望字节数: 1895
+  git blob sha: a290b5ebc707d9646a7a511bf858f32334ea2ec5
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/InnCutsceneSkip.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\InnCutsceneSkip.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\InnCutsceneSkip.cs.json

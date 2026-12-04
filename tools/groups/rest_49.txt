@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/GcHandin/ReaderGrandCompanyExchange.cs
+  期望字节数: 1086
+  git blob sha: 64ed664feaf53f138a11f9f422078865c621e04e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/GcHandin/ReaderGrandCompanyExchange.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\GcHandin\ReaderGrandCompanyExchange.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\GcHandin\ReaderGrandCompanyExchange.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskAssignFieldExploration.cs
+  期望字节数: 1072
+  git blob sha: 6e9cc38cd0b1a548349599335b2eaa0bd764e560
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskAssignFieldExploration.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskAssignFieldExploration.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskAssignFieldExploration.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnPointPlan.cs
+  期望字节数: 1070
+  git blob sha: 77165c629fafbc2cce9c3398971da9473cb4a82a
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnPointPlan.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskDeployOnPointPlan.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskDeployOnPointPlan.cs.json

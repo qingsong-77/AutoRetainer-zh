@@ -1,0 +1,29 @@
+### 文件: AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/15_Calculator.json
+仍是英文的字面量：
+- en: "Starting to get best path for map {mapId}"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/15_CurrentSubmarine.json
+仍是英文的字面量：
+- en: "Map {x}: {best.Value.path.Select(z => $"
+  调用: Information  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/VoyageCalculator/SubmarineExplorationPretty.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/VoyageCalculator/SubmarineExplorationPretty.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/15_SubmarineExplorationPretty.json
+仍是英文的字面量：
+- en: "{Svc.Data.GetExcelSheet<SubmarineExploration>(ClientLanguage.Japanese).GetRowOrDefault(Row.RowId)?.Location}"
+  调用: None  比较语境: False
+- en: "[{Svc.Data.GetExcelSheet<SubmarineExploration>(ClientLanguage.Japanese).GetRowOrDefault(Row.RowId)?.Location}] "
+  调用: None  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/15_WaitOverlay.json
+仍是英文的字面量：
+- en: "{span.Minutes:D2}:{span.Seconds:D2}"
+  调用: Text  比较语境: False

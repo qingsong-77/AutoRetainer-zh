@@ -1,0 +1,6 @@
+path: AutoRetainer/Internal/ContextMenuManager.cs
+  期望字节数: 8256
+  git blob sha: 004f78661cb905cc50c010ad6943a557a6bf0474
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/ContextMenuManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\ContextMenuManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\ContextMenuManager.cs.json

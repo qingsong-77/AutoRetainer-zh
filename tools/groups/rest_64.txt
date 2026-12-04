@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/PanelType.cs
+  期望字节数: 125
+  git blob sha: dae2908c0eb2e36d17a3f142f27e2bb2ea433a1b
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/PanelType.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\PanelType.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\PanelType.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskEnterMenu.cs
+  期望字节数: 113
+  git blob sha: dd0053ed79488c16741a8826bd52089fcac3a9b3
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskEnterMenu.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskEnterMenu.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskEnterMenu.cs.json
+
+path: AutoRetainer/Scheduler/TaskType.cs
+  期望字节数: 113
+  git blob sha: 2234e711f214848aa2305e6658ffa6ca5364116b
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/TaskType.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\TaskType.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\TaskType.cs.json

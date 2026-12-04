@@ -1,0 +1,55 @@
+{
+ "note": "子串替换补丁。作用于【上游原文】，因此 old 必须与 raw/ 中的文本完全一致；替换后再经过词典翻译，所以 new 里可以保留英文标签。",
+ "patches": [
+  {
+   "file": "AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs",
+   "old": "$\"Session expires in {time.Days} day{(time.Days == 1 ? \"\" : \"s\")}\"",
+   "new": "$\"会话剩余 {time.Days} 天\""
+  },
+  {
+   "file": "AutoRetainer/UI/UIUtils.cs",
+   "old": "return obj.ToString().Replace('_', ' ');",
+   "new": "return EnumZh.Of(obj);"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+   "old": ".EnumComboFullWidth(null, \"Action on accessing retainer bell if no ventures available:\", () => ref C.OpenBellBehaviorNoVentures)",
+   "new": ".EnumComboFullWidth(null, \"Action on accessing retainer bell if no ventures available:\", () => ref C.OpenBellBehaviorNoVentures, names: EnumZh.Dict<OpenBellBehavior>())"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+   "old": ".EnumComboFullWidth(null, \"Action on accessing retainer bell if any ventures available:\", () => ref C.OpenBellBehaviorWithVentures)",
+   "new": ".EnumComboFullWidth(null, \"Action on accessing retainer bell if any ventures available:\", () => ref C.OpenBellBehaviorWithVentures, names: EnumZh.Dict<OpenBellBehavior>())"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+   "old": ".EnumComboFullWidth(null, \"Task completion behavior after accessing bell:\", () => ref C.TaskCompletedBehaviorAccess)",
+   "new": ".EnumComboFullWidth(null, \"Task completion behavior after accessing bell:\", () => ref C.TaskCompletedBehaviorAccess, names: EnumZh.Dict<TaskCompletedBehavior>())"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+   "old": ".EnumComboFullWidth(null, \"Task completion behavior after manual enabling:\", () => ref C.TaskCompletedBehaviorManual)",
+   "new": ".EnumComboFullWidth(null, \"Task completion behavior after manual enabling:\", () => ref C.TaskCompletedBehaviorManual, names: EnumZh.Dict<TaskCompletedBehavior>())"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+   "old": ".EnumComboFullWidth(null, \"Task completion behavior during plugin operation:\", () => ref C.TaskCompletedBehaviorAuto)",
+   "new": ".EnumComboFullWidth(null, \"Task completion behavior during plugin operation:\", () => ref C.TaskCompletedBehaviorAuto, names: EnumZh.Dict<TaskCompletedBehavior>())"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryManagementCommon.cs",
+   "old": "Modified |= ImGuiEx.CollectionCheckbox(r.ToString(), r, Rarities);",
+   "new": "Modified |= ImGuiEx.CollectionCheckbox(EnumZh.Of(r), r, Rarities);"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryManagementCommon.cs",
+   "old": "$\"{Rarities.Print()}\"",
+   "new": "Rarities.Select(x => EnumZh.Of(x)).Print()"
+  },
+  {
+   "file": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs",
+   "old": "ImGuiEx.Tooltip($\"{c}\"",
+   "new": "ImGuiEx.Tooltip($\"{EnumZh.Of(c)}\""
+  }
+ ]
+}

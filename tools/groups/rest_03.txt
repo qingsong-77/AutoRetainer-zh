@@ -1,0 +1,6 @@
+path: AutoRetainer/AutoRetainer.cs
+  期望字节数: 36126
+  git blob sha: 69361b3b67f910c95322db44dfb22fea5b6f6e55
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/AutoRetainer.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\AutoRetainer.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\AutoRetainer.cs.json

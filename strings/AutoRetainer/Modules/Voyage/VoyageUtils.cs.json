@@ -1,0 +1,41 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/VoyageUtils.cs",
+  "entries": [
+    {
+      "en": "No or unknown plan selected",
+      "zh": "未选择方案或方案未知"
+    },
+    {
+      "en": "Plan {plan.GUID}",
+      "zh": "方案 {plan.GUID}"
+    },
+    {
+      "en": "Build is not {x.Configurations.Print()}",
+      "zh": "装配不是 {x.Configurations.Print()}"
+    },
+    {
+      "en": "Build is {conf}",
+      "zh": "装配为 {conf}"
+    },
+    {
+      "en": "submarine slot from {VoyageUtils.GetSubmarineExplorationName(x.Key)}",
+      "zh": "解锁潜水艇栏位：{VoyageUtils.GetSubmarineExplorationName(x.Key)}"
+    },
+    {
+      "en": "{GetSubmarineExplorationName(x.Item1)} on the path to {GetSubmarineExplorationName(unlock.Key)} not unlocked",
+      "zh": "{GetSubmarineExplorationName(x.Item1)} 在通往 {GetSubmarineExplorationName(unlock.Key)} 的路径上尚未解锁"
+    },
+    {
+      "en": "{VoyageUtils.GetSubmarineExplorationName(x.Key)} not unlocked",
+      "zh": "{VoyageUtils.GetSubmarineExplorationName(x.Key)} 尚未解锁"
+    },
+    {
+      "en": "Could not retrieve vessel's index: {name} {type}",
+      "zh": "无法获取船只的索引：{name} {type}"
+    },
+    {
+      "en": "{t.Days} days {t.Hours:D2}{dlm}{t.Minutes:D2}{dlm}{t.Seconds:D2}",
+      "zh": "{t.Days} 天 {t.Hours:D2}{dlm}{t.Minutes:D2}{dlm}{t.Seconds:D2}"
+    }
+  ]
+}

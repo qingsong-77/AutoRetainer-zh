@@ -1,0 +1,165 @@
+{
+  "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+  "entries": [
+    {
+      "en": "Advanced/Expert Settings",
+      "zh": "高级/专家设置"
+    },
+    {
+      "en": "Behavior",
+      "zh": "行为"
+    },
+    {
+      "en": "Action on accessing retainer bell if no ventures available:",
+      "zh": "无可完成探险时访问传唤铃的行为："
+    },
+    {
+      "en": "Action on accessing retainer bell if any ventures available:",
+      "zh": "有可完成探险时访问传唤铃的行为："
+    },
+    {
+      "en": "Task completion behavior after accessing bell:",
+      "zh": "访问传唤铃后的任务完成行为："
+    },
+    {
+      "en": "Task completion behavior after manual enabling:",
+      "zh": "手动启用后的任务完成行为："
+    },
+    {
+      "en": "Task completion behavior during plugin operation:",
+      "zh": "插件运行期间的任务完成行为："
+    },
+    {
+      "en": "\\\"Close retainer list and disable plugin\\\" option for 3 previous settings is enforced during MultiMode operation.",
+      "zh": "前 3 项设置中的“关闭雇员列表并禁用插件”选项在多开模式运行期间强制生效。"
+    },
+    {
+      "en": "Stay in retainer menu if there are retainers to finish ventures within 5 minutes or less",
+      "zh": "若有雇员能在 5 分钟或更短时间内完成探险，则停留在雇员菜单"
+    },
+    {
+      "en": "This option is enforced during MultiMode operation.",
+      "zh": "此选项在多开模式运行期间强制生效。"
+    },
+    {
+      "en": "Auto-disable plugin when closing retainer list",
+      "zh": "关闭雇员列表时自动禁用插件"
+    },
+    {
+      "en": "Only applies when you exit menu by yourself. Otherwise, settings above apply.",
+      "zh": "仅在你自行退出菜单时生效，否则将适用以上设置。"
+    },
+    {
+      "en": "Do not show plugin status icons",
+      "zh": "不显示插件状态图标"
+    },
+    {
+      "en": "Display multi mode type selector",
+      "zh": "显示多开模式类型选择器"
+    },
+    {
+      "en": "Display deployables checkbox in workshop",
+      "zh": "在工房中显示部署物复选框"
+    },
+    {
+      "en": "Enable bailout module",
+      "zh": "启用脱困模块"
+    },
+    {
+      "en": "Timeout before AutoRetainer will attempt to unstuck, seconds",
+      "zh": "AutoRetainer 尝试脱困前的超时时间（秒）"
+    },
+    {
+      "en": "Settings",
+      "zh": "设置"
+    },
+    {
+      "en": "Allow operating on retainers without a job",
+      "zh": "允许操作无职业的雇员"
+    },
+    {
+      "en": "Skip Inn Login Cutscene",
+      "zh": "跳过旅馆登录过场动画"
+    },
+    {
+      "en": "Cutscene skip is detectable server-side and increases chance of ban",
+      "zh": "跳过过场动画可被服务器端检测到，会增加封号风险"
+    },
+    {
+      "en": "Disable sorting and collapsing/expanding",
+      "zh": "禁用排序与折叠/展开"
+    },
+    {
+      "en": "Show MultiMode checkbox on plugin UI bar",
+      "zh": "在插件 UI 栏显示多开模式复选框"
+    },
+    {
+      "en": "Retainer menu delay, seconds",
+      "zh": "雇员菜单延迟（秒）"
+    },
+    {
+      "en": "Allow venture timer to display negative values",
+      "zh": "允许探险计时器显示负值"
+    },
+    {
+      "en": "Do not error check venture planner",
+      "zh": "不校验探险规划器错误"
+    },
+    {
+      "en": "Enable Manual relogs character postprocess",
+      "zh": "启用手动重登角色后处理"
+    },
+    {
+      "en": "Allow manual command invocation while AutoRetainer locked in postprocess. ",
+      "zh": "允许在 AutoRetainer 锁定于后处理时手动调用命令。"
+    },
+    {
+      "en": "Market Cooldown Overlay",
+      "zh": "市场冷却覆盖层"
+    },
+    {
+      "en": "Integrations",
+      "zh": "集成"
+    },
+    {
+      "en": "Artisan integration",
+      "zh": "Artisan 集成"
+    },
+    {
+      "en": "Automatically enables AutoRetainer while Artisan is Pauses Artisan operation when ventures are ready to be collected and a retainer bell is within range. Once ventures have been dealt with Artisan will be enabled and resume whatever it was doing.",
+      "zh": "当有可领取的探险且附近有传唤铃时，自动启用 AutoRetainer 并暂停 Artisan 的运作。探险处理完毕后将启用 Artisan 并恢复其原本的工作。"
+    },
+    {
+      "en": "Server Time",
+      "zh": "服务器时间"
+    },
+    {
+      "en": "Use server time instead of PC time",
+      "zh": "使用服务器时间而非本机时间"
+    },
+    {
+      "en": "Utility",
+      "zh": "实用工具"
+    },
+    {
+      "en": "Cleanup ghost retainers",
+      "zh": "清理幽灵雇员"
+    },
+    {
+      "en": "Cleaned {i} entries",
+      "zh": "已清理 {i} 条记录"
+    },
+    {
+      "en": "Import/Export",
+      "zh": "导入/导出"
+    },
+    {
+      "en": "Export without character data",
+      "zh": "导出（不含角色数据）"
+    },
+    {
+      "en": "Import and merge with character data",
+      "zh": "导入并与角色数据合并"
+    }
+  ]
+}

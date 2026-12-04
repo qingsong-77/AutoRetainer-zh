@@ -1,0 +1,53 @@
+{
+  "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugScheduler.cs",
+  "entries": [
+    {
+      "en": "Gil: {TaskDepositGil.Gil}",
+      "zh": "金币：{TaskDepositGil.Gil}"
+    },
+    {
+      "en": "Close retainer",
+      "zh": "关闭雇员"
+    },
+    {
+      "en": "Free inventory slots: {Utils.GetInventoryFreeSlotCount()}",
+      "zh": "背包空格位：{Utils.GetInventoryFreeSlotCount()}"
+    },
+    {
+      "en": "Retainer name",
+      "zh": "雇员名称"
+    },
+    {
+      "en": "Select retainer by name",
+      "zh": "按名称选择雇员"
+    },
+    {
+      "en": "AtkStage get focus",
+      "zh": "AtkStage 获取焦点"
+    },
+    {
+      "en": "Stage focus: {ptr}",
+      "zh": "舞台焦点：{ptr}"
+    },
+    {
+      "en": "AtkStage clear focus",
+      "zh": "AtkStage 清除焦点"
+    },
+    {
+      "en": "Try retrieve current retainer name",
+      "zh": "尝试获取当前雇员名称"
+    },
+    {
+      "en": "Try close",
+      "zh": "尝试关闭"
+    },
+    {
+      "en": "Done",
+      "zh": "完成"
+    },
+    {
+      "en": "test bank",
+      "zh": "测试存取"
+    }
+  ]
+}

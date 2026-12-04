@@ -1,0 +1,35 @@
+### 文件: AutoRetainer/Services/CabinetManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/CabinetManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/23_CabinetManager.json
+仍是英文的字面量：
+- en: "Store cabinet item {ExcelItemHelper.GetName(cabItem.Value.Item.RowId, true)}, result={result}"
+  调用: Debug  比较语境: False
+- en: "StoreCabinet{cabItem}"
+  调用: Throttle  比较语境: False
+- en: "Wait until inventory update"
+  调用: <arrow>  比较语境: False
+- en: "Store Item {ExcelItemHelper.GetName(id, true)} in cabinet"
+  调用: <arrow>  比较语境: False
+- en: "Store Item {ExcelItemHelper.GetName(id, true)} in cabinet master task"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Services/IpcConfigValuesProvider.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/IpcConfigValuesProvider.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/23_IpcConfigValuesProvider.json
+仍是英文的字面量：
+- en: "AutoRetainer.GetConfig.{fieldName}"
+  调用: None  比较语境: False
+
+### 文件: AutoRetainer/Services/MirageManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/MirageManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/23_MirageManager.json
+仍是英文的字面量：
+- en: "Close{name}addon"
+  调用: Throttle  比较语境: False
+
+### 文件: AutoRetainer/Services/PluginTerminator.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Services/PluginTerminator.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/23_PluginTerminator.json
+仍是英文的字面量：
+- en: "Bossmod presets shutdown"
+  调用: Debug  比较语境: False

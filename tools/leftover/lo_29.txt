@@ -1,0 +1,89 @@
+### 文件: AutoRetainer/UI/Overlays/RetainerListOverlay.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Overlays/RetainerListOverlay.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/29_RetainerListOverlay.json
+仍是英文的字面量：
+- en: "{Lang.IconSettings}##Open plugin interface"
+  调用: IconButton  比较语境: False
+- en: "{Lang.IconDuplicate}##Entrust all duplicates"
+  调用: IconButton  比较语境: False
+- en: "{FontAwesomeIcon.ArrowRightToBracket.ToIconString()}##EntrustManually"
+  调用: IconButton  比较语境: False
+- en: "{selectedPlan.Name}"
+  调用: Selectable  比较语境: False
+- en: "{FontAwesomeIcon.ArrowRightFromBracket.ToIconString()}##ReverseEntrust"
+  调用: IconButton  比较语境: False
+- en: "{selectedPlan.Name}"
+  调用: Selectable  比较语境: False
+- en: "{Lang.IconGil}##WithdrawGil"
+  调用: IconButton  比较语境: False
+- en: "{Lang.IconFire}##vendoritems"
+  调用: IconButton  比较语境: False
+
+### 文件: AutoRetainer/UI/Statistics/FcDataManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Statistics/FcDataManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/29_FcDataManager.json
+仍是英文的字面量：
+- en: "Update every 30 hours"
+  调用: Checkbox  比较语境: False
+- en: "Show only wallet FC"
+  调用: Checkbox  比较语境: False
+- en: "Free company {++i}"
+  调用: TextV  比较语境: False
+- en: "Left click - Relog to this character"
+  调用: HoveredAndClicked  比较语境: False
+- en: "Right click - set as gil holder"
+  调用: HoveredAndClicked  比较语境: False
+- en: "{x.Value.Gil:N0}"
+  调用: Text  比较语境: False
+- en: "Last updated {UpdatedWhen(x.Value.LastGilUpdate)}. Ctrl + click to reset"
+  调用: Tooltip  比较语境: False
+- en: "{x.Value.FCPoints:N0}"
+  调用: Text  比较语境: False
+- en: "Last updated {UpdatedWhen(x.Value.FCPointsLastUpdate)}"
+  调用: Tooltip  比较语境: False
+- en: "Mark this free company as Wallet FC. Gil Display tab will include money of this FC."
+  调用: Tooltip  比较语境: False
+- en: "{x.Key}Dele"
+  调用: IconButton  比较语境: False
+- en: "Hold CTRL and click to delete this FC. Note that if you will relog to that FC, it will appear again."
+  调用: Tooltip  比较语境: False
+- en: "just now"
+  调用: None  比较语境: False
+
+### 文件: AutoRetainer/UI/Statistics/GilDisplayManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Statistics/GilDisplayManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/29_GilDisplayManager.json
+仍是英文的字面量：
+- en: "{c.Name}@{c.World}"
+  调用: if  比较语境: True
+- en: "    {Censor.Character(c.Name, c.World)}: {c.Gil:N0}"
+  调用: Text  比较语境: False
+- en: "        {Censor.Retainer(r.Name)}: {r.Gil:N0}"
+  调用: Text  比较语境: False
+- en: "    {Censor.Character(c.Name, c.World)}{(fcdata != null && fcdata.Gil > 0 ? "
+  调用: Text  比较语境: False
+- en: ")} total: {charTotal:N0}"
+  调用:   比较语境: True
+
+### 文件: AutoRetainer/UI/Statistics/VentureStatsManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Statistics/VentureStatsManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/29_VentureStatsManager.json
+仍是英文的字面量：
+- en: "Show HQ and non-HQ together"
+  调用: Checkbox  比较语境: False
+- en: "Filter items..."
+  调用: InputTextWithHint  比较语境: False
+- en: "{Censor.Character(cData.Key)} | Total Ventures: {CharTotal.GetSafe(cData.Key)}###chara{cData.Key}"
+  调用: CollapsingHeader  比较语境: False
+- en: "{Svc.Data.GetExcelSheet<Item>().GetRow(c.Key).Name}"
+  调用: <arrow>  比较语境: True
+- en: "{Censor.Retainer(x.Key)} | Ventures: {num}###{cData.Key}ret{x.Key}"
+  调用: CollapsingHeader  比较语境: False
+- en: "{Svc.Data.GetExcelSheet<Item>().GetRow(c.Key).Name}"
+  调用: None  比较语境: False
+- en: "             {iName}: {(C.StatsUnifyHQ ? c.Value.Amount + c.Value.AmountHQ : $"
+  调用: Text  比较语境: False
+- en: ".statistic.json"
+  调用: EndsWith  比较语境: False
+- en: "Error: {e.Message}"
+  调用: Error  比较语境: False

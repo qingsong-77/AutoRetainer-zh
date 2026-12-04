@@ -1,0 +1,20 @@
+path: AutoRetainer/Services/MirageManager.cs
+  期望字节数: 3513
+  git blob sha: a44365b1c8a1817666a02bac37b5205c879de001
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/MirageManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\MirageManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\MirageManager.cs.json
+
+path: AutoRetainer/Modules/Statistics/StatisticsManager.cs
+  期望字节数: 3445
+  git blob sha: 1c9411e6c97c48bb6a1e28b7a242bae3c8f8a142
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Statistics/StatisticsManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Statistics\StatisticsManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Statistics\StatisticsManager.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskDesynthItems.cs
+  期望字节数: 3359
+  git blob sha: 741567ca8ce6b4f62bd77ddc85b23712c580d664
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskDesynthItems.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskDesynthItems.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskDesynthItems.cs.json

@@ -1,0 +1,35 @@
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnUnlockRoute.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnUnlockRoute.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/12_TaskDeployOnUnlockRoute.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskDeployOnUnlockRoute)} (plan: {unlock})"
+  调用: Log  比较语境: False
+- en: "PickFromPlanOrCalc({unlock}, {mode})"
+  调用: <arrow>  比较语境: False
+- en: "GetPrioritizedPointList: {points.Select(x => $"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskFinalizeVessel.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskFinalizeVessel.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/12_TaskFinalizeVessel.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskFinalizeVessel)} name={name}, type={type}, quit={quit}"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentComponentsChange.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentComponentsChange.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/12_TaskIntelligentComponentsChange.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskIntelligentComponentsChange)}, name={name}, type={type}"
+  调用: Log  比较语境: False
+- en: "Change check log: {(log.Count > 0 ? log.Join("
+  调用: DebugLog  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentRepair.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentRepair.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/12_TaskIntelligentRepair.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskIntelligentRepair)}, name={name}, type={type}"
+  调用: Log  比较语境: False
+- en: "Repair check log: {log.Join("
+  调用: DebugLog  比较语境: False

@@ -1,0 +1,37 @@
+{
+  "file": "AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs",
+  "entries": [
+    {
+      "en": "Enable multi mode for this character",
+      "zh": "为该角色启用多开模式"
+    },
+    {
+      "en": "Left click - relog to this character\\nRight click - open quick travel window",
+      "zh": "左键 - 重新登录至此角色\\n右键 - 打开快速传送窗口"
+    },
+    {
+      "en": "Configure Character",
+      "zh": "角色设置"
+    },
+    {
+      "en": "Debug",
+      "zh": "调试"
+    },
+    {
+      "en": "G: {Utils.FormatGil(data.Gil)}",
+      "zh": "金: {Utils.FormatGil(data.Gil)}"
+    },
+    {
+      "en": "V: {data.Ventures}",
+      "zh": "探: {data.Ventures}"
+    },
+    {
+      "en": "I: {data.InventorySpace}",
+      "zh": "空: {data.InventorySpace}"
+    },
+    {
+      "en": "C: {MultiMode.CharaCnt.GetOrDefault(data.CID)}",
+      "zh": "人: {MultiMode.CharaCnt.GetOrDefault(data.CID)}"
+    }
+  ]
+}

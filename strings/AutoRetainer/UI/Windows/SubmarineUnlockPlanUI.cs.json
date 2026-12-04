@@ -1,0 +1,145 @@
+{
+  "file": "AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs",
+  "entries": [
+    {
+      "en": "Submersible Voyage Unlockable Planner",
+      "zh": "潜水艇探险解锁规划器"
+    },
+    {
+      "en": "No or unknown plan selected",
+      "zh": "未选择方案或方案未知"
+    },
+    {
+      "en": "Open Submarine Unlock Plan Editor",
+      "zh": "解锁方案编辑器"
+    },
+    {
+      "en": "No or unknown plan is selected",
+      "zh": "未选择方案或方案未知"
+    },
+    {
+      "en": "New plan",
+      "zh": "新建方案"
+    },
+    {
+      "en": "Plan {x.GUID}",
+      "zh": "方案 {x.GUID}"
+    },
+    {
+      "en": "This plan is not used by any submersibles.",
+      "zh": "此方案未被任何潜水艇使用。"
+    },
+    {
+      "en": "This plan is used by {my.Select(X => X.Key).Print()}.",
+      "zh": "此方案正被 {my.Select(X => X.Key).Print()} 使用。"
+    },
+    {
+      "en": "This plan is used by {users} submersibles of your other characters.",
+      "zh": "此方案正被你的其他角色的 {users} 艘潜水艇使用。"
+    },
+    {
+      "en": "This plan is used by {my.Select(X => X.Key).Print()} and {users} more submersibles on other characters.",
+      "zh": "此方案正被 {my.Select(X => X.Key).Print()} 以及其他角色的 {users} 艘潜水艇使用。"
+    },
+    {
+      "en": "This plan is set as default.",
+      "zh": "此方案已设为默认。"
+    },
+    {
+      "en": "Reset",
+      "zh": "重置"
+    },
+    {
+      "en": "Set this plan as default",
+      "zh": "设为默认方案"
+    },
+    {
+      "en": "Name: ",
+      "zh": "名称: "
+    },
+    {
+      "en": "Apply this plan to:",
+      "zh": "将此方案应用至:"
+    },
+    {
+      "en": "ALL submersibles",
+      "zh": "所有潜水艇"
+    },
+    {
+      "en": "Current character's submersibles",
+      "zh": "当前角色的潜水艇"
+    },
+    {
+      "en": "No submersibles",
+      "zh": "不应用到潜水艇"
+    },
+    {
+      "en": "Copy plan settings",
+      "zh": "复制方案设置"
+    },
+    {
+      "en": "Paste plan settings",
+      "zh": "粘贴方案设置"
+    },
+    {
+      "en": "Could not import clipboard content. Is it correct plan?",
+      "zh": "无法导入剪贴板内容。这是正确的方案吗？"
+    },
+    {
+      "en": "Could not import plan: {ex.Message}",
+      "zh": "无法导入方案: {ex.Message}"
+    },
+    {
+      "en": "Delete this plan",
+      "zh": "删除此方案"
+    },
+    {
+      "en": "Help",
+      "zh": "帮助"
+    },
+    {
+      "en": "Here is the list of all points that can be unlocked. Whenever a plugin needs to select something to unlock, a first available destination will be chosen from this list. Please note that you can NOT simply specify end point of unlocking, you need to select ALL destinations on your way.",
+      "zh": "此处列出了所有可解锁的地点。当插件需要选择要解锁的目标时，会从此列表中选取第一个可用的目的地。请注意，你不能只指定最终解锁的目标，必须沿途勾选所有目的地。"
+    },
+    {
+      "en": "Access submarine list to retrieve data.",
+      "zh": "请打开潜水艇列表以读取数据。"
+    },
+    {
+      "en": "Unlock submarine slots. Current slots: {GetNumUnlockedSubs()?.ToString() ?? \"Unknown\"}/4",
+      "zh": "解锁潜水艇栏位。当前栏位: {GetNumUnlockedSubs()?.ToString() ?? \"Unknown\"}/4"
+    },
+    {
+      "en": "Unlocking slots is always prioritized over unlocking routes.",
+      "zh": "解锁栏位始终优先于解锁航线。"
+    },
+    {
+      "en": "Enforce Spam one destination mode in Deep sea site.",
+      "zh": "在深海地点强制使用单目的地模式。"
+    },
+    {
+      "en": "Set this plan as enforced.",
+      "zh": "将此方案设为强制方案。"
+    },
+    {
+      "en": "Any point selected for unlock in this map will be executed by every single eligible submarine until everything is actually unlocked",
+      "zh": "本地图中勾选解锁的每个地点，都会被所有符合条件的潜水艇逐一执行，直到全部实际解锁为止"
+    },
+    {
+      "en": "Zone",
+      "zh": "区域"
+    },
+    {
+      "en": "Map",
+      "zh": "地图"
+    },
+    {
+      "en": "Unlocked by",
+      "zh": "前置解锁"
+    },
+    {
+      "en": "Display current point exploration order",
+      "zh": "显示当前地点探索顺序"
+    }
+  ]
+}

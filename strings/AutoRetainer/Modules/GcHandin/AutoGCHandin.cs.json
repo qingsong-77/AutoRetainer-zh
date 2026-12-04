@@ -1,0 +1,21 @@
+{
+  "file": "AutoRetainer/Modules/GcHandin/AutoGCHandin.cs",
+  "entries": [
+    {
+      "en": "Automatic handin has been completed",
+      "zh": "自动交纳已完成"
+    },
+    {
+      "en": "Item {itemName} was not found in inventory",
+      "zh": "背包中未找到物品 {itemName}"
+    },
+    {
+      "en": "Auto GC handin completed",
+      "zh": "自动大国防联军交纳已完成"
+    },
+    {
+      "en": "Too many seals, please spend them",
+      "zh": "军票数量过多，请先消耗一些"
+    }
+  ]
+}

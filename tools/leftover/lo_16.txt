@@ -1,0 +1,81 @@
+### 文件: AutoRetainer/Modules/Voyage/VoyageMain.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/VoyageMain.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/16_VoyageMain.json
+仍是英文的字面量：
+- en: "You lack sufficient permissions to resend submarines. Character excluded from submarines. (FC {(Player.Available?Player.Object.Struct()->FreeCompanyTagString:"
+  调用: Add  比较语境: False
+- en: "Entered voyage panel"
+  调用: DebugLog  比较语境: False
+- en: "<!> Enabled voyage scheduler"
+  调用: DebugLog  比较语境: False
+- en: "<!> Exited voyage panel, disabled voyage scheduler"
+  调用: DebugLog  比较语境: False
+- en: "Voyage.WriteOfflineData"
+  调用: Throttle  比较语境: False
+- en: "DoWorkshopPanelTick.EnqueuePanelSelector"
+  调用: Throttle  比较语境: False
+- en: "DoWorkshopPanelTick.EnqueuePanelSelector"
+  调用: Throttle  比较语境: False
+- en: "DoWorkshopPanelTick.EnqueuePanelSelector"
+  调用: Throttle  比较语境: False
+- en: "Offline vessel data for {next}, {type} is null"
+  调用: NullReferenceException  比较语境: False
+- en: "DoWorkshopPanelTick.ScheduleResend"
+  调用: Throttle  比较语境: False
+- en: "DoWorkshopPanelTick.ScheduleResend"
+  调用: Throttle  比较语境: False
+- en: "Unlock plan {x.Name} is set as enforced"
+  调用: Information  比较语境: False
+- en: "Enforcing plan {x.Name} on current submarine"
+  调用: Information  比较语境: False
+- en: "Override unlock mode to {UnlockMode.SpamOne}"
+  调用: Information  比较语境: False
+- en: "Enqueued submersible registration"
+  调用: Information  比较语境: False
+- en: "DoWorkshopPanelTick.ScheduleResendQuitPanel"
+  调用: Throttle  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/VoyageScheduler.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/VoyageScheduler.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/16_VoyageScheduler.json
+仍是英文的字面量：
+- en: "Closing repair window (CompanyCraftSupply)"
+  调用: Log  比较语境: False
+- en: "Closing repair window (AirShipPartsMenu)"
+  调用: Log  比较语境: False
+- en: "VoyageScheduler.TryRepair{slot}"
+  调用: None  比较语境: False
+- en: "Found yesno, repair request success"
+  调用: Log  比较语境: False
+- en: "Executing CompanyCraftSupply repair request on slot {slot} "
+  调用: Log  比较语境: False
+- en: "Executing AirShipPartsMenu repair request on slot {slot} "
+  调用: Log  比较语境: False
+- en: "Targeting workshop CP"
+  调用: Log  比较语境: False
+- en: "Locking on workshop CP"
+  调用: Log  比较语境: False
+- en: "Voyage.Interact"
+  调用: Throttle  比较语境: False
+- en: "Interacting with workshop CP"
+  调用: Log  比较语境: False
+- en: "Voyage.SelectManagement"
+  调用: Throttle  比较语境: False
+- en: "Voyage.SelectManagement"
+  调用: Throttle  比较语境: False
+- en: "Voyage.ExitMainPanel"
+  调用: Throttle  比较语境: False
+- en: "Voyage.SelectViewPreviousLog"
+  调用: Throttle  比较语境: False
+- en: "Voyage.Redeploy"
+  调用: Throttle  比较语境: False
+- en: "Voyage.Redeploy_{(nint)addon}"
+  调用: Throttle  比较语境: False
+- en: "Voyage.Redeploy_{(nint)addon}"
+  调用: Throttle  比较语境: False
+- en: "Voyage.Deploy"
+  调用: Throttle  比较语境: False
+- en: "Voyage.CancelDeploy"
+  调用: Throttle  比较语境: False
+- en: "Voyage.Quit"
+  调用: Throttle  比较语境: False

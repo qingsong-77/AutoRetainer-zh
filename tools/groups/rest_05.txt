@@ -1,0 +1,6 @@
+path: AutoRetainer/Scheduler/Tasks/TaskEntrustDuplicates.cs
+  期望字节数: 24357
+  git blob sha: 9920180b75fda76c6d15691a3097651638d6267b
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskEntrustDuplicates.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskEntrustDuplicates.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskEntrustDuplicates.cs.json

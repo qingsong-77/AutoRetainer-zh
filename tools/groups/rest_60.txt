@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Statistics/StatisticsFile.cs
+  期望字节数: 326
+  git blob sha: ad1fa2763807564e9fc0f1e132af2e9b594a526d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Statistics/StatisticsFile.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Statistics\StatisticsFile.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Statistics\StatisticsFile.cs.json
+
+path: AutoRetainer/Helpers/FancyVentureCacheEntry.cs
+  期望字节数: 305
+  git blob sha: 973114b5b120770876f5392ff073b299c5102479
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Helpers/FancyVentureCacheEntry.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Helpers\FancyVentureCacheEntry.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Helpers\FancyVentureCacheEntry.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskWait.cs
+  期望字节数: 305
+  git blob sha: 4288dca93a727ab8e257a46374b7aec8fb53500e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskWait.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskWait.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskWait.cs.json

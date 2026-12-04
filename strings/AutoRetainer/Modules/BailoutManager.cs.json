@@ -1,0 +1,41 @@
+{
+  "file": "AutoRetainer/Modules/BailoutManager.cs",
+  "entries": [
+    {
+      "en": "[Bailout] Closing stuck SelectString window",
+      "zh": "[Bailout] 正在关闭卡住的 SelectString 窗口"
+    },
+    {
+      "en": "[Bailout] Backing out of CharaSelect",
+      "zh": "[Bailout] 正在退出角色选择界面"
+    },
+    {
+      "en": "Stuck character select encountered. Retrying login...",
+      "zh": "角色选择界面卡住，正在重新尝试登录……"
+    },
+    {
+      "en": "Disconnected. Trying to log back in...",
+      "zh": "连接已断开，正在尝试重新登录……"
+    },
+    {
+      "en": "You need to restart your game to continue playing.",
+      "zh": "你需要重启游戏才能继续游玩。"
+    },
+    {
+      "en": "Wrath Combo autorotation is on. Autoretainer has turned it off.",
+      "zh": "Wrath Combo 的自动循环已开启，AutoRetainer 已将其关闭。"
+    },
+    {
+      "en": "Boss mod was active. Autoretainer has turned it off.",
+      "zh": "Boss Mod 处于启用状态，AutoRetainer 已将其关闭。"
+    },
+    {
+      "en": "Questionable was active. Autoretainer has turned it off.",
+      "zh": "Questionable 处于启用状态，AutoRetainer 已将其关闭。"
+    },
+    {
+      "en": "Movement stuck. Character excluded from submarines and retainers. Check your house registration.",
+      "zh": "移动卡住。该角色已被排除在潜水艇与雇员处理之外。请检查你的房屋登记情况。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "file": "AutoRetainer/Internal/FFXIVInstanceMonitor.cs",
+  "entries": [
+    {
+      "en": "Could not acquire lock.",
+      "zh": "无法获取锁。"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "file": "AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs",
+  "entries": [
+    {
+      "en": "{Censor.Retainer(ret.Name)} - {Censor.Character(data.Name)} Configuration  ##conf",
+      "zh": "{Censor.Retainer(ret.Name)} - {Censor.Character(data.Name)} 配置  ##conf"
+    },
+    {
+      "en": "Additional Post-venture Tasks:",
+      "zh": "探险后的额外任务："
+    },
+    {
+      "en": "Entrust Items:",
+      "zh": "寄存物品："
+    },
+    {
+      "en": "Globally disabled in settings",
+      "zh": "已在设置中全局禁用"
+    },
+    {
+      "en": "Disabled",
+      "zh": "未启用"
+    },
+    {
+      "en": "Copy entrust plan to...",
+      "zh": "复制寄存方案到..."
+    },
+    {
+      "en": "To all other retainers of this character",
+      "zh": "到本角色的其他雇员"
+    },
+    {
+      "en": "To all other retainers without entrust plan of this character",
+      "zh": "到本角色无寄存方案的其他雇员"
+    },
+    {
+      "en": "Changed {cnt} retainers",
+      "zh": "已更改 {cnt} 个雇员"
+    },
+    {
+      "en": "To all other retainers of ALL characters",
+      "zh": "到所有角色的其他雇员"
+    },
+    {
+      "en": "To all other retainers without entrust plan of ALL characters",
+      "zh": "到所有角色无寄存方案的其他雇员"
+    },
+    {
+      "en": "Withdraw/Deposit Gil",
+      "zh": "取出/存入金币"
+    },
+    {
+      "en": "Withdraw",
+      "zh": "取出"
+    },
+    {
+      "en": "Deposit",
+      "zh": "存入"
+    },
+    {
+      "en": "Amount, %",
+      "zh": "金额，%"
+    },
+    {
+      "en": "Copy gil settings to...",
+      "zh": "复制金币设置到..."
+    },
+    {
+      "en": "Fake ready",
+      "zh": "伪造就绪状态"
+    },
+    {
+      "en": "Fake unready",
+      "zh": "伪造未就绪状态"
+    }
+  ]
+}

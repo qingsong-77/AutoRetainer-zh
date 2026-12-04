@@ -1,0 +1,85 @@
+### 文件: AutoRetainer/Scheduler/Handlers/RetainerHandlers.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Handlers/RetainerHandlers.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/18_RetainerHandlers.json
+仍是英文的字面量：
+- en: "Enforcing {Action.GetType().FullName} "
+  调用: Warning  比较语境: False
+- en: "ClickResultReassign.WaitForButtonEnabled"
+  调用: None  比较语境: False
+- en: "Clicked reassign"
+  调用: DebugLog  比较语境: False
+- en: "RetainerTaskResult.WaitForButtonEnabled"
+  调用: None  比较语境: False
+- en: "Clicked confirm"
+  调用: DebugLog  比较语境: False
+- en: "ClickAskAssign.WaitForButtonEnabled"
+  调用: None  比较语境: False
+- en: "Clicked assign"
+  调用: DebugLog  比较语境: False
+- en: "ClickAskReturn.WaitForButtonEnabled"
+  调用: None  比较语境: False
+- en: "Clicked return"
+  调用: DebugLog  比较语境: False
+- en: "Clicked entrust duplicates {invName.Name} {invName.EntrustDuplicatesIndex}"
+  调用: DebugLog  比较语境: False
+- en: "Clicked duplicates confirm"
+  调用: DebugLog  比较语境: False
+- en: "Clicked transfer progress close"
+  调用: DebugLog  比较语境: False
+- en: "Percent must be between 1 and 100"
+  调用: ArgumentOutOfRangeException  比较语境: True
+- en: "Gil: {numGil}"
+  调用: DebugLog  比较语境: False
+- en: "Set gil to withdraw {gilToWithdraw} (total: {numGil})"
+  调用: DebugLog  比较语境: False
+- en: "Percent must be between 1 and 100"
+  调用: ArgumentOutOfRangeException  比较语境: True
+- en: "Gil: {numGil}"
+  调用: DebugLog  比较语境: False
+- en: "Set gil to deposit {gilToDeposit} (total: {numGil})"
+  调用: DebugLog  比较语境: False
+- en: "Amount must be 1 or higher"
+  调用: ArgumentOutOfRangeException  比较语境: True
+- en: "Gil: {numGil}"
+  调用: DebugLog  比较语境: False
+- en: "Set gil to deposit {gilToDeposit} (total: {numGil})"
+  调用: DebugLog  比较语境: False
+- en: "Swapping withdraw mode"
+  调用: DebugLog  比较语境: False
+- en: "Clicked cancel"
+  调用: DebugLog  比较语境: False
+- en: "RetainerTaskSupply.InitWait"
+  调用: Throttle  比较语境: False
+- en: "RetainerTaskSupply waiting (2)..."
+  调用: DebugLog  比较语境: False
+- en: "RetainerTaskSupply.InitWait"
+  调用: Check  比较语境: False
+- en: "Cnt: {list->ListLength}"
+  调用: DebugLog  比较语境: False
+- en: "Text: {text}, name: {name}"
+  调用: DebugLog  比较语境: False
+- en: "RetainerTaskSupply.InitWait"
+  调用: Throttle  比较语境: False
+- en: "RetainerTaskSupply waiting..."
+  调用: DebugLog  比较语境: False
+- en: "RetainerTaskSupply.InitWait"
+  调用: Throttle  比较语境: False
+- en: "RetainerTaskSupply waiting (2)..."
+  调用: DebugLog  比较语境: False
+- en: "RetainerTaskSupply.InitWait"
+  调用: Check  比较语境: False
+- en: "RetainerTaskSupply.InitWait"
+  调用: Throttle  比较语境: False
+- en: "RetainerTaskSupply waiting..."
+  调用: DebugLog  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Handlers/RetainerListHandlers.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Handlers/RetainerListHandlers.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/18_RetainerListHandlers.json
+仍是英文的字面量：
+- en: "Name can not be null or empty"
+  调用: Exception  比较语境: False
+- en: "Selecting retainer {retainer.Name} with index {retainer.Index}"
+  调用: DebugLog  比较语境: False
+- en: "Closing retainer window"
+  调用: DebugLog  比较语境: False

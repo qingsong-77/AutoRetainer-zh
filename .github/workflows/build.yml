@@ -1,0 +1,80 @@
+# 在 GitHub Actions 上编译汉化版，产出可安装的插件 zip（无需本地 .NET 环境）。
+#
+# 用法：把本目录（含 patched/ 与 .github/）推到你自己的仓库，然后在 Actions 里手动运行本 workflow。
+# 产物在 run 页面的 Artifacts 里。
+name: Build AutoRetainer (zh-CN)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'patched/**'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      DALAMUD_HOME: ${{ github.workspace }}/dalamud-dev
+
+    steps:
+      - name: Checkout 汉化仓库
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: 下载 Dalamud 开发库
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force "$env:DALAMUD_HOME" | Out-Null
+          Invoke-WebRequest -Uri "https://goatcorp.github.io/dalamud-distrib/latest.zip" -OutFile "$env:RUNNER_TEMP\dalamud.zip"
+          Expand-Archive -Path "$env:RUNNER_TEMP\dalamud.zip" -DestinationPath "$env:DALAMUD_HOME" -Force
+          Get-ChildItem "$env:DALAMUD_HOME" -Filter *.dll | Select-Object -First 5 -ExpandProperty Name
+
+      - name: 拉取上游源码（含子模块）
+        shell: pwsh
+        run: |
+          # 不加 --depth：子模块固定的是历史 commit，浅克隆会导致 checkout 失败
+          git clone --recursive https://github.com/PunishXIV/AutoRetainer.git upstream
+          if ($LASTEXITCODE -ne 0) { throw "clone 上游失败" }
+          git -C upstream submodule update --init --recursive
+          if ($LASTEXITCODE -ne 0) { throw "拉取子模块失败" }
+
+      - name: 覆盖汉化文件
+        shell: pwsh
+        run: |
+          $src = Join-Path $env:GITHUB_WORKSPACE "patched"
+          $dst = Join-Path $env:GITHUB_WORKSPACE "upstream"
+          $n = 0
+          Get-ChildItem -Recurse -File $src | ForEach-Object {
+            $rel = $_.FullName.Substring($src.Length).TrimStart('\')
+            $target = Join-Path $dst $rel
+            New-Item -ItemType Directory -Force (Split-Path $target) | Out-Null
+            Copy-Item -Force $_.FullName $target
+            $n++
+          }
+          Write-Host "覆盖 $n 个文件"
+
+      - name: 编译
+        shell: pwsh
+        run: |
+          dotnet build upstream/AutoRetainer/AutoRetainer.csproj -c Release
+          if ($LASTEXITCODE -ne 0) { throw "编译失败" }
+
+      - name: 收集产物
+        shell: pwsh
+        run: |
+          $out = "upstream/AutoRetainer/bin/Release"
+          Get-ChildItem $out | Select-Object Name, Length | Format-Table -AutoSize
+
+      - name: 上传 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AutoRetainer-zhCN
+          path: |
+            upstream/AutoRetainer/bin/Release/*.dll
+            upstream/AutoRetainer/bin/Release/*.json
+            upstream/AutoRetainer/bin/Release/*.zip
+          if-no-files-found: error

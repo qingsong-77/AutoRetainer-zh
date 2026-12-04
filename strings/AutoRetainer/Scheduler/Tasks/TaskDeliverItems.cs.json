@@ -1,0 +1,21 @@
+{
+  "file": "AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs",
+  "entries": [
+    {
+      "en": "Not employed by a Grand Company",
+      "zh": "未加入大国防联军"
+    },
+    {
+      "en": "Can not enqueue GC delivery as it is disabled for current character",
+      "zh": "无法排队大国防联军交纳，因为当前角色已禁用该功能"
+    },
+    {
+      "en": "Lifestream is busy",
+      "zh": "Lifestream 正忙"
+    },
+    {
+      "en": "AutoRetainer is busy",
+      "zh": "AutoRetainer 正忙"
+    }
+  ]
+}

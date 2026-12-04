@@ -1,0 +1,20 @@
+path: AutoRetainer/Helpers/HousingUtils.cs
+  期望字节数: 980
+  git blob sha: 4001c21304a536d142624c527a4cfcd62591c5b8
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Helpers/HousingUtils.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Helpers\HousingUtils.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Helpers\HousingUtils.cs.json
+
+path: AutoRetainer/Modules/Statistics/StatisticsFileWrapper.cs
+  期望字节数: 956
+  git blob sha: 2c650c25f3fe2408f4eb348382b867d7b35867f6
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Statistics/StatisticsFileWrapper.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Statistics\StatisticsFileWrapper.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Statistics\StatisticsFileWrapper.cs.json
+
+path: AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExplorationDetail.cs
+  期望字节数: 937
+  git blob sha: 8bc2594998b07f8915eaccca83d3eb157093e876
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExplorationDetail.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Readers\ReaderAirShipExplorationDetail.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Readers\ReaderAirShipExplorationDetail.cs.json

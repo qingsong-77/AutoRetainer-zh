@@ -1,0 +1,79 @@
+### 文件: AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeCommon.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeCommon.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/28_MultiModeCommon.json
+仍是英文的字面量：
+- en: "{s.Name}@{s.World}"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/UI/NeoUI/RetainersTab.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/NeoUI/RetainersTab.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/28_RetainersTab.json
+仍是英文的字面量：
+- en: "{plan.Name}##{plan.Guid}"
+  调用: Selectable  比较语境: False
+
+### 文件: AutoRetainer/UI/Overlays/LoginOverlay.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Overlays/LoginOverlay.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/28_LoginOverlay.json
+仍是英文的字面量：
+- en: "{x.Name}@{x.World}"
+  调用: if  比较语境: True
+
+### 文件: AutoRetainer/UI/Overlays/MultiModeOverlay.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/Overlays/MultiModeOverlay.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/28_MultiModeOverlay.json
+仍是英文的字面量：
+- en: "bailoutTitleRestart.png"
+  调用: Combine  比较语境: False
+- en: "loading bailoutTitleRestart.png"
+  调用: Text  比较语境: False
+- en: "timer.png"
+  调用: Combine  比较语境: False
+- en: "loading timer.png"
+  调用: Text  比较语境: False
+- en: "processing.png"
+  调用: Combine  比较语境: False
+- en: "loading multi.png"
+  调用: Text  比较语境: False
+- en: "processing.png"
+  调用: Combine  比较语境: False
+- en: "loading multi.png"
+  调用: Text  比较语境: False
+- en: "bellalert.png"
+  调用: Combine  比较语境: False
+- en: "loading bellalert.png"
+  调用: Text  比较语境: False
+- en: "multi.png"
+  调用: Combine  比较语境: False
+- en: "loading multi.png"
+  调用: Text  比较语境: False
+- en: "single.png"
+  调用: Combine  比较语境: False
+- en: "loading multi.png"
+  调用: Text  比较语境: False
+- en: "Night.png"
+  调用: Combine  比较语境: False
+- en: "loading Night.png"
+  调用: Text  比较语境: False
+- en: "submarine.png"
+  调用: Combine  比较语境: False
+- en: "loading submarine.png"
+  调用: Text  比较语境: False
+- en: "bellcrossed.png"
+  调用: Combine  比较语境: True
+- en: "bell.png"
+  调用: Combine  比较语境: True
+- en: "loading bell.png"
+  调用: Text  比较语境: False
+- en: "notify.png"
+  调用: Combine  比较语境: False
+- en: "loading notify.png"
+  调用: Text  比较语境: False
+- en: "wait.png"
+  调用: Combine  比较语境: False
+- en: "loading wait.png"
+  调用: Text  比较语境: False
+- en: "wait.png"
+  调用: Combine  比较语境: False
+- en: "loading wait.png"
+  调用: Text  比较语境: False

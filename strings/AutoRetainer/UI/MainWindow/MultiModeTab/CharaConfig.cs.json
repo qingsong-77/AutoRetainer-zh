@@ -1,0 +1,23 @@
+{
+  "file": "AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs",
+  "entries": [
+    { "en": "General Character Specific Settings", "zh": "角色专属通用设置" },
+    { "en": "Retainers", "zh": "雇员" },
+    { "en": "Automatic Grand Company Expert Delivery:", "zh": "自动大国防联军专家交付:" },
+    { "en": "Can't change this now", "zh": "现在无法更改" },
+    { "en": "Deployables", "zh": "部署物" },
+    { "en": "Wait For Voyage Completion", "zh": "等待远航完成" },
+    { "en": "This setting works like the global option but applies to individual characters. When enabled, AutoRetainer will wait for all deployables to return before logging into the character. If you're already logged in for another reason, it will still resend completed submarines—unless the global setting \"Wait even when already logged in\" is also turned on.", "zh": "此设置与全局选项作用相同，但仅对单个角色生效。启用后，AutoRetainer 会等待所有部署物返航后再登录该角色。若你因其他原因已处于登录状态，它仍会重新派出已完成的潜水艇——除非全局设置\"即使已登录也等待\"同时开启。" },
+    { "en": "Teleport overrides", "zh": "传送设置覆盖" },
+    { "en": "You can override teleport settings per character.", "zh": "你可以为每个角色单独覆盖传送设置。" },
+    { "en": "Options marked with this marker will use values from global configuration", "zh": "带有此标记的选项将使用全局配置中的值" },
+    { "en": "Enabled", "zh": "启用" },
+    { "en": "Teleport for retainers...", "zh": "为雇员传送…" },
+    { "en": "...to private house", "zh": "…至个人房屋" },
+    { "en": "...to shared house", "zh": "…至共享房屋" },
+    { "en": "...to free company house", "zh": "…至部队房屋" },
+    { "en": "...to apartment", "zh": "…至公寓" },
+    { "en": "If all above are disabled or fail, will be teleported to inn.", "zh": "若以上均未启用或全部失败，将传送至旅馆。" },
+    { "en": "Teleport to free company house for deployables", "zh": "为部署物传送至部队房屋" }
+  ]
+}

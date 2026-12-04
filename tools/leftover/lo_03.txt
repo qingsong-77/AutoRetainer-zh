@@ -1,0 +1,35 @@
+### 文件: AutoRetainer/Modules/BailoutManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/BailoutManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/03_BailoutManager.json
+仍是英文的字面量：
+- en: "Character postprocess locked by {SchedulerMain.CharacterPostProcessLocked}"
+  调用: Information  比较语境: False
+- en: "Retainer postprocess locked by {SchedulerMain.RetainerPostProcessLocked}"
+  调用: Information  比较语境: False
+- en: "\\nPrompt: {new AddonMaster.SelectYesno(addon).Text}"
+  调用: None  比较语境: True
+- en: "\\nPrompt: {new AddonMaster.SelectString(addon).Text}"
+  调用: None  比较语境: True
+
+### 文件: AutoRetainer/Modules/EzIPCManagers/IPC_GCContinuation.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/EzIPCManagers/IPC_GCContinuation.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/03_IPC_GCContinuation.json
+仍是英文的字面量：
+- en: "{Svc.PluginInterface.InternalName}.GC"
+  调用: Init  比较语境: False
+
+### 文件: AutoRetainer/Modules/EzIPCManagers/IPC_PluginState.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/EzIPCManagers/IPC_PluginState.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/03_IPC_PluginState.json
+仍是英文的字面量：
+- en: "{Svc.PluginInterface.InternalName}.PluginState"
+  调用: Init  比较语境: False
+- en: "{x.Name}@{x.World}"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Modules/FCPointsUpdater.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/FCPointsUpdater.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/03_FCPointsUpdater.json
+仍是英文的字面量：
+- en: "Clicking button {num}"
+  调用: Debug  比较语境: False

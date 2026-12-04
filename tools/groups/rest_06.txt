@@ -1,0 +1,6 @@
+path: AutoRetainer/Modules/GcHandin/GCContinuation.cs
+  期望字节数: 22151
+  git blob sha: 9144eb74515cea76f1fb9de1408826bf74130c6d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/GcHandin/GCContinuation.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\GcHandin\GCContinuation.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\GcHandin\GCContinuation.cs.json

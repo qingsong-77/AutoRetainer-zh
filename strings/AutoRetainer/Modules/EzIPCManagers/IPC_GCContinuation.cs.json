@@ -1,0 +1,9 @@
+{
+  "file": "AutoRetainer/Modules/EzIPCManagers/IPC_GCContinuation.cs",
+  "entries": [
+    {
+      "en": "Don't use GetGCInfo IPC method, it is now obsolete.",
+      "zh": "请勿使用 GetGCInfo IPC 方法，该方法现已过时。"
+    }
+  ]
+}

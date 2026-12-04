@@ -1,0 +1,85 @@
+### 文件: AutoRetainer/Helpers/VentureUtils.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Helpers/VentureUtils.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/01_VentureUtils.json
+仍是英文的字面量：
+- en: "{VentureUtils.GetFancyVentureName(v, data, ret, out _)}"
+  调用:   比较语境: False
+- en: "{VentureUtils.GetFancyVentureName(v, data, ret, out _)}"
+  调用:   比较语境: False
+- en: "{VentureUtils.GetFancyVentureName(v, data, ret, out _)}"
+  调用:   比较语境: False
+- en: "Adjusted venture ID {next}->{adj}"
+  调用: DebugLog  比较语境: False
+- en: "Not completed or restarting"
+  调用: DebugLog  比较语境: False
+- en: "Venture id is not zero, next={next}, ventureID={ret.VentureID}"
+  调用: DebugLog  比较语境: False
+- en: "Assigning field exploration: {next}"
+  调用: DebugLog  比较语境: False
+- en: "Assigning quick: {next}"
+  调用: DebugLog  比较语境: False
+- en: "Assigning hunt: {next}"
+  调用: DebugLog  比较语境: False
+- en: "Venture not assigned"
+  调用: DebugLog  比较语境: False
+- en: "Assigning field exploration: {next}"
+  调用: DebugLog  比较语境: False
+- en: "Assigning quick: {next}"
+  调用: DebugLog  比较语境: False
+- en: "Assigning hunt: {next}"
+  调用: DebugLog  比较语境: False
+- en: "{Lang.CharLevel}{r.Level} "
+  调用: None  比较语境: True
+- en: "x{r.Yield} {r.YieldStars}"
+  调用: None  比较语境: True
+- en: "{left}{lvls}{r.Name}"
+  调用: None  比较语境: False
+- en: ".Repeat(retp.YieldRate)}{"
+  调用: None  比较语境: False
+- en: ".Repeat(4 - retp.YieldRate)}"
+  调用: None  比较语境: False
+- en: "{Svc.Data.GetExcelSheet<RetainerTaskRandom>().GetRowOrDefault(task.Value.Task.RowId)?.Name.ToDalamudString().GetText()}"
+  调用: None  比较语境: False
+- en: "{Svc.Data.GetExcelSheet<RetainerTaskNormal>().GetRowOrDefault(task.Value.Task.RowId)?.Item.ValueNullable?.Name.ToDalamudString().GetText()}"
+  调用: None  比较语境: False
+- en: " {x.Min}-{x.Max}."
+  调用: None  比较语境: False
+- en: "  {x.Min}～{x.Max}"
+  调用: None  比较语境: False
+- en: " {x.Min} - {x.Max}"
+  调用: None  比较语境: False
+- en: " {x.Min} à {x.Max}"
+  调用: None  比较语境: False
+
+### 文件: AutoRetainer/Helpers/YesAlready.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Helpers/YesAlready.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/01_YesAlready.json
+仍是英文的字面量：
+- en: "Yes Already"
+  调用: TryGetDalamudPlugin  比较语境: False
+- en: "YesAlready.Service"
+  调用: GetStaticFoP  比较语境: False
+- en: "Yes Already"
+  调用: TryGetDalamudPlugin  比较语境: False
+- en: "YesAlready.Service"
+  调用: GetStaticFoP  比较语境: False
+- en: "Yes Already"
+  调用: TryGetDalamudPlugin  比较语境: False
+- en: "YesAlready.Service"
+  调用: GetStaticFoP  比较语境: False
+
+### 文件: AutoRetainer/Internal/ContextMenuManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Internal/ContextMenuManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/01_ContextMenuManager.json
+仍是英文的字面量：
+- en: "= Item has been protected ="
+  调用: AddText  比较语境: False
+- en: "Protect item from auto actions"
+  调用: AddText  比较语境: False
+
+### 文件: AutoRetainer/Internal/FFXIVInstanceMonitor.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Internal/FFXIVInstanceMonitor.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/01_FFXIVInstanceMonitor.json
+仍是英文的字面量：
+- en: "session.lock"
+  调用: Combine  比较语境: False

@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Readers/ReaderSubmarineExplorationMapSelect.cs
+  期望字节数: 606
+  git blob sha: 9f70544cff7f6b2c891af14e9d3fa1ec69335f70
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Readers/ReaderSubmarineExplorationMapSelect.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Readers\ReaderSubmarineExplorationMapSelect.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Readers\ReaderSubmarineExplorationMapSelect.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskRedeployVessel.cs
+  期望字节数: 605
+  git blob sha: f7b424dce8a34d01c8a1a097b52a0c9af214e35e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskRedeployVessel.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskRedeployVessel.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskRedeployVessel.cs.json
+
+path: AutoRetainer/Modules/Voyage/VoyageCalculator/ListComparer.cs
+  期望字节数: 587
+  git blob sha: df80f07d99f4b1a9af1e30be2a986ec1ea2ec51c
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/VoyageCalculator/ListComparer.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\VoyageCalculator\ListComparer.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\VoyageCalculator\ListComparer.cs.json

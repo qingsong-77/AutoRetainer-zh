@@ -1,0 +1,81 @@
+{
+  "file": "AutoRetainer/UI/UIUtils.cs",
+  "entries": [
+    {
+      "en": "Add Entries...",
+      "zh": "添加条目..."
+    },
+    {
+      "en": "Multi Mode",
+      "zh": "多开模式"
+    },
+    {
+      "en": "Search characters...",
+      "zh": "搜索角色..."
+    },
+    {
+      "en": "Visiting another data center. Right click to clear this status.",
+      "zh": "正在访问其他数据中心。右键点击可清除此状态。"
+    },
+    {
+      "en": "Free company house is not registered in Lifestream",
+      "zh": "部队房屋未在 Lifestream 中登记"
+    },
+    {
+      "en": "Free company house is registered in Lifestream but path to entrance is not set",
+      "zh": "部队房屋已在 Lifestream 中登记，但未设置入口路径"
+    },
+    {
+      "en": "Free company house is registered in Lifestream and path is set. You will be teleported to Free company house for resending Deployables. If enabled, you will be teleported to Free company house for resending retainers as well.\\nAddress: {Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault((uint)data.FC.ResidentialDistrict)?.Territory.Value.PlaceNameRegion.Value.Name}, ward {data.FC.Ward + 1}, plot {data.FC.Plot + 1}",
+      "zh": "部队房屋已在 Lifestream 中登记且路径已设置。你将被传送至部队房屋以重新派遣部署物。若启用，你也会被传送至部队房屋以重新派遣雇员。\\n地址：{Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault((uint)data.FC.ResidentialDistrict)?.Territory.Value.PlaceNameRegion.Value.Name}，第 {data.FC.Ward + 1} 区第 {data.FC.Plot + 1} 号"
+    },
+    {
+      "en": "Private house is not registered in Lifestream.",
+      "zh": "个人房屋未在 Lifestream 中登记。"
+    },
+    {
+      "en": "Private house is registered in Lifestream but path to entrance is not set.",
+      "zh": "个人房屋已在 Lifestream 中登记，但未设置入口路径。"
+    },
+    {
+      "en": "Private house is registered in Lifestream and path is set. You will be teleported to Private house for resending Retainers.\\nAddress: {Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault((uint)data.Private.ResidentialDistrict)?.Territory.Value.PlaceNameRegion.Value.Name}, ward {data.Private.Ward + 1}, plot {data.Private.Plot + 1}",
+      "zh": "个人房屋已在 Lifestream 中登记且路径已设置。你将被传送至个人房屋以重新派遣雇员。\\n地址：{Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault((uint)data.Private.ResidentialDistrict)?.Territory.Value.PlaceNameRegion.Value.Name}，第 {data.Private.Ward + 1} 区第 {data.Private.Plot + 1} 号"
+    },
+    {
+      "en": "Shared estate is not registered in Lifestream.",
+      "zh": "共享房屋未在 Lifestream 中登记。"
+    },
+    {
+      "en": "Shared estate is registered in Lifestream but path to entrance is not set.",
+      "zh": "共享房屋已在 Lifestream 中登记，但未设置入口路径。"
+    },
+    {
+      "en": "Shared estate is registered in Lifestream and path is set. You will be teleported to Shared estate for resending Retainers.\\nAddress: {Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault((uint)sharedData.ResidentialDistrict)?.Territory.Value.PlaceNameRegion.Value.Name}, ward {sharedData.Ward + 1}, plot {sharedData.Plot + 1}",
+      "zh": "共享房屋已在 Lifestream 中登记且路径已设置。你将被传送至共享房屋以重新派遣雇员。\\n地址：{Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault((uint)sharedData.ResidentialDistrict)?.Territory.Value.PlaceNameRegion.Value.Name}，第 {sharedData.Ward + 1} 区第 {sharedData.Plot + 1} 号"
+    },
+    {
+      "en": "Can only display shared estate information while player is logged in",
+      "zh": "仅在玩家已登录时才能显示共享房屋信息"
+    },
+    {
+      "en": "Unlimited",
+      "zh": "无限制"
+    },
+    {
+      "en": "+ right click",
+      "zh": "+ 右键"
+    },
+    {
+      "en": "Now press new key...",
+      "zh": "请按下新按键..."
+    },
+    {
+      "en": "Auto-detect new key",
+      "zh": "自动检测新按键"
+    },
+    {
+      "en": "Select key manually:",
+      "zh": "手动选择按键："
+    }
+  ]
+}

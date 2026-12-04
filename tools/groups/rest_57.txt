@@ -1,0 +1,20 @@
+path: AutoRetainer/Scheduler/Tasks/TaskSelectRetainer.cs
+  期望字节数: 515
+  git blob sha: 89440eb2d92ffb48ae62a38932515831fe631c61
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskSelectRetainer.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskSelectRetainer.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskSelectRetainer.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskWaitSelectString.cs
+  期望字节数: 474
+  git blob sha: fb8c39449802419408b9a08a37ef8f0536f1052f
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskWaitSelectString.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskWaitSelectString.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskWaitSelectString.cs.json
+
+path: AutoRetainer/Services/PluginTerminator.cs
+  期望字节数: 471
+  git blob sha: 9416ad36112b47a97977ccf4ef21a7ae8c01abcf
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/PluginTerminator.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\PluginTerminator.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\PluginTerminator.cs.json

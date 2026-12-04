@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskFinalizeVessel.cs
+  期望字节数: 920
+  git blob sha: 2e348c3fd790c37239fadeb3b5c8b3330ff48c00
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskFinalizeVessel.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskFinalizeVessel.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskFinalizeVessel.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskDeployAndSkipCutscene.cs
+  期望字节数: 913
+  git blob sha: f3e4ee8457894dbd13ed35598acdb1ac3fad4e0c
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskDeployAndSkipCutscene.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskDeployAndSkipCutscene.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskDeployAndSkipCutscene.cs.json
+
+path: AutoRetainer/Services/TitleScreenButton.cs
+  期望字节数: 900
+  git blob sha: 9df15e720e69cfeeeb9396429f2365a0b3ca6fa0
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/TitleScreenButton.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\TitleScreenButton.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\TitleScreenButton.cs.json

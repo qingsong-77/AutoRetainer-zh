@@ -1,0 +1,20 @@
+path: AutoRetainer/Internal/ReaderRetainerItemTransferList.cs
+  期望字节数: 614
+  git blob sha: b4d23841e1ccefdc16e1b076324d3bae93ee011f
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/ReaderRetainerItemTransferList.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\ReaderRetainerItemTransferList.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\ReaderRetainerItemTransferList.cs.json
+
+path: AutoRetainer/Modules/Statistics/StatisticsRecord.cs
+  期望字节数: 608
+  git blob sha: cadb3a4e4d43996d182e69ca04b4f8d8f4822efd
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Statistics/StatisticsRecord.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Statistics\StatisticsRecord.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Statistics\StatisticsRecord.cs.json
+
+path: AutoRetainer/UiHelpers/FreeCompanyCreditShop.cs
+  期望字节数: 607
+  git blob sha: 08d7a8740b4f5692e6673fb6f331825ffdf7a4c6
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/UiHelpers/FreeCompanyCreditShop.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\UiHelpers\FreeCompanyCreditShop.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\UiHelpers\FreeCompanyCreditShop.cs.json

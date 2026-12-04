@@ -1,0 +1,6 @@
+path: AutoRetainer/Lang.cs
+  期望字节数: 18716
+  git blob sha: 47f51e7f255f41fe9ff33d5cdef0d9f85658b65e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Lang.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Lang.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Lang.cs.json

@@ -1,0 +1,20 @@
+path: AutoRetainer/Internal/RelogReason.cs
+  期望字节数: 108
+  git blob sha: f3785793607d9b2d8d17ad9987a82a5930267256
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/RelogReason.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\RelogReason.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\RelogReason.cs.json
+
+path: AutoRetainer/Modules/GcHandin/GCInfo.cs
+  期望字节数: 98
+  git blob sha: e8c78678ec3c6ceafd5eae2743cb4bbf328d2ff2
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/GcHandin/GCInfo.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\GcHandin\GCInfo.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\GcHandin\GCInfo.cs.json
+
+path: AutoRetainer/Internal/VoyageType.cs
+  期望字节数: 89
+  git blob sha: 736fa34657d2101f9f8cf749367280221d71e8fa
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/VoyageType.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\VoyageType.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\VoyageType.cs.json

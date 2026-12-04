@@ -1,0 +1,338 @@
+using AutoRetainer.UI.NeoUI.InventoryManagementEntries.InventoryCleanupEntries;
+using AutoRetainerAPI.Configuration;
+using ECommons.Configuration;
+using ECommons.ExcelServices;
+using ECommons.MathHelpers;
+using Lumina.Excel.Sheets;
+using Action = System.Action;
+
+namespace AutoRetainer.UI.NeoUI.InventoryManagementEntries;
+public unsafe class InventoryManagementCommon
+{
+    private HashSet<uint> SelectedCategories = [];
+    private bool? Tradeable = null;
+    private HashSet<ItemRarity> Rarities = [];
+    private int ItemLevelMin = 0;
+    private int ItemLevelMax = 999;
+    private List<Item> SelectedItems = [];
+    private string ItemSearch = "";
+    private bool Modified = false;
+    public void DrawListNew(Action<uint> addAction, Action<uint> removeAction, IReadOnlyList<uint> itemList, Action<uint> additionalButtons = null, Predicate<Item> filter = null)
+    {
+        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Copy, "复制到剪贴板"))
+        {
+            Copy(EzConfig.DefaultSerializationFactory.Serialize(itemList, false));
+        }
+        ImGui.SameLine();
+        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Paste, "与剪贴板合并", ImGuiEx.Ctrl))
+        {
+            try
+            {
+                var result = EzConfig.DefaultSerializationFactory.Deserialize<List<uint>>(Paste());
+                if(result != null)
+                {
+                    foreach(var x in result)
+                    {
+                        if(ExcelItemHelper.Get(x) != null && !itemList.Contains(x))
+                        {
+                            addAction(x);
+                        }
+                    }
+                }
+            }
+            catch(Exception e)
+            {
+                Notify.Error(e.Message);
+                e.Log();
+            }
+        }
+        ImGuiEx.Tooltip("按住 CTRL 并点击");
+        ImGui.SameLine();
+        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Trash, "清空列表", ImGuiEx.Ctrl))
+        {
+            for(var i = itemList.Count - 1; i >= 0; i--)
+            {
+                var x = itemList[i];
+                removeAction(x);
+            }
+        }
+        ImGuiEx.Tooltip("按住 CTRL 并点击");
+        ImGuiEx.TreeNodeCollapsingHeader("批量添加/移除", () =>
+        {
+            ImGui.SetNextItemWidth(200f);
+            if(ImGui.BeginCombo("选择分类", SelectedCategories.Count != 0 ? $"已选 {SelectedCategories.Count} 项" : "未选择任何分类", ImGuiComboFlags.HeightLarge))
+            {
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Plus, "全部"))
+                {
+                    SelectedCategories.Clear();
+                    SelectedCategories.UnionWith(Svc.Data.GetExcelSheet<ItemUICategory>().Where(x => x.Name != "").Select(x => x.RowId));
+                    Modified = true;
+                }
+                ImGui.SameLine();
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Minus, "无"))
+                {
+                    SelectedCategories.Clear();
+                    Modified = true;
+                }
+                ImGui.SameLine();
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Hammer, "+主手/副手"))
+                {
+                    SelectedCategories.Add(Utils.WeaponsUICategories);
+                    Modified = true;
+                }
+                ImGui.SameLine();
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.User, "+防具"))
+                {
+                    SelectedCategories.Add(Utils.ArmorsUICategories);
+                    Modified = true;
+                }
+                ImGui.Separator();
+                foreach(var x in Svc.Data.GetExcelSheet<ItemUICategory>())
+                {
+                    if(x.Name == "") continue;
+                    Modified |= ImGuiEx.CollectionCheckbox($"{x.Name}##{x.RowId}", x.RowId, SelectedCategories);
+                }
+                ImGui.EndCombo();
+            }
+
+            if(SelectedCategories.Count > 0)
+            {
+                ImGui.SetNextItemWidth(200f);
+                Modified |= ImGui.InputText($"按名称筛选", ref ItemSearch, 100);
+                ImGui.SetNextItemWidth(200f);
+                if(ImGui.BeginCombo("选择稀有度", Rarities.Any() ? Rarities.Select(x => EnumZh.Of(x)).Print() : "任意稀有度", ImGuiComboFlags.HeightLarge))
+                {
+                    foreach(var r in Enum.GetValues<ItemRarity>())
+                    {
+                        Modified |= ImGuiEx.CollectionCheckbox(EnumZh.Of(r), r, Rarities);
+                    }
+                    ImGui.EndCombo();
+                }
+                ImGui.SetNextItemWidth(200f);
+                Modified |= ImGui.InputInt("最低品级", ref ItemLevelMin);
+                ImGui.SetNextItemWidth(200f);
+                Modified |= ImGui.InputInt("最高品级", ref ItemLevelMax);
+                Modified |= ImGuiEx.Checkbox("可交易", ref Tradeable);
+
+                if(Modified)
+                {
+                    Modified = false;
+                    SelectedItems = Svc.Data.GetExcelSheet<Item>().Where(x =>
+                    x.LevelItem.RowId.InRange((uint)ItemLevelMin, (uint)ItemLevelMax, true)
+                    && (Tradeable == null || x.IsUntradable == !Tradeable)
+                    && x.ItemUICategory.RowId.EqualsAny(SelectedCategories)
+                    && (Rarities.Count == 0 || ((ItemRarity)x.Rarity).EqualsAny(Rarities))
+                    && (ItemSearch == "" || x.Name.ToString().Contains(ItemSearch, StringComparison.OrdinalIgnoreCase))
+                    && (filter == null || filter(x))
+                    ).ToList();
+                }
+                if(ImGuiEx.CollapsingHeader($"已选 {SelectedItems.Count} 件物品，其中 {SelectedItems.Count(x => itemList.Contains(x.RowId))} 件已在列表中###counter"))
+                {
+                    var actions = new List<Action>();
+                    foreach(var x in SelectedItems)
+                    {
+                        actions.Add(() =>
+                        {
+                            if(ThreadLoadImageHandler.TryGetIconTextureWrap(x.Icon, false, out var tex))
+                            {
+                                ImGui.Image(tex.Handle, new(ImGuiHelpers.GetButtonSize("X").Y));
+                                Tooltip();
+                                ImGui.SameLine();
+                            }
+                            ImGuiEx.Text(itemList.Contains(x.RowId) ? ImGuiColors.DalamudGrey3 : null, x.Name.ToString());
+                            Tooltip();
+
+                            void Tooltip()
+                            {
+                                if(!itemList.Contains(x.RowId))
+                                {
+                                    if(ImGuiEx.HoveredAndClicked("点击立即将单件物品加入列表"))
+                                    {
+                                        addAction(x.RowId);
+                                    }
+                                }
+                                else
+                                {
+                                    if(ImGuiEx.HoveredAndClicked("右键立即将单件物品移出列表", ImGuiMouseButton.Right))
+                                    {
+                                        removeAction(x.RowId);
+                                    }
+                                }
+                            }
+                        });
+                    }
+                    var draw = ImGuiEx.Pagination([.. actions], 100, 10);
+                    ImGuiEx.EzTableColumns("cols", draw, Math.Max(1, (int)ImGui.GetContentRegionAvail().X / 150));
+                }
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.PlusSquare, "将所选物品加入列表", ImGuiEx.Ctrl))
+                {
+                    foreach(var x in SelectedItems)
+                    {
+                        if(!itemList.Contains(x.RowId)) addAction(x.RowId);
+                    }
+                }
+                ImGuiEx.Tooltip("按住 CTRL 并点击");
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.MinusSquare, "将所选物品移出列表", ImGuiEx.Ctrl))
+                {
+                    foreach(var x in SelectedItems)
+                    {
+                        removeAction(x.RowId);
+                    }
+                }
+                ImGuiEx.Tooltip("按住 CTRL 并点击");
+            }
+        });
+
+        Dictionary<uint, List<uint>> Categories = [];
+        Dictionary<uint, List<Item>> ItemsByCategories = [];
+        foreach(var x in itemList)
+        {
+            var data = ExcelItemHelper.Get(x);
+            if(data != null)
+            {
+                if(!ItemsByCategories.TryGetValue(data.Value.ItemUICategory.RowId, out var lst))
+                {
+                    ItemsByCategories[data.Value.ItemUICategory.RowId] = [];
+                    lst = ItemsByCategories[data.Value.ItemUICategory.RowId];
+                }
+                lst.Add(data.Value);
+            }
+        }
+        foreach(var cat in ItemsByCategories)
+        {
+            var dataList = itemList.Select(ExcelItemHelper.Get);
+            var items = cat.Value;
+            if(ImGui.BeginTable("IMList", 3, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg))
+            {
+                var postTableAction = new List<Action>();
+                ImGui.TableSetupColumn($"###1");
+                ImGui.TableSetupColumn($"{Svc.Data.GetExcelSheet<ItemUICategory>().GetRow(cat.Key).Name}###name", ImGuiTableColumnFlags.WidthStretch);
+                ImGui.TableSetupColumn($"###2");
+                ImGui.TableHeadersRow();
+
+                var actions = new List<Action>();
+                foreach(var item in items)
+                {
+                    actions.Add(() =>
+                    {
+                        ImGui.PushID(item.RowId.ToString());
+                        ImGui.TableNextRow();
+                        ImGui.TableNextColumn();
+                        if(ThreadLoadImageHandler.TryGetIconTextureWrap(item.Icon, false, out var tex))
+                        {
+                            ImGui.Image(tex.Handle, new(ImGuiHelpers.GetButtonSize("X").Y));
+                        }
+                        ImGui.TableNextColumn();
+                        ImGuiEx.TextV($"{item.Name}");
+                        ImGui.TableNextColumn();
+                        if(ImGuiEx.IconButton(FontAwesomeIcon.Trash))
+                        {
+                            new TickScheduler(() => removeAction(item.RowId));
+                            InventoryCleanupCommon.SelectedPlan.IMAutoVendorHardIgnoreStack.Remove(item.RowId);
+                        }
+                        additionalButtons?.Invoke(item.RowId);
+                        ImGui.PopID();
+                    });
+                }
+                var pages = ImGuiEx.Pagination($"IMList.{cat.Key}", [.. actions], out var paginator, 300, 10);
+                if(paginator != null)
+                {
+                    ImGui.TableNextRow();
+                    ImGui.TableNextColumn();
+                    var curpos = ImGui.GetCursorPos();
+                    ImGuiEx.TextV("");
+                    postTableAction.Add(() =>
+                    {
+                        var cur = ImGui.GetCursorPos();
+                        ImGui.SetCursorPos(curpos);
+                        paginator();
+                        ImGui.SetCursorPos(cur);
+                    });
+                }
+                foreach(var x in pages) x();
+                ImGui.EndTable();
+                foreach(var x in postTableAction) x();
+            }
+        }
+    }
+
+    public void ImportFromArDiscard(List<uint> target)
+    {
+        if(ImGuiEx.Button("从 Discard Helper 导入丢弃条目", ImGuiEx.Ctrl))
+        {
+            try
+            {
+                foreach(var x in EzConfig.LoadConfiguration<ARDiscardMiniConfig>(System.IO.Path.Combine(Svc.PluginInterface.ConfigDirectory.Parent.FullName, "ARDiscard.json")).DiscardingItems)
+                {
+                    if(!target.Contains(x) && !InventoryCleanupCommon.SelectedPlan.IMProtectList.Contains(x))
+                    {
+                        target.Add(x);
+                    }
+                }
+            }
+            catch(Exception ex)
+            {
+                ex.Log();
+            }
+        }
+        ImGuiEx.HelpMarker("如果你正在使用 Discard Helper 插件，可以用此按钮从其中导入条目。它们将与现有条目合并。按住 CTRL 点击。");
+    }
+
+    public void ImportBlacklistFromArDiscard()
+    {
+        var s = InventoryCleanupCommon.SelectedPlan;
+        if(ImGuiEx.Button("从 Discard Helper 导入黑名单条目", ImGuiEx.Ctrl))
+        {
+            try
+            {
+                foreach(var x in EzConfig.LoadConfiguration<ARDiscardMiniConfig>(System.IO.Path.Combine(Svc.PluginInterface.ConfigDirectory.Parent.FullName, "ARDiscard.json")).DiscardingItems)
+                {
+                    if(!s.IMProtectList.Contains(x))
+                    {
+                        s.IMProtectList.Add(x);
+                    }
+                }
+            }
+            catch(Exception ex)
+            {
+                ex.Log();
+            }
+        }
+        ImGuiEx.HelpMarker("如果你正在使用 Discard Helper 插件，可以用此按钮从其中导入条目。它们将与现有条目合并。按住 CTRL 点击。");
+    }
+
+    private static void DrawListOfItems(List<uint> ItemList)
+    {
+        Dictionary<uint, List<Item>> ListByCategories = [];
+        foreach(var x in ItemList)
+        {
+            var data = Svc.Data.GetExcelSheet<Item>().GetRowOrDefault(x);
+            if(data != null)
+            {
+                if(!ListByCategories.TryGetValue(data.Value.ItemUICategory.RowId, out var list))
+                {
+                    list = [];
+                    ListByCategories[data.Value.ItemUICategory.RowId] = list;
+                }
+                list.Add(data.Value);
+            }
+        }
+        foreach(var x in ListByCategories)
+        {
+            ImGui.Selectable($"{Svc.Data.GetExcelSheet<ItemUICategory>().GetRowOrDefault(x.Key)?.Name.GetText() ?? x.Key.ToString()}", true);
+            foreach(var data in x.Value)
+            {
+                if(ThreadLoadImageHandler.TryGetIconTextureWrap(data.Icon, false, out var tex))
+                {
+                    ImGui.Image(tex.Handle, new(ImGuiHelpers.GetButtonSize("X").Y));
+                    ImGui.SameLine();
+                }
+                ImGuiEx.Text($"{data.GetName()}");
+                if(ImGuiEx.HoveredAndClicked())
+                {
+                    new TickScheduler(() => ItemList.Remove(x.Key));
+                }
+            }
+        }
+    }
+}

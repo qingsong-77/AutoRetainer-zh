@@ -1,0 +1,9 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs",
+  "entries": [
+    {
+      "en": "[Voyage] You are out of fuel! Character excluded from submarine processing.",
+      "zh": "[探险] 燃料不足！该角色已被排除在潜水艇处理之外。"
+    }
+  ]
+}

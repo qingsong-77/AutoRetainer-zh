@@ -1,0 +1,6 @@
+path: AutoRetainer/PluginData/Config.cs
+  期望字节数: 11288
+  git blob sha: dea96b338d001fb39931c6a1a68212c0166291c9
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/PluginData/Config.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\PluginData\Config.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\PluginData\Config.cs.json

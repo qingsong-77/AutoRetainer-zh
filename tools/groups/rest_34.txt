@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs
+  期望字节数: 3208
+  git blob sha: 520116f2f3d13430f19b03c086d243d2033332f8
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\PartSwapper\PartSwapperUtils.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\PartSwapper\PartSwapperUtils.cs.json
+
+path: AutoRetainer/Modules/Multi/HouseEnterTask.cs
+  期望字节数: 2660
+  git blob sha: 10e00d71f7f9a59d909055faff2f8668c870e6a0
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Multi/HouseEnterTask.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Multi\HouseEnterTask.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Multi\HouseEnterTask.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs
+  期望字节数: 2586
+  git blob sha: 62eee3d6e336d9e337d5b2fb474dd8a9bd41a716
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskRedeployPreviousLog.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskRedeployPreviousLog.cs.json

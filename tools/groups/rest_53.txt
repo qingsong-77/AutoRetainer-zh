@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentComponentsChange.cs
+  期望字节数: 888
+  git blob sha: 0056dc681ff319f91f76017d155412469ba53aa9
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentComponentsChange.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskIntelligentComponentsChange.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskIntelligentComponentsChange.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskAssignQuickVenture.cs
+  期望字节数: 879
+  git blob sha: b7d00c7811583f9c4efc7cd056d1f4fd5f178ac8
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskAssignQuickVenture.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskAssignQuickVenture.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskAssignQuickVenture.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskCollectVenture.cs
+  期望字节数: 787
+  git blob sha: 04eca28594ec67c72efb9bf5d3e0a44390219e34
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskCollectVenture.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskCollectVenture.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskCollectVenture.cs.json

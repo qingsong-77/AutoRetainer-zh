@@ -1,0 +1,24 @@
+### 文件: AutoRetainer/Modules/Multi/HouseEnterTask.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Multi/HouseEnterTask.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/06_HouseEnterTask.json
+仍是英文的字面量：
+- en: "Enabling automove"
+  调用: DebugLog  比较语境: False
+- en: "HET.SelectYesno"
+  调用: Throttle  比较语境: False
+- en: "Select yes"
+  调用: DebugLog  比较语境: False
+- en: "HET.SelectYesno"
+  调用: Throttle  比较语境: False
+- en: "Confirmed going to apartment"
+  调用: DebugLog  比较语境: False
+- en: "HET.LockonBell"
+  调用: Throttle  比较语境: False
+- en: "HET.SetTargetBell"
+  调用: Throttle  比较语境: False
+- en: "Setting bell target ({bell})"
+  调用: DebugLog  比较语境: False
+- en: "Dist {Vector3.Distance(Player.Object.Position, bell.Position)}"
+  调用: Information  比较语境: True
+- en: "Disabling automove"
+  调用: DebugLog  比较语境: False

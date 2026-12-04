@@ -1,0 +1,422 @@
+{
+ "Print": [
+  [
+   "AutoRetainer\\AutoRetainer.cs",
+   "Shutdown timer cleared"
+  ],
+  [
+   "AutoRetainer\\AutoRetainer.cs",
+   "Shutting down in {time}"
+  ],
+  [
+   "AutoRetainer\\UI\\NeoUI\\AdvancedEntries\\DebugSection\\DebugScheduler.cs",
+   "Stage focus: {ptr}"
+  ],
+  [
+   "AutoRetainer\\UI\\Windows\\SubmarineUnlockPlanUI.cs",
+   "Here is the list of all points that can be unlocked. Whenever a plugin needs to select something to unlock, a first available destination will be chosen from this list. Please note that you can NOT simply specify end point of unlocking, you need to select ALL destinations on your way."
+  ]
+ ],
+ "Throttle": [
+  [
+   "AutoRetainer\\AutoRetainer.cs",
+   "RetainerSense"
+  ]
+ ],
+ "NotifyIfLifestreamIsNotInstalled": [
+  [
+   "AutoRetainer\\Helpers\\Utils.cs",
+   "this function"
+  ],
+  [
+   "AutoRetainer\\Modules\\Multi\\MultiMode.cs",
+   "Multi Mode"
+  ]
+ ],
+ "InvalidOperationException": [
+  [
+   "AutoRetainer\\Helpers\\Utils.cs",
+   "Could not determite accessed grand company"
+  ],
+  [
+   "AutoRetainer\\Internal\\InventoryManagement\\NpcSaleManager.cs",
+   "Could not find housing NPC"
+  ],
+  [
+   "AutoRetainer\\Internal\\Memory.cs",
+   "Attempted to sell protected item: {ExcelItemHelper.GetName(slotPtr->ItemId)}"
+  ],
+  [
+   "AutoRetainer\\Internal\\Memory.cs",
+   "Could not find Shop."
+  ]
+ ],
+ "GetStaticFoP": [
+  [
+   "AutoRetainer\\Helpers\\YesAlready.cs",
+   "Configuration"
+  ],
+  [
+   "AutoRetainer\\Helpers\\YesAlready.cs",
+   "Configuration"
+  ],
+  [
+   "AutoRetainer\\Helpers\\YesAlready.cs",
+   "Configuration"
+  ]
+ ],
+ "SetFoP": [
+  [
+   "AutoRetainer\\Helpers\\YesAlready.cs",
+   "Enabled"
+  ],
+  [
+   "AutoRetainer\\Helpers\\YesAlready.cs",
+   "Enabled"
+  ]
+ ],
+ "<other>": [
+  [
+   "AutoRetainer\\Helpers\\YesAlready.cs",
+   "Enabled"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageUtils.cs",
+   "submarine slot from {VoyageUtils.GetSubmarineExplorationName(x.Key)}"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageUtils.cs",
+   "{GetSubmarineExplorationName(x.Item1)} on the path to {GetSubmarineExplorationName(unlock.Key)} not unlocked"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageUtils.cs",
+   "{VoyageUtils.GetSubmarineExplorationName(x.Key)} not unlocked"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageUtils.cs",
+   "No or unknown plan selected"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageUtils.cs",
+   "Plan {plan.GUID}"
+  ],
+  [
+   "AutoRetainer\\Scheduler\\SchedulerMain.cs",
+   "Next venture ID is zero, planner is to be disabled"
+  ]
+ ],
+ "Contains": [
+  [
+   "AutoRetainer\\Lang.cs",
+   "請選擇飛空艇。"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "請選擇潛水艇。"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "要進入這間房屋嗎？"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "張下列道具登記新的潛水艇嗎"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "要交換嗎"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "確定要捨棄"
+  ]
+ ],
+ "GameText": [
+  [
+   "AutoRetainer\\Lang.cs",
+   "進入房屋"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "移動到自己的房間"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "要跳過這段過場動畫嗎？"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "移動到部隊工房"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "管理飛空艇"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "管理潛水艇"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "出發"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "上次的遠航報告"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "更換配件"
+  ]
+ ],
+ "StartsWith": [
+  [
+   "AutoRetainer\\Lang.cs",
+   "登記新的潛水艇"
+  ]
+ ],
+ "ContainsAny": [
+  [
+   "AutoRetainer\\Lang.cs",
+   "要修理下列部件嗎"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "要修理下列元件嗎"
+  ],
+  [
+   "AutoRetainer\\Lang.cs",
+   "要修理下列組件嗎"
+  ]
+ ],
+ "DebugLog": [
+  [
+   "AutoRetainer\\Modules\\FPSManager.cs",
+   "FPS restrictions restored"
+  ],
+  [
+   "AutoRetainer\\Modules\\FPSManager.cs",
+   "FPS restrictions removed"
+  ],
+  [
+   "AutoRetainer\\Modules\\FPSManager.cs",
+   "FPS restrictions restored"
+  ],
+  [
+   "AutoRetainer\\Modules\\NewYesAlreadyManager.cs",
+   "YesAlready unlocked"
+  ],
+  [
+   "AutoRetainer\\Modules\\NewYesAlreadyManager.cs",
+   "YesAlready locked"
+  ],
+  [
+   "AutoRetainer\\Modules\\PriorityManager.cs",
+   "Setting FFXIV process priority to high."
+  ],
+  [
+   "AutoRetainer\\Modules\\PriorityManager.cs",
+   "Restoring FFXIV process priority."
+  ]
+ ],
+ "GCHandinInterruptedException": [
+  [
+   "AutoRetainer\\Modules\\GcHandin\\AutoGCHandin.cs",
+   "Item {itemName} was not found in inventory"
+  ],
+  [
+   "AutoRetainer\\Modules\\GcHandin\\AutoGCHandin.cs",
+   "Auto GC handin completed"
+  ],
+  [
+   "AutoRetainer\\Modules\\GcHandin\\AutoGCHandin.cs",
+   "Too many seals, please spend them"
+  ]
+ ],
+ "Exception": [
+  [
+   "AutoRetainer\\Modules\\GcHandin\\GCContinuation.cs",
+   "Venture amount is too low, is {set}, expected 1 or more"
+  ],
+  [
+   "AutoRetainer\\Modules\\IPC.cs",
+   "Retainer Postprocess request from {pluginName} already exist"
+  ],
+  [
+   "AutoRetainer\\Modules\\IPC.cs",
+   "Character Postprocess request from {pluginName} already exist"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskCalculateAndPickBestExpRoute.cs",
+   "Could not calculate best path."
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageUtils.cs",
+   "Could not retrieve vessel's index: {name} {type}"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageUtils.cs",
+   "Could not retrieve vessel's index: {name} {type}"
+  ],
+  [
+   "AutoRetainer\\Scheduler\\Handlers\\RetainerListHandlers.cs",
+   "Name can not be null or empty"
+  ]
+ ],
+ "EqualsAny": [
+  [
+   "AutoRetainer\\Modules\\IPC.cs",
+   "Unknown"
+  ]
+ ],
+ "Get": [
+  [
+   "AutoRetainer\\Modules\\MiniTA.cs",
+   "Skip"
+  ],
+  [
+   "AutoRetainer\\UI\\NeoUI\\DeployablesTab.cs",
+   "Search"
+  ],
+  [
+   "AutoRetainer\\UI\\NeoUI\\RetainersTab.cs",
+   "Search"
+  ]
+ ],
+ "Log": [
+  [
+   "AutoRetainer\\Modules\\MiniTA.cs",
+   "Confirming repair"
+  ],
+  [
+   "AutoRetainer\\Modules\\MiniTA.cs",
+   "Confirming registration"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskCalculateAndPickBestExpRoute.cs",
+   "Task enqueued: {nameof(TaskCalculateAndPickBestExpRoute)} (plan: {unlock})"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskCalculateAndPickBestExpRoute.cs",
+   "Adding point: {VoyageUtils.GetSubmarineExplorationName(prioList[0].point)} ({prioList[0].justification})"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskCalculateAndPickBestExpRoute.cs",
+   "Map {map} skipped because it has no zones to unlock"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskCalculateAndPickBestExpRoute.cs",
+   "Path was null. Retrying without plan..."
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskDeployOnBestExpVoyage.cs",
+   "Task enqueued: {nameof(TaskCalculateAndPickBestExpRoute)} (plan: {unlock})"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskDeployOnUnlockRoute.cs",
+   "Task enqueued: {nameof(TaskDeployOnUnlockRoute)} (plan: {unlock})"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskInteractWithNearestPanel.cs",
+   "Task enqueued: {nameof(TaskInteractWithNearestPanel)} interact={interact}"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskPickSubmarineRoute.cs",
+   "Task enqueued: {nameof(TaskPickSubmarineRoute)}, map={map}, points={points.Print()}"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskPickSubmarineRoute.cs",
+   "Task enqueued (immediate): {nameof(TaskPickSubmarineRoute)}, map={map}, points={points.Print()}"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\Tasks\\TaskRedeployVessel.cs",
+   "Task enqueued: {nameof(TaskRedeployVessel)} name={name}, type={type}"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageCalculator\\Calculator.cs",
+   "Starting to get best path for map {mapId}"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Closing repair window (CompanyCraftSupply)"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Closing repair window (AirShipPartsMenu)"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Found yesno, repair request success"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Executing CompanyCraftSupply repair request on slot {slot} "
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Executing AirShipPartsMenu repair request on slot {slot} "
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Targeting workshop CP"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Locking on workshop CP"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\VoyageScheduler.cs",
+   "Interacting with workshop CP"
+  ]
+ ],
+ "NotImplementedException": [
+  [
+   "AutoRetainer\\Modules\\Voyage\\PartSwapper\\PartSwapperUtils.cs",
+   "Airship part swap not implemented yet"
+  ]
+ ],
+ "ArgumentOutOfRangeException": [
+  [
+   "AutoRetainer\\Modules\\Voyage\\PartSwapper\\PartSwapperUtils.cs",
+   "Invalid slot index"
+  ],
+  [
+   "AutoRetainer\\Modules\\Voyage\\PartSwapper\\PartSwapperUtils.cs",
+   "Invalid slot index"
+  ],
+  [
+   "AutoRetainer\\Scheduler\\Handlers\\RetainerHandlers.cs",
+   "Percent must be between 1 and 100"
+  ],
+  [
+   "AutoRetainer\\Scheduler\\Handlers\\RetainerHandlers.cs",
+   "Percent must be between 1 and 100"
+  ],
+  [
+   "AutoRetainer\\Scheduler\\Handlers\\RetainerHandlers.cs",
+   "Amount must be 1 or higher"
+  ]
+ ],
+ "Enqueue": [
+  [
+   "AutoRetainer\\Scheduler\\Tasks\\TaskEntrustDuplicates.cs",
+   "Set WasOpen = false"
+  ],
+  [
+   "AutoRetainer\\Scheduler\\Tasks\\TaskEntrustDuplicates.cs",
+   "Set WasOpen = false"
+  ]
+ ],
+ "TryNotify": [
+  [
+   "AutoRetainer\\Scheduler\\Tasks\\TaskRecursivelyBuyFuel.cs",
+   "Finished purchasing Ceruleum Tanks"
+  ]
+ ],
+ "if": [
+  [
+   "AutoRetainer\\UI\\NeoUI\\AdvancedEntries\\CharacterSync.cs",
+   "Character"
+  ]
+ ]
+}

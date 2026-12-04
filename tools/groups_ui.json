@@ -1,0 +1,498 @@
+[
+[
+{
+"path": "AutoRetainer/UI/MainWindow/WorkshopUI.cs",
+"size": 28110,
+"sha": "2cf67bac4179fd76a48c13817ffa35d27cfbe79a"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/DeployablesTab.cs",
+"size": 25528,
+"sha": "b6b443ab2e20b3cd47804a19b0eb3b2da9b29c62"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/MainWindow/TroubleshootingUI.cs",
+"size": 19916,
+"sha": "c46c3f45bc60cdc3c61111e0924c10e274bd4faa"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs",
+"size": 18750,
+"sha": "28a4bfff183e279c4ddfa54bb9e387b82dcf952e"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Windows/VenturePlanner.cs",
+"size": 15975,
+"sha": "2290c3a29e2483a90bb884341d22634c57103ba3"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Overlays/MultiModeOverlay.cs",
+"size": 15660,
+"sha": "af0d98940839934052f744a0b0fae3c80636854f"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryManagementCommon.cs",
+"size": 14906,
+"sha": "224880911811e5f4db0598155e19cb51af0048fc"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs",
+"size": 13329,
+"sha": "ce51b7118dbe05c49d89f1d1196f299bb3659533"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs",
+"size": 12348,
+"sha": "3aac5da59b5c02d8a4ccdcf0a197e6254fa60ebf"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Overlays/RetainerListOverlay.cs",
+"size": 12037,
+"sha": "46bcefc96670a62147bfc95c1ff740974ab5c452"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/UIUtils.cs",
+"size": 11311,
+"sha": "6b2898bd207ca6d03eef964210840c90fe3cd450"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Windows/VentureBrowser.cs",
+"size": 11028,
+"sha": "b0d8ca54f8165cf3763a1b9b91c5f939cfbf2a50"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs",
+"size": 10065,
+"sha": "bbd3a0fb8b329f62e632020a931c5863bf7d3ce9"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs",
+"size": 9605,
+"sha": "89b48a95507e618ae8ba388596d2a303b719640c"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs",
+"size": 9563,
+"sha": "d59a40f05434a9e5c4e52974ed45bb3110f7df11"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs",
+"size": 9183,
+"sha": "92d6b88887a84ba8cb2c02d6f567d503d5373cdc"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs",
+"size": 9114,
+"sha": "5baf57484aa748d566750f8e6a81ec70ed129969"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/RetainersTab.cs",
+"size": 8895,
+"sha": "964c3706a5ef7994e75505fd6104c81e4dab6c4b"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs",
+"size": 8563,
+"sha": "e83de630c5e31015224c7c361cf29bccaaaa8a38"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugCabinet.cs",
+"size": 8329,
+"sha": "9f2eb95832446a8a988988bc2a6cb94939201bab"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs",
+"size": 8274,
+"sha": "be917bc7d8f165ce20020b3a795f59be65323ef7"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/InventoryCleanupCommon.cs",
+"size": 8128,
+"sha": "e4b3ea6446615ec60c960065f9ca13e2fcb02ca9"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugScheduler.cs",
+"size": 7502,
+"sha": "e7b9d331c1e6e8e84f8c22edc3c0f3cc45a0e77a"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs",
+"size": 6566,
+"sha": "471cf2a4adf9c5191048b7f8ede7f3c0b8710e4c"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs",
+"size": 5981,
+"sha": "920052ec7e581cb092664364b2b0a21dc0cda498"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/FastAddition.cs",
+"size": 5953,
+"sha": "7f86b51e675774a21b72cf149c9eef23fb1b7d30"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeCommon.cs",
+"size": 5834,
+"sha": "0d713608583c90f60f2398a84803144f612c1224"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Statistics/FcDataManager.cs",
+"size": 5667,
+"sha": "c8d6a8868090008f9920f37059a88f43763a6c7a"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs",
+"size": 5246,
+"sha": "5f0d32bffc97445bee8e810af6e2a89da507cbab"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Statistics/VentureStatsManager.cs",
+"size": 5119,
+"sha": "a9f64d33824fff7b9e36b832a0512224eabe0147"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/CharacterSync.cs",
+"size": 4801,
+"sha": "9740af5cf7aa8412d9a506a7a9096f9c78341e79"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugGCAuto.cs",
+"size": 4723,
+"sha": "cd21a9eada3ad95a91e254b97711691de7756110"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMulti.cs",
+"size": 4567,
+"sha": "882e6f6b277224c3d3604c34d46d268946b26148"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs",
+"size": 4532,
+"sha": "3b09de63032a72bafbc5cdd45e3fe8f16f44846d"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/RetainersOld.cs",
+"size": 4031,
+"sha": "a1449105d002f5cfdfa484cc7f6de61e961ec448"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Statistics/GilDisplayManager.cs",
+"size": 3992,
+"sha": "30c47fda9478a66d0c5eb59b70a17b80c58594d8"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/GeneralSettings.cs",
+"size": 3569,
+"sha": "ad482e14127c734ff98d0679d679bbb4fc83f738"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugAddonMaster.cs",
+"size": 3486,
+"sha": "78226938b68c3b10247c050c13f60aa9170937f7"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/MainWindow/SharedUI.cs",
+"size": 3430,
+"sha": "a571e28187adf0d5428fae7a5612eef4420b0689"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugReader.cs",
+"size": 3356,
+"sha": "2d4dffbb5368c7d9fef019ad2eb1fb349fdd963c"
+},
+{
+"path": "AutoRetainer/UI/Overlays/LoginOverlay.cs",
+"size": 3355,
+"sha": "6ee9b082db6d5ca94530e4d4915105a563bdd422"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugInventoryManagement.cs",
+"size": 3269,
+"sha": "055fb5a1b4c6303687ee116d23074326e9b230da"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVenture.cs",
+"size": 3252,
+"sha": "afcb9052eacdb379c9e33807d322c9beb05054c8"
+},
+{
+"path": "AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs",
+"size": 3186,
+"sha": "e549925bac9365bb8941778730f7472fb02415e5"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs",
+"size": 3129,
+"sha": "268efab1162df072cb921494b8502a15cdc13b77"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/UserInterface.cs",
+"size": 2887,
+"sha": "78a65998750222261f28680d53c4512b611b6d33"
+},
+{
+"path": "AutoRetainer/UI/CustomAboutTab.cs",
+"size": 2842,
+"sha": "40125c0f65434f4b49a9774f3500f3e1fb568efc"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/MainSettings.cs",
+"size": 2777,
+"sha": "e1240388c4a2a408d4312b92a8ed68aa977acc99"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GCCharacterConfiguration.cs",
+"size": 2722,
+"sha": "0f1cb4d863f63832ec114d9a85ced1b0a2eae99b"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/!Definitions/NeoWindow.cs",
+"size": 2639,
+"sha": "e0b86c9275eb2c8ce7d48931d5af03c80f5faaf2"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/CleanupCharacterConfiguration.cs",
+"size": 2429,
+"sha": "cc581263aa27b9000e8e64e733a262c6088fe5b9"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/DiscardList.cs",
+"size": 2263,
+"sha": "827593bcbe89d303c79145cd403ca682e1a80f39"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugArtisan.cs",
+"size": 2169,
+"sha": "772673444877c416cbd9e5bbf954755be35c6e64"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/HardList.cs",
+"size": 1990,
+"sha": "16c636f2e3e9e3084ffa72ceffcf7b62e45cbd1c"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeRetainers.cs",
+"size": 1810,
+"sha": "40ab966a46254178d30c253f4c0a41e5bdf5f066"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/Experiments/NightMode.cs",
+"size": 1466,
+"sha": "f222bfbf648fc6698b1a3f841cbcdccf81b691e2"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugIPC.cs",
+"size": 1436,
+"sha": "b68b5342e7125cf597c45ab7419c97616f21e6d0"
+},
+{
+"path": "AutoRetainer/UI/Windows/SingletonNotifyWindow.cs",
+"size": 1380,
+"sha": "b9d3517132d195636041b2e7af158bb514857061"
+},
+{
+"path": "AutoRetainer/UI/Overlays/AutoBuyFuelOverlay.cs",
+"size": 1313,
+"sha": "b3d0e13f2eda90088c1bf9508349bc26ba7c4c91"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/Overlays/MarketCooldownOverlay.cs",
+"size": 1267,
+"sha": "5fe3e59d8f72ca78843073941cd44367fbd2c7d3"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AccountWhitelist.cs",
+"size": 1209,
+"sha": "82a56b0767c21eb4902f4ef1121f48cb62bc05f3"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs",
+"size": 1192,
+"sha": "3e189ed3f557bfff31e86dc84332c9ff7dd66ff1"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/LoginOverlay.cs",
+"size": 1186,
+"sha": "9029275207bac5a6ebd353199573df37d061902f"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/ProtectionList.cs",
+"size": 1151,
+"sha": "36e86f183334a7fde2b5c09d863a2d9f360a36be"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/MiscTab.cs",
+"size": 1150,
+"sha": "44191bf1fe53a48bc81f373076889702b27c3aa9"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/SoftList.cs",
+"size": 1147,
+"sha": "13b4105004475b2cb5296dcc64a2087f21a877ce"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugNMAPI.cs",
+"size": 1140,
+"sha": "58eb3c18590d7533d45d9f5f67743a7f833412a9"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/SuperSecret.cs",
+"size": 1104,
+"sha": "f7d71d02a238bc88ddfee0bccc6a4447d678f1d4"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/Experiments/Notifications.cs",
+"size": 1068,
+"sha": "371c9f6fa884de9a082edef9ad0efe1b85c73fee"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/Keybinds.cs",
+"size": 1068,
+"sha": "fa76f14acdf295a2cf137a08ae6490e074771f7d"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugRetainerTaskSupply.cs",
+"size": 979,
+"sha": "3606923f560a105b2f1bceb7b1f1a03b0f47b17a"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs",
+"size": 871,
+"sha": "4a74f95a0b88f3d6b7264218a74977b54d03b648"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugNeoGCDelivery.cs",
+"size": 717,
+"sha": "724a35c4792098da8063fe369b861a6f503c52fb"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDisableRender.cs",
+"size": 657,
+"sha": "ff8818c4956adecd31cac08a360351e3f38eff9f"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugBailout.cs",
+"size": 589,
+"sha": "ba592941584009a288afe6238f9d253906e8107c"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/!Definitions/NeoUIEntry.cs",
+"size": 468,
+"sha": "4d908c4fbc83fda27a8c6257941a6c6f47930dd6"
+},
+{
+"path": "AutoRetainer/UI/Windows/LogWindow.cs",
+"size": 414,
+"sha": "4a9f8463030a07cbceee18ec8b534dbd26de09ee"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugThrottle.cs",
+"size": 313,
+"sha": "35e32bda44f1e6b22ef6cbb8992ed9e1747d5115"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/!DebugSectionBase.cs",
+"size": 292,
+"sha": "2a328765ff2ff3550d0936abaf08e00b32d5456c"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/!InventoryManagemenrBase.cs",
+"size": 241,
+"sha": "54deca9c6892bb3c99fa107672a023ba03d2512f"
+}
+],
+[
+{
+"path": "AutoRetainer/UI/NeoUI/AdvancedEntries/LogTab.cs",
+"size": 219,
+"sha": "c3d67e77ffd172bd0324ad8a84cf720c5fbd25ea"
+},
+{
+"path": "AutoRetainer/UI/NeoUI/Experiments/!ExperimentUIEntry.cs",
+"size": 213,
+"sha": "5b9de977f763a6bc578d939efbed0fa6d8aa45f7"
+}
+]
+]

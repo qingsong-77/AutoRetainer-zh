@@ -1,0 +1,13 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs",
+  "entries": [
+    {
+      "en": "Airship part swap not implemented yet",
+      "zh": "飞空艇部件替换尚未实现"
+    },
+    {
+      "en": "Invalid slot index",
+      "zh": "无效的部件槽位索引"
+    }
+  ]
+}

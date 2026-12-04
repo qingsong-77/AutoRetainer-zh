@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskChangeComponents.cs
+  期望字节数: 1315
+  git blob sha: 5632222c03461793120c1e7b53dfe4800ba4017e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskChangeComponents.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskChangeComponents.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskChangeComponents.cs.json
+
+path: AutoRetainer/Services/!AutoRetainerServiceManager.cs
+  期望字节数: 1174
+  git blob sha: 25264de16200688b71f8d146b0f8b7a11c24eb1a
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/!AutoRetainerServiceManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\!AutoRetainerServiceManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\!AutoRetainerServiceManager.cs.json
+
+path: AutoRetainer/Modules/TextAdvanceManager.cs
+  期望字节数: 1161
+  git blob sha: 49a9bdda02533ea0c953b12cd5365b9947ff0c1d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/TextAdvanceManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\TextAdvanceManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\TextAdvanceManager.cs.json

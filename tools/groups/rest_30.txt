@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/MiniTA.cs
+  期望字节数: 4374
+  git blob sha: 23f97a761aeb45fdab47233781884190ac41eb45
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/MiniTA.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\MiniTA.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\MiniTA.cs.json
+
+path: AutoRetainer/Modules/EzIPCManagers/IPC_PluginState.cs
+  期望字节数: 4250
+  git blob sha: 49324fd0fa21687b4fc9b6a918b0bb8d594ca106
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/EzIPCManagers/IPC_PluginState.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\EzIPCManagers\IPC_PluginState.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\EzIPCManagers\IPC_PluginState.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs
+  期望字节数: 4149
+  git blob sha: 1af6723cd15c9abb6de1aa056fe2fa88ebf494a1
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskRecursivelyBuyFuel.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskRecursivelyBuyFuel.cs.json

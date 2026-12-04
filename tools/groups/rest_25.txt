@@ -1,0 +1,13 @@
+path: AutoRetainer/Modules/Voyage/VoyageCalculator/Voyage.cs
+  期望字节数: 8102
+  git blob sha: 30b8d281d2f5bab8f74993c3eaef5e0d22b7adc2
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/VoyageCalculator/Voyage.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\VoyageCalculator\Voyage.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\VoyageCalculator\Voyage.cs.json
+
+path: AutoRetainer/Modules/OfflineDataManager.cs
+  期望字节数: 7672
+  git blob sha: dbc72683d764d6202a73ce116792713c22406064
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/OfflineDataManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\OfflineDataManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\OfflineDataManager.cs.json

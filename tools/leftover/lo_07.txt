@@ -1,0 +1,104 @@
+### 文件: AutoRetainer/Modules/Multi/MultiMode.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Multi/MultiMode.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/07_MultiMode.json
+仍是英文的字面量：
+- en: "ExpertDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "CabinetDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "MirageDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "ProperOnLogin: {Svc.ClientState.LocalPlayer}, residential area, scheduling HET"
+  调用: DebugLog  比较语境: False
+- en: "ExpertDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "CabinetDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "MirageDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "Multi Mode"
+  调用: NotifyIfLifestreamIsNotInstalled  比较语境: False
+- en: "Could not shutdown the game normally, forcing exit"
+  调用: Warning  比较语境: False
+- en: "Error while automatically logging in: {error}"
+  调用: Error  比较语境: False
+- en: "ExpertDeliver_{Data.Identity}"
+  调用: Check  比较语境: False
+- en: "CabinetDeliver_{Data.Identity}"
+  调用: Check  比较语境: False
+- en: "MirageDeliver_{Data.Identity}"
+  调用: Check  比较语境: False
+- en: "CabinetDeliver_{Data.Identity}"
+  调用: Throttle  比较语境: False
+- en: "MirageDeliver_{Data.Identity}"
+  调用: Throttle  比较语境: False
+- en: "ExpertDeliver_{Data.Identity}"
+  调用: Throttle  比较语境: False
+- en: "Single MultiMode is finished."
+  调用: Information  比较语境: False
+- en: "Enqueueing relog"
+  调用: DebugLog  比较语境: False
+- en: "Relog command success"
+  调用: DebugLog  比较语境: False
+- en: "Added interaction because of relogging (state: {Interactions.Print()})"
+  调用: DebugLog  比较语境: False
+- en: "Enqueueing logoff"
+  调用: DebugLog  比较语境: False
+- en: "Logoff command success"
+  调用: DebugLog  比较语境: False
+- en: "Added interaction because of logging off (state: {Interactions.Print()})"
+  调用: DebugLog  比较语境: False
+- en: "ExpertDeliver_{Data.Identity}"
+  调用: Reset  比较语境: False
+- en: "CabinetDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "MirageDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "Enqueueing interaction with panel"
+  调用: DebugLog  比较语境: False
+- en: "Added interaction because of interacting (state: {Interactions.Print()})"
+  调用: DebugLog  比较语境: False
+- en: "ExpertDeliver_{Data.Identity}"
+  调用: Reset  比较语境: False
+- en: "CabinetDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "MirageDeliver_{Data?.Identity}"
+  调用: Reset  比较语境: False
+- en: "Enqueueing interaction with bell"
+  调用: DebugLog  比较语境: False
+- en: "Added interaction because of interacting (state: {Interactions.Print()})"
+  调用: DebugLog  比较语境: False
+- en: "Would change character to {data?.NameWithWorldCensored ?? "
+  调用: Warning  比较语境: False
+- en: "AutoRetainer.WasLoaded"
+  调用:   比较语境: False
+- en: "{s.Name}@{s.World}"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Modules/Multi/TaskNeoHET.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Multi/TaskNeoHET.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/07_TaskNeoHET.json
+仍是英文的字面量：
+- en: "Enqueued HouseEnterTask from {new StackTrace().GetFrames().Select(x => x.GetMethod()?.Name).Prepend("
+  调用: DebugLog  比较语境: False
+- en: "Wait Until entered workshop"
+  调用: <arrow>  比较语境: True
+- en: "Select tab {i}"
+  调用: <arrow>  比较语境: False
+- en: "Wait for FC chest ready {i}"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Modules/NewYesAlreadyManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/NewYesAlreadyManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/07_NewYesAlreadyManager.json
+仍是英文的字面量：
+- en: "YesAlready unlocked"
+  调用: DebugLog  比较语境: False
+- en: "YesAlready locked"
+  调用: DebugLog  比较语境: False
+- en: "YesAlready.StopRequests"
+  调用:   比较语境: False
+- en: "YesAlready.StopRequests"
+  调用:   比较语境: False
+- en: "YesAlready.StopRequests"
+  调用:   比较语境: False

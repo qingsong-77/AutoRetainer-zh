@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/FCPointsUpdater.cs
+  期望字节数: 4130
+  git blob sha: 80185f2949e2c560128afa7477350050f9ecb9f1
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/FCPointsUpdater.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\FCPointsUpdater.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\FCPointsUpdater.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskRecursiveItemDiscard.cs
+  期望字节数: 4082
+  git blob sha: 91b56a9477ce81c0f58892f03da397adb3474635
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskRecursiveItemDiscard.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskRecursiveItemDiscard.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskRecursiveItemDiscard.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskBuySealSweetener.cs
+  期望字节数: 4058
+  git blob sha: 97fe8cd2f113a3596dd635a50ba8c69471a8b913
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskBuySealSweetener.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskBuySealSweetener.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskBuySealSweetener.cs.json

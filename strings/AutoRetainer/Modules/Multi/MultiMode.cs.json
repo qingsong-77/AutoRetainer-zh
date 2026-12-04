@@ -1,0 +1,101 @@
+{
+  "file": "AutoRetainer/Modules/Multi/MultiMode.cs",
+  "entries": [
+    {
+      "en": "[ARERRCMM] Character mismatch, expected {MultiMode.ExpectedCharacter}, but logged in on {Player.NameWithWorld}. Please report this to developer unless you have manually interfered with login process",
+      "zh": "[ARERRCMM] 角色不匹配，预期为 {MultiMode.ExpectedCharacter}，但当前登录的是 {Player.NameWithWorld}。除非你手动干预过登录过程，否则请将此事报告给开发者"
+    },
+    {
+      "en": "Multi mode disabled as it have detected duplicate login.",
+      "zh": "多开模式已停用，因为检测到重复登录。"
+    },
+    {
+      "en": "Your Auto Afk Switching Time option was incompatible with current AutoRetainer configuration and was set to (Never). This is not an error.",
+      "zh": "你的「自动AFK切换时间」选项与当前 AutoRetainer 配置不兼容，已设置为（永不）。这不是错误。"
+    },
+    {
+      "en": "Your Idling Camera AFK option was incompatible with current AutoRetainer configuration and was set to (Disabled). This is not an error.",
+      "zh": "你的「空闲摄像机AFK」选项与当前 AutoRetainer 配置不兼容，已设置为（禁用）。这不是错误。"
+    },
+    {
+      "en": "Multi Mode",
+      "zh": "多开模式"
+    },
+    {
+      "en": "Game shutdown down at {hexp}, click to cancel",
+      "zh": "游戏将于 {hexp} 关闭，点击取消"
+    },
+    {
+      "en": "Forced shutdown down at {hexp}, click to cancel",
+      "zh": "将于 {hexp} 强制关闭，点击取消"
+    },
+    {
+      "en": "Too many errors, current character is excluded.",
+      "zh": "错误过多，当前角色已被排除。"
+    },
+    {
+      "en": "Too many interaction errors, current character is excluded.",
+      "zh": "交互错误过多，当前角色已被排除。"
+    },
+    {
+      "en": "Unknown error. Character is excluded.",
+      "zh": "未知错误。角色已被排除。"
+    },
+    {
+      "en": "Fatal error. Please report this with logs.",
+      "zh": "致命错误。请连同日志一起报告此问题。"
+    },
+    {
+      "en": "AutoRetainer has detemined that you lack sufficient inventory space and no suitable cleanup method is found, therefore retainer processing was disabled.",
+      "zh": "AutoRetainer 判定你的背包空间不足，且未找到合适的清理方式，因此已停用雇员处理。"
+    },
+    {
+      "en": "Due to absence of retainer bell and failure to find workshop, character is excluded from processing retainers",
+      "zh": "由于缺少传唤铃且未能找到工房，该角色已被排除在雇员处理之外"
+    },
+    {
+      "en": "Preferred character has been reset",
+      "zh": "首选角色已被重置"
+    },
+    {
+      "en": "AutoRetainer is processing tasks",
+      "zh": "AutoRetainer 正在执行任务"
+    },
+    {
+      "en": "Currently in post-processing of character by {SchedulerMain.CharacterPostProcessLocked}",
+      "zh": "当前正在由 {SchedulerMain.CharacterPostProcessLocked} 对角色进行后处理"
+    },
+    {
+      "en": "Player is occupied",
+      "zh": "玩家正处于忙碌状态"
+    },
+    {
+      "en": "Targeted player is logged in",
+      "zh": "目标玩家已登录"
+    },
+    {
+      "en": "Would change character to {data?.NameWithWorldCensored ?? \"Logout\"}",
+      "zh": "将切换角色为 {data?.NameWithWorldCensored ?? \"Logout\"}"
+    },
+    {
+      "en": "Logout",
+      "zh": "登出"
+    },
+    {
+      "en": "Can not log in now",
+      "zh": "现在无法登录"
+    },
+    {
+      "en": "Character state validation failed, therefore retainer processing was disabled.\nAt home world: {atHomeWorld} (home: {Svc.ClientState.LocalPlayer.HomeWorld.ValueNullable?.Name}, current: {Svc.ClientState.LocalPlayer.CurrentWorld.ValueNullable?.Name})\nHas sufficient ventures: {sufficientVentures} (has: {Utils.GetVenturesAmount()}, needed: {data.GetNeededVentureAmount()})\nIs inventory free: {isInventoryFree} (slots available: {Utils.GetInventoryFreeSlotCount()}, needed {C.MultiMinInventorySlots}):\nIs bell reachable: {isBellReachable} ({Utils.GetReachableRetainerBell(true)})",
+      "zh": "角色状态校验失败，因此已停用雇员处理。\n在家乡服务器：{atHomeWorld}（家乡：{Svc.ClientState.LocalPlayer.HomeWorld.ValueNullable?.Name}，当前：{Svc.ClientState.LocalPlayer.CurrentWorld.ValueNullable?.Name}）\n探险任务数量充足：{sufficientVentures}（拥有：{Utils.GetVenturesAmount()}，需要：{data.GetNeededVentureAmount()}）\n背包空间充足：{isInventoryFree}（可用栏位：{Utils.GetInventoryFreeSlotCount()}，需要 {C.MultiMinInventorySlots}）：\n传唤铃可达：{isBellReachable}（{Utils.GetReachableRetainerBell(true)}）"
+    },
+    {
+      "en": "Autostart in {seconds}!",
+      "zh": "将在 {seconds} 秒后自动启动！"
+    },
+    {
+      "en": "Error during auto login: {error}",
+      "zh": "自动登录时出错：{error}"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+### 文件: AutoRetainer/Scheduler/Tasks/TaskRecursiveItemDiscard.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskRecursiveItemDiscard.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/21_TaskRecursiveItemDiscard.json
+仍是英文的字面量：
+- en: "{nameof(TaskRecursiveItemDiscard)} master task"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/21_TaskRecursivelyBuyFuel.json
+仍是英文的字面量：
+- en: "Finished purchasing Ceruleum Tanks"
+  调用: TryNotify  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskSelectRetainer.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskSelectRetainer.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/21_TaskSelectRetainer.json
+仍是英文的字面量：
+- en: "RetainerListHandlers.SelectRetainerByName({name})"
+  调用: <arrow>  比较语境: False
+- en: "Utils.TryGetCurrentRetainer"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskTeleportToProperty.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskTeleportToProperty.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/21_TaskTeleportToProperty.json
+仍是英文的字面量：
+- en: "TeleportTask: {isSubmersibleOperation} | Already in workshop"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Fail because already next to retainer bell"
+  调用: Debug  比较语境: False
+- en: "CanShared: {canShared}"
+  调用: Information  比较语境: False
+- en: "Teleport: fc=true, canShared={canShared}"
+  调用: Information  比较语境: False
+- en: "Teleport: fc=false, canShared={canShared}"
+  调用: Information  比较语境: False
+- en: "Simple Teleport: fc=true, canShared={canShared}"
+  调用: Information  比较语境: False
+- en: "Simple Teleport: fc=false, canShared={canShared}"
+  调用: Information  比较语境: False
+- en: "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging."
+  调用: Warning  比较语境: False
+- en: "Upon returning home, apartment not found. Aborting and retrying."
+  调用: Warning  比较语境: False
+- en: "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging."
+  调用: Warning  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Success, going to inn"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Success, fallback enqueue HET into house"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Success, fallback enqueue HET into apartment"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Failed, completely fell through logic"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Failed, already in house"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Success, enter house and skip teleport"
+  调用: Debug  比较语境: False
+- en: "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging."
+  调用: Warning  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Success, full sequence"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Simple failed, no property found"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Simple failed, already in house"
+  调用: Debug  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Simple success, enqueued HET"
+  调用: Debug  比较语境: False
+- en: "Logout while waiting to return to home; expecting DC travel. Aborting and waiting for relogging."
+  调用: Warning  比较语境: False
+- en: "TeleportTask: {isSubmersibleOperation} | Simple success, full sequence"
+  调用: Debug  比较语境: False

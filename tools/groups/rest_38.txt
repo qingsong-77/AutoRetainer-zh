@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs
+  期望字节数: 1891
+  git blob sha: 67b8e8e239294f3decedce3179873613b067b283
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskDeployOnBestExpVoyage.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskDeployOnBestExpVoyage.cs.json
+
+path: AutoRetainer/Services/AetherBagsManager.cs
+  期望字节数: 1844
+  git blob sha: 98397d891185c8d8b5ac267c61bbabe34ffcc5f0
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/AetherBagsManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\AetherBagsManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\AetherBagsManager.cs.json
+
+path: AutoRetainer/Services/IpcConfigValuesProvider.cs
+  期望字节数: 1805
+  git blob sha: bd3e8c5a1631b4851f24e819164a56e59501d9d5
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/IpcConfigValuesProvider.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\IpcConfigValuesProvider.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\IpcConfigValuesProvider.cs.json

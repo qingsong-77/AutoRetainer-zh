@@ -1,0 +1,20 @@
+path: AutoRetainer/Scheduler/Tasks/TaskVendorItems.cs
+  期望字节数: 4046
+  git blob sha: 6e4e4d09723f8ff06adafae9dc5168a4668c40ab
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskVendorItems.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskVendorItems.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskVendorItems.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskPickSubmarineRoute.cs
+  期望字节数: 3571
+  git blob sha: a1d1b1009a7041e7a2d0999ba478f9442dcba974
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskPickSubmarineRoute.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskPickSubmarineRoute.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskPickSubmarineRoute.cs.json
+
+path: AutoRetainer/Modules/Voyage/VoyageCalculator/Items.cs
+  期望字节数: 3541
+  git blob sha: 5d72d7e8b8f4b6f7a02b6773037698fc731ab1c4
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/VoyageCalculator/Items.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\VoyageCalculator\Items.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\VoyageCalculator\Items.cs.json

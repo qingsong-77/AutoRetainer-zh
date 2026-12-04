@@ -1,0 +1,13 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs",
+  "entries": [
+    {
+      "en": "Task enqueued: {nameof(TaskInteractWithNearestPanel)} interact={interact}",
+      "zh": "任务已入队：{nameof(TaskInteractWithNearestPanel)} 交互={interact}"
+    },
+    {
+      "en": "Due to failure to find workshop, character is excluded from processing deployables",
+      "zh": "由于未能找到工房，该角色已被排除在部署物处理之外"
+    }
+  ]
+}

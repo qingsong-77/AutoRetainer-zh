@@ -1,0 +1,6 @@
+path: AutoRetainer/Services/CabinetManager.cs
+  期望字节数: 9589
+  git blob sha: 61b9584b56f06aa2bf2a807a2145be6c7244e529
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/CabinetManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\CabinetManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\CabinetManager.cs.json

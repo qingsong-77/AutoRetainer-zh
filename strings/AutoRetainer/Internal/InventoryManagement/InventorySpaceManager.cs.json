@@ -1,0 +1,33 @@
+{
+  "file": "AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs",
+  "entries": [
+    {
+      "en": "Inventory {Task.InventoryType} is null",
+      "zh": "背包 {Task.InventoryType} 为空"
+    },
+    {
+      "en": "Item {Task} is protected and won't be sold.",
+      "zh": "物品 {Task} 受保护，不会被出售。"
+    },
+    {
+      "en": "Slot contains different item {ExcelItemHelper.GetName(slot.ItemId)}x{slot.Quantity}, should be {Task}",
+      "zh": "槽位内的物品不符：{ExcelItemHelper.GetName(slot.ItemId)}x{slot.Quantity}，应为 {Task}"
+    },
+    {
+      "en": "Could not find retainer inventory",
+      "zh": "找不到雇员背包"
+    },
+    {
+      "en": "AgentRetainer is not active",
+      "zh": "AgentRetainer 未处于激活状态"
+    },
+    {
+      "en": "> IMDry > Would sell slot {Task}",
+      "zh": "> IMDry > 将出售槽位 {Task}"
+    },
+    {
+      "en": "[{DateTime.Now}] Sold {Task} on {Data.Name}",
+      "zh": "[{DateTime.Now}] 已在 {Data.Name} 上出售 {Task}"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/ApiTest.cs
+  期望字节数: 1141
+  git blob sha: 2f23c3b0576a6523dece378785043ca1424572dd
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/ApiTest.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\ApiTest.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\ApiTest.cs.json
+
+path: AutoRetainer/Services/EventLogger.cs
+  期望字节数: 1112
+  git blob sha: 3deae3db981fdd8ee8980c3ac6ded59a91311640
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/EventLogger.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\EventLogger.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\EventLogger.cs.json
+
+path: VentureOverrideTest.cs
+  期望字节数: 1099
+  git blob sha: 1ab8d417d5658f39e6de8d831c63f88ad8b8f085
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/VentureOverrideTest.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\VentureOverrideTest.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\VentureOverrideTest.cs.json

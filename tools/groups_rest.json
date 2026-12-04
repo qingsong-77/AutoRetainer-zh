@@ -1,0 +1,854 @@
+[
+[
+{
+"path": "AutoRetainer/Helpers/Utils.cs",
+"size": 76665,
+"sha": "d324713b13e9050bd0696f82fbb9baab49569cc2"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Multi/MultiMode.cs",
+"size": 39747,
+"sha": "9cb687693fbc3267e87f6f253e6d33759e08829b"
+}
+],
+[
+{
+"path": "AutoRetainer/Helpers/Censor.cs",
+"size": 39665,
+"sha": "56ec47eb544343aab102eff848f4b66441e5e699"
+}
+],
+[
+{
+"path": "AutoRetainer/AutoRetainer.cs",
+"size": 36126,
+"sha": "69361b3b67f910c95322db44dfb22fea5b6f6e55"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageUtils.cs",
+"size": 28832,
+"sha": "b651b3a64166417c3081884fc16a7954695e86cd"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskEntrustDuplicates.cs",
+"size": 24357,
+"sha": "9920180b75fda76c6d15691a3097651638d6267b"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/GcHandin/GCContinuation.cs",
+"size": 22151,
+"sha": "9144eb74515cea76f1fb9de1408826bf74130c6d"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Handlers/RetainerHandlers.cs",
+"size": 21837,
+"sha": "eee53d4e52922989a3b7f7053912f7d67e17d501"
+}
+],
+[
+{
+"path": "AutoRetainer/Helpers/VentureUtils.cs",
+"size": 19111,
+"sha": "43cd2ce3df112d69243fa1c0c4fb7be19226bda3"
+}
+],
+[
+{
+"path": "AutoRetainer/Lang.cs",
+"size": 18716,
+"sha": "47f51e7f255f41fe9ff33d5cdef0d9f85658b65e"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/SchedulerMain.cs",
+"size": 17928,
+"sha": "f611a800b398c6a3c0f3f271f52fda43528f4d2e"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/Unlocks.cs",
+"size": 17368,
+"sha": "16f45c0140ff8b4af601f1ce6321d5ce88a29a8f"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/GcHandin/AutoGCHandin.cs",
+"size": 15065,
+"sha": "2e416d9939866d70034c47301a920ea03fb8e4b8"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageMain.cs",
+"size": 13972,
+"sha": "aef141bdeb0ca2bcde0cd421e065509c16ccca62"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskTeleportToProperty.cs",
+"size": 12222,
+"sha": "f9d2c06ac99a9ecfa436a3062728efb5c19739f0"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/Build.cs",
+"size": 11601,
+"sha": "87193b9c6c0fdfa40e1bfe7b1d29383db3f68e76"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/Sectors.cs",
+"size": 11439,
+"sha": "c3aae5fafa13d37d391a087a8bfc4221a628abea"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/BailoutManager.cs",
+"size": 11340,
+"sha": "a8ab233ec47c4597f221064f10789ce9732087b7"
+}
+],
+[
+{
+"path": "AutoRetainer/PluginData/Config.cs",
+"size": 11288,
+"sha": "dea96b338d001fb39931c6a1a68212c0166291c9"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageScheduler.cs",
+"size": 10771,
+"sha": "d21cd39afa2a3bffb50455f88010c3d1b79567ec"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Multi/TaskNeoHET.cs",
+"size": 10590,
+"sha": "12efa7e48ae0c3515ef4f0286505d8243cb6fef0"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/InventoryManagement/NpcSaleManager.cs",
+"size": 9949,
+"sha": "55ce438cf95c5d453e19194d70368c8bb356e40d"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/IPC.cs",
+"size": 9615,
+"sha": "753afd9ce0818d368a33ee9ad6e2fa774969eb0f"
+}
+],
+[
+{
+"path": "AutoRetainer/Services/CabinetManager.cs",
+"size": 9589,
+"sha": "61b9584b56f06aa2bf2a807a2145be6c7244e529"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/ContextMenuManager.cs",
+"size": 8256,
+"sha": "004f78661cb905cc50c010ad6943a557a6bf0474"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/Voyage.cs",
+"size": 8102,
+"sha": "30b8d281d2f5bab8f74993c3eaef5e0d22b7adc2"
+},
+{
+"path": "AutoRetainer/Modules/OfflineDataManager.cs",
+"size": 7672,
+"sha": "dbc72683d764d6202a73ce116792713c22406064"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskActivateSealSweetener.cs",
+"size": 6379,
+"sha": "d7a416cf7bd874726f8ba88c3879e6e756a389e6"
+},
+{
+"path": "AutoRetainer/Modules/QuickSellItems.cs",
+"size": 6285,
+"sha": "b598800c379c262568cef2962203b004c0fe5048"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/Memory.cs",
+"size": 6268,
+"sha": "a7790c7114e691da9efa0783a56c916246959088"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs",
+"size": 5719,
+"sha": "020d95e63005f96e9dbac5cf05791ce0508e6010"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs",
+"size": 5651,
+"sha": "6641bedb1608b00fe007282fa360c0d1eb12edfc"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperTasks.cs",
+"size": 5444,
+"sha": "4c16bb8ed01c0f9a3f156c6be4e59fc55d56aef2"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs",
+"size": 5310,
+"sha": "a061fc378533864788f0ff91b35751409305566d"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperScheduler.cs",
+"size": 4436,
+"sha": "c0a0e157e7f46377622762f81077febce1ce79ba"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs",
+"size": 4394,
+"sha": "e3eb8b06d9be6bb477055000476e81bc46e9f6be"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/MiniTA.cs",
+"size": 4374,
+"sha": "23f97a761aeb45fdab47233781884190ac41eb45"
+},
+{
+"path": "AutoRetainer/Modules/EzIPCManagers/IPC_PluginState.cs",
+"size": 4250,
+"sha": "49324fd0fa21687b4fc9b6a918b0bb8d594ca106"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs",
+"size": 4149,
+"sha": "1af6723cd15c9abb6de1aa056fe2fa88ebf494a1"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/FCPointsUpdater.cs",
+"size": 4130,
+"sha": "80185f2949e2c560128afa7477350050f9ecb9f1"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskRecursiveItemDiscard.cs",
+"size": 4082,
+"sha": "91b56a9477ce81c0f58892f03da397adb3474635"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskBuySealSweetener.cs",
+"size": 4058,
+"sha": "97fe8cd2f113a3596dd635a50ba8c69471a8b913"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskVendorItems.cs",
+"size": 4046,
+"sha": "6e4e4d09723f8ff06adafae9dc5168a4668c40ab"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskPickSubmarineRoute.cs",
+"size": 3571,
+"sha": "a1d1b1009a7041e7a2d0999ba478f9442dcba974"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/Items.cs",
+"size": 3541,
+"sha": "5d72d7e8b8f4b6f7a02b6773037698fc731ab1c4"
+}
+],
+[
+{
+"path": "AutoRetainer/Services/MirageManager.cs",
+"size": 3513,
+"sha": "a44365b1c8a1817666a02bac37b5205c879de001"
+},
+{
+"path": "AutoRetainer/Modules/Statistics/StatisticsManager.cs",
+"size": 3445,
+"sha": "1c9411e6c97c48bb6a1e28b7a242bae3c8f8a142"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskDesynthItems.cs",
+"size": 3359,
+"sha": "741567ca8ce6b4f62bd77ddc85b23712c580d664"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs",
+"size": 3208,
+"sha": "520116f2f3d13430f19b03c086d243d2033332f8"
+},
+{
+"path": "AutoRetainer/Modules/Multi/HouseEnterTask.cs",
+"size": 2660,
+"sha": "10e00d71f7f9a59d909055faff2f8668c870e6a0"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs",
+"size": 2586,
+"sha": "62eee3d6e336d9e337d5b2fb474dd8a9bd41a716"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs",
+"size": 2513,
+"sha": "b3b48dfa5bef5050287f9247ad47639fadf74f9d"
+},
+{
+"path": "AutoRetainer/Scheduler/ArtisanManager.cs",
+"size": 2453,
+"sha": "01b3926904cd82ea36712af82ade133416a730f2"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs",
+"size": 2429,
+"sha": "c2fa3afe53b6b11b7be2c1c1bd8b6d5c23e44f6e"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Handlers/RetainerListHandlers.cs",
+"size": 2193,
+"sha": "edcc0422b35a2840e504f67471a46f4c7bb74bb1"
+},
+{
+"path": "AutoRetainer/Modules/NotificationHandler.cs",
+"size": 2070,
+"sha": "f88e4275068b6b9483ad447b72581f2802d7c9b8"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnUnlockRoute.cs",
+"size": 2055,
+"sha": "1a59da7f74b1393bde43dade83586254cf8300eb"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/FPSManager.cs",
+"size": 1923,
+"sha": "5d728a62ed509c46a55c4beaf5f7fa2fe7152c2c"
+},
+{
+"path": "AutoRetainer/Internal/GameRetainerManager.cs",
+"size": 1909,
+"sha": "39f857bb80553567bf0f7f39351df4977791e710"
+},
+{
+"path": "AutoRetainer/Services/InnCutsceneSkip.cs",
+"size": 1895,
+"sha": "a290b5ebc707d9646a7a511bf858f32334ea2ec5"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs",
+"size": 1891,
+"sha": "67b8e8e239294f3decedce3179873613b067b283"
+},
+{
+"path": "AutoRetainer/Services/AetherBagsManager.cs",
+"size": 1844,
+"sha": "98397d891185c8d8b5ac267c61bbabe34ffcc5f0"
+},
+{
+"path": "AutoRetainer/Services/IpcConfigValuesProvider.cs",
+"size": 1805,
+"sha": "bd3e8c5a1631b4851f24e819164a56e59501d9d5"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskRepairAll.cs",
+"size": 1757,
+"sha": "22b37a9acb7c47b0e952bf2d257f17852c000dfe"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs",
+"size": 1742,
+"sha": "deee98c582e86fd67b941053da31942ea735399b"
+},
+{
+"path": "AutoRetainer/Helpers/ItemLevel.cs",
+"size": 1741,
+"sha": "a53fd9dadec31663fa63958721a2d601123feb18"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/FPSLimiter.cs",
+"size": 1707,
+"sha": "540ab2ab5104dec388ecb43396a39b49a27c35f2"
+},
+{
+"path": "AutoRetainer/Helpers/YesAlready.cs",
+"size": 1654,
+"sha": "cf8684f2d1b1b0dd87ea11fb3d2ddbaba7f12809"
+},
+{
+"path": "AutoRetainer/Services/AnomalyWindow.cs",
+"size": 1651,
+"sha": "349abd982651711e39a6cfd43fba78b9e8c64571"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Handlers/PlayerWorldHandlers.cs",
+"size": 1644,
+"sha": "d6f4e25b5984facad0ab58bfe8ee1377ff3f794c"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskOpenAllCoffers.cs",
+"size": 1632,
+"sha": "79d0959180d134a81f9c3eeeea5d4f2dbfcd1699"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskPostprocessCharacterIPC.cs",
+"size": 1611,
+"sha": "b31667e603bb7426ee5d136e214125a178aa174f"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskPostprocessRetainerIPC.cs",
+"size": 1582,
+"sha": "95208dbbebd976451f349bfc322103cb510c6d88"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskWithdrawGil.cs",
+"size": 1579,
+"sha": "91a5d42ff1a158ca6b8e1346b68a3090352dc850"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/SubmarineExplorationPretty.cs",
+"size": 1578,
+"sha": "f9b4b78d86538601e84d2fdc3aff23fb78023308"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Shutdown.cs",
+"size": 1528,
+"sha": "b2cacbbdacf02fb95014194a0be23cd87a5ef9d6"
+},
+{
+"path": "AutoRetainer/UiHelpers/ReaderFreeCompanyCreditShop.cs",
+"size": 1527,
+"sha": "a110961b381d8741b1946766fc0fa6950a75e849"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskInteractWithNearestBell.cs",
+"size": 1449,
+"sha": "6b46412095740a789f1ac89df2565276b1150a0b"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskDepositGil.cs",
+"size": 1418,
+"sha": "35639829c74c5f3cebd6997f33c27e03abf95b5a"
+},
+{
+"path": "AutoRetainer/Internal/FFXIVInstanceMonitor.cs",
+"size": 1407,
+"sha": "ad2ec0e263d9b0ce99fca61ca84ca02089f93ba9"
+},
+{
+"path": "AutoRetainer/Modules/Safety.cs",
+"size": 1401,
+"sha": "18e638e0116f3c704aef091b11d92ad74858c497"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/NewYesAlreadyManager.cs",
+"size": 1395,
+"sha": "c72e927238e13177c3054279803bde3a6e9b1235"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs",
+"size": 1367,
+"sha": "a6aa376c814b2f04d0b2b996c3af11b039f2826c"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExploration.cs",
+"size": 1356,
+"sha": "6bbcb43af147aead62ab29d77a3cb98f588e6e35"
+}
+],
+[
+{
+"path": "AutoRetainer/Global.cs",
+"size": 1332,
+"sha": "8a9c057d02b6e11e1ab153e751309342d974148d"
+},
+{
+"path": "AutoRetainer/Services/AddonWatcher.cs",
+"size": 1331,
+"sha": "ee4f8fb8b97e48d959162690211677d09b6457f5"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskCleanupUi.cs",
+"size": 1319,
+"sha": "54f97dd17ce71d9031d2cbc360d821fa0062d605"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskChangeComponents.cs",
+"size": 1315,
+"sha": "5632222c03461793120c1e7b53dfe4800ba4017e"
+},
+{
+"path": "AutoRetainer/Services/!AutoRetainerServiceManager.cs",
+"size": 1174,
+"sha": "25264de16200688b71f8d146b0f8b7a11c24eb1a"
+},
+{
+"path": "AutoRetainer/Modules/TextAdvanceManager.cs",
+"size": 1161,
+"sha": "49a9bdda02533ea0c953b12cd5365b9947ff0c1d"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/ApiTest.cs",
+"size": 1141,
+"sha": "2f23c3b0576a6523dece378785043ca1424572dd"
+},
+{
+"path": "AutoRetainer/Services/EventLogger.cs",
+"size": 1112,
+"sha": "3deae3db981fdd8ee8980c3ac6ded59a91311640"
+},
+{
+"path": "VentureOverrideTest.cs",
+"size": 1099,
+"sha": "1ab8d417d5658f39e6de8d831c63f88ad8b8f085"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/GcHandin/ReaderGrandCompanyExchange.cs",
+"size": 1086,
+"sha": "64ed664feaf53f138a11f9f422078865c621e04e"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskAssignFieldExploration.cs",
+"size": 1072,
+"sha": "6e9cc38cd0b1a548349599335b2eaa0bd764e560"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnPointPlan.cs",
+"size": 1070,
+"sha": "77165c629fafbc2cce9c3398971da9473cb4a82a"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/PriorityManager.cs",
+"size": 1049,
+"sha": "edca6082abfdf71f97041d3d464a304f1957686d"
+},
+{
+"path": "AutoRetainer/Services/WorkstationMonitor.cs",
+"size": 1019,
+"sha": "0aee453641838d77f53ab3f626e24fb4fc3bad15"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskReassignVenture.cs",
+"size": 985,
+"sha": "d49e8e00b401e9f17993c2eb99cd9a2cafca0a8e"
+}
+],
+[
+{
+"path": "AutoRetainer/Helpers/HousingUtils.cs",
+"size": 980,
+"sha": "4001c21304a536d142624c527a4cfcd62591c5b8"
+},
+{
+"path": "AutoRetainer/Modules/Statistics/StatisticsFileWrapper.cs",
+"size": 956,
+"sha": "2c650c25f3fe2408f4eb348382b867d7b35867f6"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExplorationDetail.cs",
+"size": 937,
+"sha": "8bc2594998b07f8915eaccca83d3eb157093e876"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskFinalizeVessel.cs",
+"size": 920,
+"sha": "2e348c3fd790c37239fadeb3b5c8b3330ff48c00"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskDeployAndSkipCutscene.cs",
+"size": 913,
+"sha": "f3e4ee8457894dbd13ed35598acdb1ac3fad4e0c"
+},
+{
+"path": "AutoRetainer/Services/TitleScreenButton.cs",
+"size": 900,
+"sha": "9df15e720e69cfeeeb9396429f2365a0b3ca6fa0"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentComponentsChange.cs",
+"size": 888,
+"sha": "0056dc681ff319f91f76017d155412469ba53aa9"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskAssignQuickVenture.cs",
+"size": 879,
+"sha": "b7d00c7811583f9c4efc7cd056d1f4fd5f178ac8"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskCollectVenture.cs",
+"size": 787,
+"sha": "04eca28594ec67c72efb9bf5d3e0a44390219e34"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/InventoryManagement/SellSlotTask.cs",
+"size": 698,
+"sha": "cc6973d1dfa66e82075a028e340289f355cba0be"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentRepair.cs",
+"size": 654,
+"sha": "b98f550f40c0a711472a236602ee4ff50492b96a"
+},
+{
+"path": "AutoRetainer/Modules/EzIPCManagers/IPC_GCContinuation.cs",
+"size": 638,
+"sha": "b2eeca0be8e79bc670ae30e64b036f30c56e9ec8"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/ReaderRetainerItemTransferList.cs",
+"size": 614,
+"sha": "b4d23841e1ccefdc16e1b076324d3bae93ee011f"
+},
+{
+"path": "AutoRetainer/Modules/Statistics/StatisticsRecord.cs",
+"size": 608,
+"sha": "cadb3a4e4d43996d182e69ca04b4f8d8f4822efd"
+},
+{
+"path": "AutoRetainer/UiHelpers/FreeCompanyCreditShop.cs",
+"size": 607,
+"sha": "08d7a8740b4f5692e6673fb6f331825ffdf7a4c6"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Readers/ReaderSubmarineExplorationMapSelect.cs",
+"size": 606,
+"sha": "9f70544cff7f6b2c891af14e9d3fa1ec69335f70"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskRedeployVessel.cs",
+"size": 605,
+"sha": "f7b424dce8a34d01c8a1a097b52a0c9af214e35e"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/VoyageCalculator/ListComparer.cs",
+"size": 587,
+"sha": "df80f07d99f4b1a9af1e30be2a986ec1ea2ec51c"
+}
+],
+[
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskSelectRetainer.cs",
+"size": 515,
+"sha": "89440eb2d92ffb48ae62a38932515831fe631c61"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskWaitSelectString.cs",
+"size": 474,
+"sha": "fb8c39449802419408b9a08a37ef8f0536f1052f"
+},
+{
+"path": "AutoRetainer/Services/PluginTerminator.cs",
+"size": 471,
+"sha": "9416ad36112b47a97977ccf4ef21a7ae8c01abcf"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskContinueHET.cs",
+"size": 421,
+"sha": "adbeafa6cef7aa13aa41fd3c8994e24e66f3757e"
+},
+{
+"path": "AutoRetainer/Modules/GcHandin/GCExpertEntry.cs",
+"size": 416,
+"sha": "e907fd56c6900c7a09398a13d76b11e15814907a"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskSelectVesselByName.cs",
+"size": 409,
+"sha": "e789bd18e02f939691f8dc0d80e126919db3cbfb"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/GcHandin/ReaderGrandCompanySupplyList.cs",
+"size": 395,
+"sha": "d652431fcc9bb5f0a6ee11728164d6252456b849"
+},
+{
+"path": "AutoRetainer/Services/DataMigrator.cs",
+"size": 348,
+"sha": "59284f8bb034c021ba9bcd0f1a8ae25cf1ddf082"
+},
+{
+"path": "AutoRetainer/Scheduler/Handlers/GenericHandlers.cs",
+"size": 342,
+"sha": "a133177361643f29f0454508ce912ae6be947790"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Statistics/StatisticsFile.cs",
+"size": 326,
+"sha": "ad1fa2763807564e9fc0f1e132af2e9b594a526d"
+},
+{
+"path": "AutoRetainer/Helpers/FancyVentureCacheEntry.cs",
+"size": 305,
+"sha": "973114b5b120770876f5392ff073b299c5102479"
+},
+{
+"path": "AutoRetainer/Scheduler/Tasks/TaskWait.cs",
+"size": 305,
+"sha": "4288dca93a727ab8e257a46374b7aec8fb53500e"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskQuitMenu.cs",
+"size": 279,
+"sha": "e1095ac9b29126fdecb30a510a584866364de6fb"
+},
+{
+"path": "AutoRetainer/Internal/AirshipExplorationInputData.cs",
+"size": 268,
+"sha": "ef000b133c44b0279f36fdd4c1179f70b4871ea4"
+},
+{
+"path": "AutoRetainer/Modules/GcHandin/AutoGCHandinUI.cs",
+"size": 250,
+"sha": "c95f5a449032a10a415d59f4695665bc280284c0"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/InventoryManagement/RetainerItemCommand.cs",
+"size": 238,
+"sha": "0929267999b9d12ae2bb9550c586c484dd51ce43"
+},
+{
+"path": "AutoRetainer/Modules/EzIPCManagers/EzIPCManager.cs",
+"size": 196,
+"sha": "2d4caeab569330188ca5fa6046e90b7c0b548346"
+},
+{
+"path": "AutoRetainer/Internal/AirshipExplorationInputData2.cs",
+"size": 194,
+"sha": "50e45969495a0917c53be9be472be93f207d00a0"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/GcHandin/GCHandinInterruptedException.cs",
+"size": 189,
+"sha": "ac8032db18143eff5785cf9242cfafb62ba38a1c"
+},
+{
+"path": "AutoRetainer/Internal/AirshipExplorationInputData3.cs",
+"size": 162,
+"sha": "533c14cebc1cfd704708a79b1a10647c02e4ff53"
+},
+{
+"path": "AutoRetainer/Modules/Statistics/StatisticsData.cs",
+"size": 143,
+"sha": "a24f44735f2bebadead6b704641a550ef5a04348"
+}
+],
+[
+{
+"path": "AutoRetainer/Modules/Voyage/PanelType.cs",
+"size": 125,
+"sha": "dae2908c0eb2e36d17a3f142f27e2bb2ea433a1b"
+},
+{
+"path": "AutoRetainer/Modules/Voyage/Tasks/TaskEnterMenu.cs",
+"size": 113,
+"sha": "dd0053ed79488c16741a8826bd52089fcac3a9b3"
+},
+{
+"path": "AutoRetainer/Scheduler/TaskType.cs",
+"size": 113,
+"sha": "2234e711f214848aa2305e6658ffa6ca5364116b"
+}
+],
+[
+{
+"path": "AutoRetainer/Internal/RelogReason.cs",
+"size": 108,
+"sha": "f3785793607d9b2d8d17ad9987a82a5930267256"
+},
+{
+"path": "AutoRetainer/Modules/GcHandin/GCInfo.cs",
+"size": 98,
+"sha": "e8c78678ec3c6ceafd5eae2743cb4bbf328d2ff2"
+},
+{
+"path": "AutoRetainer/Internal/VoyageType.cs",
+"size": 89,
+"sha": "736fa34657d2101f9f8cf749367280221d71e8fa"
+}
+]
+]

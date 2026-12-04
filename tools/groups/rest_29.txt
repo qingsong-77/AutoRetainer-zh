@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs
+  期望字节数: 5310
+  git blob sha: a061fc378533864788f0ff91b35751409305566d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskCalculateAndPickBestExpRoute.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskCalculateAndPickBestExpRoute.cs.json
+
+path: AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperScheduler.cs
+  期望字节数: 4436
+  git blob sha: c0a0e157e7f46377622762f81077febce1ce79ba
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperScheduler.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\PartSwapper\PartSwapperScheduler.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\PartSwapper\PartSwapperScheduler.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs
+  期望字节数: 4394
+  git blob sha: e3eb8b06d9be6bb477055000476e81bc46e9f6be
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskDeliverItems.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskDeliverItems.cs.json

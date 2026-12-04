@@ -1,0 +1,1030 @@
+{
+".editorconfig": {
+"sha": "f873cf53e50b1a8b82dd876ef630196940bebda5",
+"size": 97
+},
+".gitattributes": {
+"sha": "4cab1f4d267628ab5f4f7c14b1b64a9d4b032409",
+"size": 85
+},
+".github/FUNDING.yml": {
+"sha": "24a6d8b4b8a52a04f5d68c8dcef8b0b6bb7b8f75",
+"size": 121
+},
+".github/workflows/Trigger Update Metadata.yml": {
+"sha": "4fd6eadb7d41a61bba16920b71a55c93c7181b6d",
+"size": 232
+},
+".gitignore": {
+"sha": "865502534d1be86df9564df7104c19c1eb40912d",
+"size": 6977
+},
+".gitmodules": {
+"sha": "45d4145a4d156d0aa2e8b08061833ca2baf289d2",
+"size": 940
+},
+"AutoRetainer.sln": {
+"sha": "142e7a4e5fbfd89fb29725d67091f14e659bd30e",
+"size": 10564
+},
+"AutoRetainer/AutoRetainer.cs": {
+"sha": "69361b3b67f910c95322db44dfb22fea5b6f6e55",
+"size": 36126
+},
+"AutoRetainer/AutoRetainer.csproj": {
+"sha": "67cf63bd8e4ffb5d39d41f1c0ee250a093973a4f",
+"size": 7289
+},
+"AutoRetainer/AutoRetainer.json": {
+"sha": "4ec6fc1dde2ea96e6a455f00ebe9cd614f606e25",
+"size": 498
+},
+"AutoRetainer/BannedSymbols.txt": {
+"sha": "45ca0afb58a6616d409b96c534c714a9f3065d67",
+"size": 117
+},
+"AutoRetainer/Global.cs": {
+"sha": "8a9c057d02b6e11e1ab153e751309342d974148d",
+"size": 1332
+},
+"AutoRetainer/Helpers/Censor.cs": {
+"sha": "56ec47eb544343aab102eff848f4b66441e5e699",
+"size": 39665
+},
+"AutoRetainer/Helpers/FancyVentureCacheEntry.cs": {
+"sha": "973114b5b120770876f5392ff073b299c5102479",
+"size": 305
+},
+"AutoRetainer/Helpers/HousingUtils.cs": {
+"sha": "4001c21304a536d142624c527a4cfcd62591c5b8",
+"size": 980
+},
+"AutoRetainer/Helpers/ItemLevel.cs": {
+"sha": "a53fd9dadec31663fa63958721a2d601123feb18",
+"size": 1741
+},
+"AutoRetainer/Helpers/Utils.cs": {
+"sha": "d324713b13e9050bd0696f82fbb9baab49569cc2",
+"size": 76665
+},
+"AutoRetainer/Helpers/VentureUtils.cs": {
+"sha": "43cd2ce3df112d69243fa1c0c4fb7be19226bda3",
+"size": 19111
+},
+"AutoRetainer/Helpers/YesAlready.cs": {
+"sha": "cf8684f2d1b1b0dd87ea11fb3d2ddbaba7f12809",
+"size": 1654
+},
+"AutoRetainer/Internal/AirshipExplorationInputData.cs": {
+"sha": "ef000b133c44b0279f36fdd4c1179f70b4871ea4",
+"size": 268
+},
+"AutoRetainer/Internal/AirshipExplorationInputData2.cs": {
+"sha": "50e45969495a0917c53be9be472be93f207d00a0",
+"size": 194
+},
+"AutoRetainer/Internal/AirshipExplorationInputData3.cs": {
+"sha": "533c14cebc1cfd704708a79b1a10647c02e4ff53",
+"size": 162
+},
+"AutoRetainer/Internal/ContextMenuManager.cs": {
+"sha": "004f78661cb905cc50c010ad6943a557a6bf0474",
+"size": 8256
+},
+"AutoRetainer/Internal/FFXIVInstanceMonitor.cs": {
+"sha": "ad2ec0e263d9b0ce99fca61ca84ca02089f93ba9",
+"size": 1407
+},
+"AutoRetainer/Internal/GameRetainerManager.cs": {
+"sha": "39f857bb80553567bf0f7f39351df4977791e710",
+"size": 1909
+},
+"AutoRetainer/Internal/InventoryManagement/InventorySpaceManager.cs": {
+"sha": "6641bedb1608b00fe007282fa360c0d1eb12edfc",
+"size": 5651
+},
+"AutoRetainer/Internal/InventoryManagement/NpcSaleManager.cs": {
+"sha": "55ce438cf95c5d453e19194d70368c8bb356e40d",
+"size": 9949
+},
+"AutoRetainer/Internal/InventoryManagement/RetainerItemCommand.cs": {
+"sha": "0929267999b9d12ae2bb9550c586c484dd51ce43",
+"size": 238
+},
+"AutoRetainer/Internal/InventoryManagement/SellSlotTask.cs": {
+"sha": "cc6973d1dfa66e82075a028e340289f355cba0be",
+"size": 698
+},
+"AutoRetainer/Internal/Memory.cs": {
+"sha": "a7790c7114e691da9efa0783a56c916246959088",
+"size": 6268
+},
+"AutoRetainer/Internal/ReaderRetainerItemTransferList.cs": {
+"sha": "b4d23841e1ccefdc16e1b076324d3bae93ee011f",
+"size": 614
+},
+"AutoRetainer/Internal/RelogReason.cs": {
+"sha": "f3785793607d9b2d8d17ad9987a82a5930267256",
+"size": 108
+},
+"AutoRetainer/Internal/VoyageType.cs": {
+"sha": "736fa34657d2101f9f8cf749367280221d71e8fa",
+"size": 89
+},
+"AutoRetainer/Lang.cs": {
+"sha": "47f51e7f255f41fe9ff33d5cdef0d9f85658b65e",
+"size": 18716
+},
+"AutoRetainer/Modules/ApiTest.cs": {
+"sha": "2f23c3b0576a6523dece378785043ca1424572dd",
+"size": 1141
+},
+"AutoRetainer/Modules/BailoutManager.cs": {
+"sha": "a8ab233ec47c4597f221064f10789ce9732087b7",
+"size": 11340
+},
+"AutoRetainer/Modules/EzIPCManagers/EzIPCManager.cs": {
+"sha": "2d4caeab569330188ca5fa6046e90b7c0b548346",
+"size": 196
+},
+"AutoRetainer/Modules/EzIPCManagers/IPC_GCContinuation.cs": {
+"sha": "b2eeca0be8e79bc670ae30e64b036f30c56e9ec8",
+"size": 638
+},
+"AutoRetainer/Modules/EzIPCManagers/IPC_PluginState.cs": {
+"sha": "49324fd0fa21687b4fc9b6a918b0bb8d594ca106",
+"size": 4250
+},
+"AutoRetainer/Modules/FCPointsUpdater.cs": {
+"sha": "80185f2949e2c560128afa7477350050f9ecb9f1",
+"size": 4130
+},
+"AutoRetainer/Modules/FPSLimiter.cs": {
+"sha": "540ab2ab5104dec388ecb43396a39b49a27c35f2",
+"size": 1707
+},
+"AutoRetainer/Modules/FPSManager.cs": {
+"sha": "5d728a62ed509c46a55c4beaf5f7fa2fe7152c2c",
+"size": 1923
+},
+"AutoRetainer/Modules/GcHandin/AutoGCHandin.cs": {
+"sha": "2e416d9939866d70034c47301a920ea03fb8e4b8",
+"size": 15065
+},
+"AutoRetainer/Modules/GcHandin/AutoGCHandinUI.cs": {
+"sha": "c95f5a449032a10a415d59f4695665bc280284c0",
+"size": 250
+},
+"AutoRetainer/Modules/GcHandin/GCContinuation.cs": {
+"sha": "9144eb74515cea76f1fb9de1408826bf74130c6d",
+"size": 22151
+},
+"AutoRetainer/Modules/GcHandin/GCExpertEntry.cs": {
+"sha": "e907fd56c6900c7a09398a13d76b11e15814907a",
+"size": 416
+},
+"AutoRetainer/Modules/GcHandin/GCHandinInterruptedException.cs": {
+"sha": "ac8032db18143eff5785cf9242cfafb62ba38a1c",
+"size": 189
+},
+"AutoRetainer/Modules/GcHandin/GCInfo.cs": {
+"sha": "e8c78678ec3c6ceafd5eae2743cb4bbf328d2ff2",
+"size": 98
+},
+"AutoRetainer/Modules/GcHandin/ReaderGrandCompanyExchange.cs": {
+"sha": "64ed664feaf53f138a11f9f422078865c621e04e",
+"size": 1086
+},
+"AutoRetainer/Modules/GcHandin/ReaderGrandCompanySupplyList.cs": {
+"sha": "d652431fcc9bb5f0a6ee11728164d6252456b849",
+"size": 395
+},
+"AutoRetainer/Modules/IPC.cs": {
+"sha": "753afd9ce0818d368a33ee9ad6e2fa774969eb0f",
+"size": 9615
+},
+"AutoRetainer/Modules/MiniTA.cs": {
+"sha": "23f97a761aeb45fdab47233781884190ac41eb45",
+"size": 4374
+},
+"AutoRetainer/Modules/Multi/HouseEnterTask.cs": {
+"sha": "10e00d71f7f9a59d909055faff2f8668c870e6a0",
+"size": 2660
+},
+"AutoRetainer/Modules/Multi/MultiMode.cs": {
+"sha": "9cb687693fbc3267e87f6f253e6d33759e08829b",
+"size": 39747
+},
+"AutoRetainer/Modules/Multi/TaskNeoHET.cs": {
+"sha": "12efa7e48ae0c3515ef4f0286505d8243cb6fef0",
+"size": 10590
+},
+"AutoRetainer/Modules/NewYesAlreadyManager.cs": {
+"sha": "c72e927238e13177c3054279803bde3a6e9b1235",
+"size": 1395
+},
+"AutoRetainer/Modules/NotificationHandler.cs": {
+"sha": "f88e4275068b6b9483ad447b72581f2802d7c9b8",
+"size": 2070
+},
+"AutoRetainer/Modules/OfflineDataManager.cs": {
+"sha": "dbc72683d764d6202a73ce116792713c22406064",
+"size": 7672
+},
+"AutoRetainer/Modules/PriorityManager.cs": {
+"sha": "edca6082abfdf71f97041d3d464a304f1957686d",
+"size": 1049
+},
+"AutoRetainer/Modules/QuickSellItems.cs": {
+"sha": "b598800c379c262568cef2962203b004c0fe5048",
+"size": 6285
+},
+"AutoRetainer/Modules/Safety.cs": {
+"sha": "18e638e0116f3c704aef091b11d92ad74858c497",
+"size": 1401
+},
+"AutoRetainer/Modules/Shutdown.cs": {
+"sha": "b2cacbbdacf02fb95014194a0be23cd87a5ef9d6",
+"size": 1528
+},
+"AutoRetainer/Modules/Statistics/StatisticsData.cs": {
+"sha": "a24f44735f2bebadead6b704641a550ef5a04348",
+"size": 143
+},
+"AutoRetainer/Modules/Statistics/StatisticsFile.cs": {
+"sha": "ad1fa2763807564e9fc0f1e132af2e9b594a526d",
+"size": 326
+},
+"AutoRetainer/Modules/Statistics/StatisticsFileWrapper.cs": {
+"sha": "2c650c25f3fe2408f4eb348382b867d7b35867f6",
+"size": 956
+},
+"AutoRetainer/Modules/Statistics/StatisticsManager.cs": {
+"sha": "1c9411e6c97c48bb6a1e28b7a242bae3c8f8a142",
+"size": 3445
+},
+"AutoRetainer/Modules/Statistics/StatisticsRecord.cs": {
+"sha": "cadb3a4e4d43996d182e69ca04b4f8d8f4822efd",
+"size": 608
+},
+"AutoRetainer/Modules/TextAdvanceManager.cs": {
+"sha": "49a9bdda02533ea0c953b12cd5365b9947ff0c1d",
+"size": 1161
+},
+"AutoRetainer/Modules/Voyage/PanelType.cs": {
+"sha": "dae2908c0eb2e36d17a3f142f27e2bb2ea433a1b",
+"size": 125
+},
+"AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperScheduler.cs": {
+"sha": "c0a0e157e7f46377622762f81077febce1ce79ba",
+"size": 4436
+},
+"AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperTasks.cs": {
+"sha": "4c16bb8ed01c0f9a3f156c6be4e59fc55d56aef2",
+"size": 5444
+},
+"AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs": {
+"sha": "520116f2f3d13430f19b03c086d243d2033332f8",
+"size": 3208
+},
+"AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExploration.cs": {
+"sha": "6bbcb43af147aead62ab29d77a3cb98f588e6e35",
+"size": 1356
+},
+"AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExplorationDetail.cs": {
+"sha": "8bc2594998b07f8915eaccca83d3eb157093e876",
+"size": 937
+},
+"AutoRetainer/Modules/Voyage/Readers/ReaderSubmarineExplorationMapSelect.cs": {
+"sha": "9f70544cff7f6b2c891af14e9d3fa1ec69335f70",
+"size": 606
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs": {
+"sha": "a061fc378533864788f0ff91b35751409305566d",
+"size": 5310
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskChangeComponents.cs": {
+"sha": "5632222c03461793120c1e7b53dfe4800ba4017e",
+"size": 1315
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskContinueHET.cs": {
+"sha": "adbeafa6cef7aa13aa41fd3c8994e24e66f3757e",
+"size": 421
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskDeployAndSkipCutscene.cs": {
+"sha": "f3e4ee8457894dbd13ed35598acdb1ac3fad4e0c",
+"size": 913
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs": {
+"sha": "67b8e8e239294f3decedce3179873613b067b283",
+"size": 1891
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnPointPlan.cs": {
+"sha": "77165c629fafbc2cce9c3398971da9473cb4a82a",
+"size": 1070
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnUnlockRoute.cs": {
+"sha": "1a59da7f74b1393bde43dade83586254cf8300eb",
+"size": 2055
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskEnterMenu.cs": {
+"sha": "dd0053ed79488c16741a8826bd52089fcac3a9b3",
+"size": 113
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskFinalizeVessel.cs": {
+"sha": "2e348c3fd790c37239fadeb3b5c8b3330ff48c00",
+"size": 920
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentComponentsChange.cs": {
+"sha": "0056dc681ff319f91f76017d155412469ba53aa9",
+"size": 888
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskIntelligentRepair.cs": {
+"sha": "b98f550f40c0a711472a236602ee4ff50492b96a",
+"size": 654
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs": {
+"sha": "a6aa376c814b2f04d0b2b996c3af11b039f2826c",
+"size": 1367
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskPickSubmarineRoute.cs": {
+"sha": "a1d1b1009a7041e7a2d0999ba478f9442dcba974",
+"size": 3571
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskQuitMenu.cs": {
+"sha": "e1095ac9b29126fdecb30a510a584866364de6fb",
+"size": 279
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs": {
+"sha": "62eee3d6e336d9e337d5b2fb474dd8a9bd41a716",
+"size": 2586
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskRedeployVessel.cs": {
+"sha": "f7b424dce8a34d01c8a1a097b52a0c9af214e35e",
+"size": 605
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskRepairAll.cs": {
+"sha": "22b37a9acb7c47b0e952bf2d257f17852c000dfe",
+"size": 1757
+},
+"AutoRetainer/Modules/Voyage/Tasks/TaskSelectVesselByName.cs": {
+"sha": "e789bd18e02f939691f8dc0d80e126919db3cbfb",
+"size": 409
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/Build.cs": {
+"sha": "87193b9c6c0fdfa40e1bfe7b1d29383db3f68e76",
+"size": 11601
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs": {
+"sha": "020d95e63005f96e9dbac5cf05791ce0508e6010",
+"size": 5719
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs": {
+"sha": "c2fa3afe53b6b11b7be2c1c1bd8b6d5c23e44f6e",
+"size": 2429
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/Items.cs": {
+"sha": "5d72d7e8b8f4b6f7a02b6773037698fc731ab1c4",
+"size": 3541
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/ListComparer.cs": {
+"sha": "df80f07d99f4b1a9af1e30be2a986ec1ea2ec51c",
+"size": 587
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/README.md": {
+"sha": "13e1f0b7f5e94a92f57333482a1fb62b00d9c0ce",
+"size": 1197
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/Sectors.cs": {
+"sha": "c3aae5fafa13d37d391a087a8bfc4221a628abea",
+"size": 11439
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/SubmarineExplorationPretty.cs": {
+"sha": "f9b4b78d86538601e84d2fdc3aff23fb78023308",
+"size": 1578
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/Unlocks.cs": {
+"sha": "16f45c0140ff8b4af601f1ce6321d5ce88a29a8f",
+"size": 17368
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/Voyage.cs": {
+"sha": "30b8d281d2f5bab8f74993c3eaef5e0d22b7adc2",
+"size": 8102
+},
+"AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs": {
+"sha": "deee98c582e86fd67b941053da31942ea735399b",
+"size": 1742
+},
+"AutoRetainer/Modules/Voyage/VoyageMain.cs": {
+"sha": "aef141bdeb0ca2bcde0cd421e065509c16ccca62",
+"size": 13972
+},
+"AutoRetainer/Modules/Voyage/VoyageScheduler.cs": {
+"sha": "d21cd39afa2a3bffb50455f88010c3d1b79567ec",
+"size": 10771
+},
+"AutoRetainer/Modules/Voyage/VoyageUtils.cs": {
+"sha": "b651b3a64166417c3081884fc16a7954695e86cd",
+"size": 28832
+},
+"AutoRetainer/PluginData/Config.cs": {
+"sha": "dea96b338d001fb39931c6a1a68212c0166291c9",
+"size": 11288
+},
+"AutoRetainer/Scheduler/ArtisanManager.cs": {
+"sha": "01b3926904cd82ea36712af82ade133416a730f2",
+"size": 2453
+},
+"AutoRetainer/Scheduler/Handlers/GenericHandlers.cs": {
+"sha": "a133177361643f29f0454508ce912ae6be947790",
+"size": 342
+},
+"AutoRetainer/Scheduler/Handlers/PlayerWorldHandlers.cs": {
+"sha": "d6f4e25b5984facad0ab58bfe8ee1377ff3f794c",
+"size": 1644
+},
+"AutoRetainer/Scheduler/Handlers/RetainerHandlers.cs": {
+"sha": "eee53d4e52922989a3b7f7053912f7d67e17d501",
+"size": 21837
+},
+"AutoRetainer/Scheduler/Handlers/RetainerListHandlers.cs": {
+"sha": "edcc0422b35a2840e504f67471a46f4c7bb74bb1",
+"size": 2193
+},
+"AutoRetainer/Scheduler/SchedulerMain.cs": {
+"sha": "f611a800b398c6a3c0f3f271f52fda43528f4d2e",
+"size": 17928
+},
+"AutoRetainer/Scheduler/TaskType.cs": {
+"sha": "2234e711f214848aa2305e6658ffa6ca5364116b",
+"size": 113
+},
+"AutoRetainer/Scheduler/Tasks/TaskActivateSealSweetener.cs": {
+"sha": "d7a416cf7bd874726f8ba88c3879e6e756a389e6",
+"size": 6379
+},
+"AutoRetainer/Scheduler/Tasks/TaskAssignFieldExploration.cs": {
+"sha": "6e9cc38cd0b1a548349599335b2eaa0bd764e560",
+"size": 1072
+},
+"AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs": {
+"sha": "b3b48dfa5bef5050287f9247ad47639fadf74f9d",
+"size": 2513
+},
+"AutoRetainer/Scheduler/Tasks/TaskAssignQuickVenture.cs": {
+"sha": "b7d00c7811583f9c4efc7cd056d1f4fd5f178ac8",
+"size": 879
+},
+"AutoRetainer/Scheduler/Tasks/TaskBuySealSweetener.cs": {
+"sha": "97fe8cd2f113a3596dd635a50ba8c69471a8b913",
+"size": 4058
+},
+"AutoRetainer/Scheduler/Tasks/TaskCleanupUi.cs": {
+"sha": "54f97dd17ce71d9031d2cbc360d821fa0062d605",
+"size": 1319
+},
+"AutoRetainer/Scheduler/Tasks/TaskCollectVenture.cs": {
+"sha": "04eca28594ec67c72efb9bf5d3e0a44390219e34",
+"size": 787
+},
+"AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs": {
+"sha": "e3eb8b06d9be6bb477055000476e81bc46e9f6be",
+"size": 4394
+},
+"AutoRetainer/Scheduler/Tasks/TaskDepositGil.cs": {
+"sha": "35639829c74c5f3cebd6997f33c27e03abf95b5a",
+"size": 1418
+},
+"AutoRetainer/Scheduler/Tasks/TaskDesynthItems.cs": {
+"sha": "741567ca8ce6b4f62bd77ddc85b23712c580d664",
+"size": 3359
+},
+"AutoRetainer/Scheduler/Tasks/TaskEntrustDuplicates.cs": {
+"sha": "9920180b75fda76c6d15691a3097651638d6267b",
+"size": 24357
+},
+"AutoRetainer/Scheduler/Tasks/TaskInteractWithNearestBell.cs": {
+"sha": "6b46412095740a789f1ac89df2565276b1150a0b",
+"size": 1449
+},
+"AutoRetainer/Scheduler/Tasks/TaskOpenAllCoffers.cs": {
+"sha": "79d0959180d134a81f9c3eeeea5d4f2dbfcd1699",
+"size": 1632
+},
+"AutoRetainer/Scheduler/Tasks/TaskPostprocessCharacterIPC.cs": {
+"sha": "b31667e603bb7426ee5d136e214125a178aa174f",
+"size": 1611
+},
+"AutoRetainer/Scheduler/Tasks/TaskPostprocessRetainerIPC.cs": {
+"sha": "95208dbbebd976451f349bfc322103cb510c6d88",
+"size": 1582
+},
+"AutoRetainer/Scheduler/Tasks/TaskReassignVenture.cs": {
+"sha": "d49e8e00b401e9f17993c2eb99cd9a2cafca0a8e",
+"size": 985
+},
+"AutoRetainer/Scheduler/Tasks/TaskRecursiveItemDiscard.cs": {
+"sha": "91b56a9477ce81c0f58892f03da397adb3474635",
+"size": 4082
+},
+"AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs": {
+"sha": "1af6723cd15c9abb6de1aa056fe2fa88ebf494a1",
+"size": 4149
+},
+"AutoRetainer/Scheduler/Tasks/TaskSelectRetainer.cs": {
+"sha": "89440eb2d92ffb48ae62a38932515831fe631c61",
+"size": 515
+},
+"AutoRetainer/Scheduler/Tasks/TaskTeleportToProperty.cs": {
+"sha": "f9d2c06ac99a9ecfa436a3062728efb5c19739f0",
+"size": 12222
+},
+"AutoRetainer/Scheduler/Tasks/TaskVendorItems.cs": {
+"sha": "6e4e4d09723f8ff06adafae9dc5168a4668c40ab",
+"size": 4046
+},
+"AutoRetainer/Scheduler/Tasks/TaskWait.cs": {
+"sha": "4288dca93a727ab8e257a46374b7aec8fb53500e",
+"size": 305
+},
+"AutoRetainer/Scheduler/Tasks/TaskWaitSelectString.cs": {
+"sha": "fb8c39449802419408b9a08a37ef8f0536f1052f",
+"size": 474
+},
+"AutoRetainer/Scheduler/Tasks/TaskWithdrawGil.cs": {
+"sha": "91a5d42ff1a158ca6b8e1346b68a3090352dc850",
+"size": 1579
+},
+"AutoRetainer/Services/!AutoRetainerServiceManager.cs": {
+"sha": "25264de16200688b71f8d146b0f8b7a11c24eb1a",
+"size": 1174
+},
+"AutoRetainer/Services/AddonWatcher.cs": {
+"sha": "ee4f8fb8b97e48d959162690211677d09b6457f5",
+"size": 1331
+},
+"AutoRetainer/Services/AetherBagsManager.cs": {
+"sha": "98397d891185c8d8b5ac267c61bbabe34ffcc5f0",
+"size": 1844
+},
+"AutoRetainer/Services/AnomalyWindow.cs": {
+"sha": "349abd982651711e39a6cfd43fba78b9e8c64571",
+"size": 1651
+},
+"AutoRetainer/Services/CabinetManager.cs": {
+"sha": "61b9584b56f06aa2bf2a807a2145be6c7244e529",
+"size": 9589
+},
+"AutoRetainer/Services/DataMigrator.cs": {
+"sha": "59284f8bb034c021ba9bcd0f1a8ae25cf1ddf082",
+"size": 348
+},
+"AutoRetainer/Services/EventLogger.cs": {
+"sha": "3deae3db981fdd8ee8980c3ac6ded59a91311640",
+"size": 1112
+},
+"AutoRetainer/Services/InnCutsceneSkip.cs": {
+"sha": "a290b5ebc707d9646a7a511bf858f32334ea2ec5",
+"size": 1895
+},
+"AutoRetainer/Services/IpcConfigValuesProvider.cs": {
+"sha": "bd3e8c5a1631b4851f24e819164a56e59501d9d5",
+"size": 1805
+},
+"AutoRetainer/Services/MirageManager.cs": {
+"sha": "a44365b1c8a1817666a02bac37b5205c879de001",
+"size": 3513
+},
+"AutoRetainer/Services/PluginTerminator.cs": {
+"sha": "9416ad36112b47a97977ccf4ef21a7ae8c01abcf",
+"size": 471
+},
+"AutoRetainer/Services/TitleScreenButton.cs": {
+"sha": "9df15e720e69cfeeeb9396429f2365a0b3ca6fa0",
+"size": 900
+},
+"AutoRetainer/Services/WorkstationMonitor.cs": {
+"sha": "0aee453641838d77f53ab3f626e24fb4fc3bad15",
+"size": 1019
+},
+"AutoRetainer/UI/CustomAboutTab.cs": {
+"sha": "40125c0f65434f4b49a9774f3500f3e1fb568efc",
+"size": 2842
+},
+"AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs": {
+"sha": "92d6b88887a84ba8cb2c02d6f567d503d5373cdc",
+"size": 9183
+},
+"AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs": {
+"sha": "e549925bac9365bb8941778730f7472fb02415e5",
+"size": 3186
+},
+"AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs": {
+"sha": "89b48a95507e618ae8ba388596d2a303b719640c",
+"size": 9605
+},
+"AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs": {
+"sha": "471cf2a4adf9c5191048b7f8ede7f3c0b8710e4c",
+"size": 6566
+},
+"AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs": {
+"sha": "be917bc7d8f165ce20020b3a795f59be65323ef7",
+"size": 8274
+},
+"AutoRetainer/UI/MainWindow/SharedUI.cs": {
+"sha": "a571e28187adf0d5428fae7a5612eef4420b0689",
+"size": 3430
+},
+"AutoRetainer/UI/MainWindow/TroubleshootingUI.cs": {
+"sha": "c46c3f45bc60cdc3c61111e0924c10e274bd4faa",
+"size": 19916
+},
+"AutoRetainer/UI/MainWindow/WorkshopUI.cs": {
+"sha": "2cf67bac4179fd76a48c13817ffa35d27cfbe79a",
+"size": 28110
+},
+"AutoRetainer/UI/NeoUI/!Definitions/NeoUIEntry.cs": {
+"sha": "4d908c4fbc83fda27a8c6257941a6c6f47930dd6",
+"size": 468
+},
+"AutoRetainer/UI/NeoUI/!Definitions/NeoWindow.cs": {
+"sha": "e0b86c9275eb2c8ce7d48931d5af03c80f5faaf2",
+"size": 2639
+},
+"AutoRetainer/UI/NeoUI/AccountWhitelist.cs": {
+"sha": "82a56b0767c21eb4902f4ef1121f48cb62bc05f3",
+"size": 1209
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/CharacterSync.cs": {
+"sha": "9740af5cf7aa8412d9a506a7a9096f9c78341e79",
+"size": 4801
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/!DebugSectionBase.cs": {
+"sha": "2a328765ff2ff3550d0936abaf08e00b32d5456c",
+"size": 292
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugAddonMaster.cs": {
+"sha": "78226938b68c3b10247c050c13f60aa9170937f7",
+"size": 3486
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugArtisan.cs": {
+"sha": "772673444877c416cbd9e5bbf954755be35c6e64",
+"size": 2169
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugBailout.cs": {
+"sha": "ba592941584009a288afe6238f9d253906e8107c",
+"size": 589
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugCabinet.cs": {
+"sha": "9f2eb95832446a8a988988bc2a6cb94939201bab",
+"size": 8329
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugGCAuto.cs": {
+"sha": "cd21a9eada3ad95a91e254b97711691de7756110",
+"size": 4723
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugIPC.cs": {
+"sha": "b68b5342e7125cf597c45ab7419c97616f21e6d0",
+"size": 1436
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugInventoryManagement.cs": {
+"sha": "055fb5a1b4c6303687ee116d23074326e9b230da",
+"size": 3269
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs": {
+"sha": "ce51b7118dbe05c49d89f1d1196f299bb3659533",
+"size": 13329
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMulti.cs": {
+"sha": "882e6f6b277224c3d3604c34d46d268946b26148",
+"size": 4567
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugNMAPI.cs": {
+"sha": "58eb3c18590d7533d45d9f5f67743a7f833412a9",
+"size": 1140
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugNeoGCDelivery.cs": {
+"sha": "724a35c4792098da8063fe369b861a6f503c52fb",
+"size": 717
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugReader.cs": {
+"sha": "2d4dffbb5368c7d9fef019ad2eb1fb349fdd963c",
+"size": 3356
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugRetainerTaskSupply.cs": {
+"sha": "3606923f560a105b2f1bceb7b1f1a03b0f47b17a",
+"size": 979
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugScheduler.cs": {
+"sha": "e7b9d331c1e6e8e84f8c22edc3c0f3cc45a0e77a",
+"size": 7502
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugThrottle.cs": {
+"sha": "35e32bda44f1e6b22ef6cbb8992ed9e1747d5115",
+"size": 313
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVenture.cs": {
+"sha": "afcb9052eacdb379c9e33807d322c9beb05054c8",
+"size": 3252
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs": {
+"sha": "bbd3a0fb8b329f62e632020a931c5863bf7d3ce9",
+"size": 10065
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/RetainersOld.cs": {
+"sha": "a1449105d002f5cfdfa484cc7f6de61e961ec448",
+"size": 4031
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/SuperSecret.cs": {
+"sha": "f7d71d02a238bc88ddfee0bccc6a4447d678f1d4",
+"size": 1104
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs": {
+"sha": "920052ec7e581cb092664364b2b0a21dc0cda498",
+"size": 5981
+},
+"AutoRetainer/UI/NeoUI/AdvancedEntries/LogTab.cs": {
+"sha": "c3d67e77ffd172bd0324ad8a84cf720c5fbd25ea",
+"size": 219
+},
+"AutoRetainer/UI/NeoUI/DeployablesTab.cs": {
+"sha": "b6b443ab2e20b3cd47804a19b0eb3b2da9b29c62",
+"size": 25528
+},
+"AutoRetainer/UI/NeoUI/Experiments/!ExperimentUIEntry.cs": {
+"sha": "5b9de977f763a6bc578d939efbed0fa6d8aa45f7",
+"size": 213
+},
+"AutoRetainer/UI/NeoUI/Experiments/NightMode.cs": {
+"sha": "f222bfbf648fc6698b1a3f841cbcdccf81b691e2",
+"size": 1466
+},
+"AutoRetainer/UI/NeoUI/Experiments/Notifications.cs": {
+"sha": "371c9f6fa884de9a082edef9ad0efe1b85c73fee",
+"size": 1068
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/!InventoryManagemenrBase.cs": {
+"sha": "54deca9c6892bb3c99fa107672a023ba03d2512f",
+"size": 241
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs": {
+"sha": "d59a40f05434a9e5c4e52974ed45bb3110f7df11",
+"size": 9563
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs": {
+"sha": "28a4bfff183e279c4ddfa54bb9e387b82dcf952e",
+"size": 18750
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GCCharacterConfiguration.cs": {
+"sha": "0f1cb4d863f63832ec114d9a85ced1b0a2eae99b",
+"size": 2722
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs": {
+"sha": "5f0d32bffc97445bee8e810af6e2a89da507cbab",
+"size": 5246
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/CleanupCharacterConfiguration.cs": {
+"sha": "cc581263aa27b9000e8e64e733a262c6088fe5b9",
+"size": 2429
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/DiscardList.cs": {
+"sha": "827593bcbe89d303c79145cd403ca682e1a80f39",
+"size": 2263
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/FastAddition.cs": {
+"sha": "7f86b51e675774a21b72cf149c9eef23fb1b7d30",
+"size": 5953
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/GeneralSettings.cs": {
+"sha": "ad482e14127c734ff98d0679d679bbb4fc83f738",
+"size": 3569
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/HardList.cs": {
+"sha": "16c636f2e3e9e3084ffa72ceffcf7b62e45cbd1c",
+"size": 1990
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/InventoryCleanupCommon.cs": {
+"sha": "e4b3ea6446615ec60c960065f9ca13e2fcb02ca9",
+"size": 8128
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/ProtectionList.cs": {
+"sha": "36e86f183334a7fde2b5c09d863a2d9f360a36be",
+"size": 1151
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/SoftList.cs": {
+"sha": "13b4105004475b2cb5296dcc64a2087f21a877ce",
+"size": 1147
+},
+"AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryManagementCommon.cs": {
+"sha": "224880911811e5f4db0598155e19cb51af0048fc",
+"size": 14906
+},
+"AutoRetainer/UI/NeoUI/Keybinds.cs": {
+"sha": "fa76f14acdf295a2cf137a08ae6490e074771f7d",
+"size": 1068
+},
+"AutoRetainer/UI/NeoUI/LoginOverlay.cs": {
+"sha": "9029275207bac5a6ebd353199573df37d061902f",
+"size": 1186
+},
+"AutoRetainer/UI/NeoUI/MainSettings.cs": {
+"sha": "e1240388c4a2a408d4312b92a8ed68aa977acc99",
+"size": 2777
+},
+"AutoRetainer/UI/NeoUI/MiscTab.cs": {
+"sha": "44191bf1fe53a48bc81f373076889702b27c3aa9",
+"size": 1150
+},
+"AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs": {
+"sha": "e83de630c5e31015224c7c361cf29bccaaaa8a38",
+"size": 8563
+},
+"AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeCommon.cs": {
+"sha": "0d713608583c90f60f2398a84803144f612c1224",
+"size": 5834
+},
+"AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs": {
+"sha": "3b09de63032a72bafbc5cdd45e3fe8f16f44846d",
+"size": 4532
+},
+"AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDisableRender.cs": {
+"sha": "ff8818c4956adecd31cac08a360351e3f38eff9f",
+"size": 657
+},
+"AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs": {
+"sha": "3e189ed3f557bfff31e86dc84332c9ff7dd66ff1",
+"size": 1192
+},
+"AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs": {
+"sha": "4a74f95a0b88f3d6b7264218a74977b54d03b648",
+"size": 871
+},
+"AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeRetainers.cs": {
+"sha": "40ab966a46254178d30c253f4c0a41e5bdf5f066",
+"size": 1810
+},
+"AutoRetainer/UI/NeoUI/RetainersTab.cs": {
+"sha": "964c3706a5ef7994e75505fd6104c81e4dab6c4b",
+"size": 8895
+},
+"AutoRetainer/UI/NeoUI/UserInterface.cs": {
+"sha": "78a65998750222261f28680d53c4512b611b6d33",
+"size": 2887
+},
+"AutoRetainer/UI/Overlays/AutoBuyFuelOverlay.cs": {
+"sha": "b3d0e13f2eda90088c1bf9508349bc26ba7c4c91",
+"size": 1313
+},
+"AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs": {
+"sha": "268efab1162df072cb921494b8502a15cdc13b77",
+"size": 3129
+},
+"AutoRetainer/UI/Overlays/LoginOverlay.cs": {
+"sha": "6ee9b082db6d5ca94530e4d4915105a563bdd422",
+"size": 3355
+},
+"AutoRetainer/UI/Overlays/MarketCooldownOverlay.cs": {
+"sha": "5fe3e59d8f72ca78843073941cd44367fbd2c7d3",
+"size": 1267
+},
+"AutoRetainer/UI/Overlays/MultiModeOverlay.cs": {
+"sha": "af0d98940839934052f744a0b0fae3c80636854f",
+"size": 15660
+},
+"AutoRetainer/UI/Overlays/RetainerListOverlay.cs": {
+"sha": "46bcefc96670a62147bfc95c1ff740974ab5c452",
+"size": 12037
+},
+"AutoRetainer/UI/Statistics/FcDataManager.cs": {
+"sha": "c8d6a8868090008f9920f37059a88f43763a6c7a",
+"size": 5667
+},
+"AutoRetainer/UI/Statistics/GilDisplayManager.cs": {
+"sha": "30c47fda9478a66d0c5eb59b70a17b80c58594d8",
+"size": 3992
+},
+"AutoRetainer/UI/Statistics/VentureStatsManager.cs": {
+"sha": "a9f64d33824fff7b9e36b832a0512224eabe0147",
+"size": 5119
+},
+"AutoRetainer/UI/UIUtils.cs": {
+"sha": "6b2898bd207ca6d03eef964210840c90fe3cd450",
+"size": 11311
+},
+"AutoRetainer/UI/Windows/LogWindow.cs": {
+"sha": "4a9f8463030a07cbceee18ec8b534dbd26de09ee",
+"size": 414
+},
+"AutoRetainer/UI/Windows/SingletonNotifyWindow.cs": {
+"sha": "b9d3517132d195636041b2e7af158bb514857061",
+"size": 1380
+},
+"AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs": {
+"sha": "5baf57484aa748d566750f8e6a81ec70ed129969",
+"size": 9114
+},
+"AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs": {
+"sha": "3aac5da59b5c02d8a4ccdcf0a197e6254fa60ebf",
+"size": 12348
+},
+"AutoRetainer/UI/Windows/VentureBrowser.cs": {
+"sha": "b0d8ca54f8165cf3763a1b9b91c5f939cfbf2a50",
+"size": 11028
+},
+"AutoRetainer/UI/Windows/VenturePlanner.cs": {
+"sha": "2290c3a29e2483a90bb884341d22634c57103ba3",
+"size": 15975
+},
+"AutoRetainer/UiHelpers/FreeCompanyCreditShop.cs": {
+"sha": "08d7a8740b4f5692e6673fb6f331825ffdf7a4c6",
+"size": 607
+},
+"AutoRetainer/UiHelpers/ReaderFreeCompanyCreditShop.cs": {
+"sha": "a110961b381d8741b1946766fc0fa6950a75e849",
+"size": 1527
+},
+"AutoRetainer/res/Night.png": {
+"sha": "0c37087992674d0f20d89c8ec2a6b03a4994f6cd",
+"size": 42209
+},
+"AutoRetainer/res/autoretainer.png": {
+"sha": "21386f59e6f40631dd183c28f9709cab8b7dc226",
+"size": 1363
+},
+"AutoRetainer/res/bailoutTitleRestart.png": {
+"sha": "0bed6b3460ce9cd2eb2cc366fffab1671da5915c",
+"size": 54793
+},
+"AutoRetainer/res/bell.png": {
+"sha": "8a4653765f5ba2a66d2cbadea36a9d4b7471c56c",
+"size": 14558
+},
+"AutoRetainer/res/bellalert.png": {
+"sha": "37027ade58d56ec6aaed368b01fc42e1823f7ade",
+"size": 19971
+},
+"AutoRetainer/res/bellcrossed.png": {
+"sha": "a394e9b9949e43ba332645e40d90e3b008e6efae",
+"size": 15688
+},
+"AutoRetainer/res/home.png": {
+"sha": "f266ecf635079dedf8283b8f1383e76e1d342ecf",
+"size": 13692
+},
+"AutoRetainer/res/login.png": {
+"sha": "40dea0867d99496909dab8d8176cf93cd5512aa9",
+"size": 11871
+},
+"AutoRetainer/res/multi.png": {
+"sha": "cad867f85a2ab8f28b46e607c2d641f1ce94a148",
+"size": 19944
+},
+"AutoRetainer/res/notify.png": {
+"sha": "e0a6994834b8c2e96989e5898bba5e67b0b8a05d",
+"size": 22966
+},
+"AutoRetainer/res/processing.png": {
+"sha": "1594a3778e4218b462cf4374e0afdd427c3ef6de",
+"size": 27403
+},
+"AutoRetainer/res/single.png": {
+"sha": "72d1a11c23da35531bf5bbc42514564b8415951f",
+"size": 29769
+},
+"AutoRetainer/res/submarine.png": {
+"sha": "6aae0cc521adf4c5c488ceff69e38978c27bb5f7",
+"size": 14346
+},
+"AutoRetainer/res/timer.png": {
+"sha": "cd6a70c4f3b152447c9adb4c016d07ed202ed339",
+"size": 37905
+},
+"AutoRetainer/res/wait.png": {
+"sha": "27751a6e348043a13001e3f7eceab38951338d22",
+"size": 14238
+},
+"CONTRIBUTING.md": {
+"sha": "f9e88d689e43f1df1d10b18d4a8907cd8c85aa7f",
+"size": 2444
+},
+"LICENCE.md": {
+"sha": "eb212590f9cd4e0c5fa908296dc56aa5448c12d1",
+"size": 1494
+},
+"README.md": {
+"sha": "68cb06e92d9c012bf3128a0ef712bbbcac499480",
+"size": 2608
+},
+"VentureOverrideTest.cs": {
+"sha": "1ab8d417d5658f39e6de8d831c63f88ad8b8f085",
+"size": 1099
+},
+"meta/config.ini": {
+"sha": "50cac8353b1dd5c7c69df60d983175059f1d7596",
+"size": 47
+},
+"meta/front.md": {
+"sha": "a9b72512f6fbf8810863c4c6f4e9f5a65b2383f8",
+"size": 836
+}
+}

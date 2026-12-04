@@ -1,0 +1,21 @@
+{
+  "file": "AutoRetainer/Services/AetherBagsManager.cs",
+  "entries": [
+    {
+      "en": "AetherBags locked",
+      "zh": "AetherBags 已锁定"
+    },
+    {
+      "en": "AetherBags lock refresh",
+      "zh": "AetherBags 锁已刷新"
+    },
+    {
+      "en": "AetherBags unlocked",
+      "zh": "AetherBags 已解锁"
+    },
+    {
+      "en": "AetherBags force unlocked due to plugin disposal",
+      "zh": "因插件卸载，AetherBags 已强制解锁"
+    }
+  ]
+}

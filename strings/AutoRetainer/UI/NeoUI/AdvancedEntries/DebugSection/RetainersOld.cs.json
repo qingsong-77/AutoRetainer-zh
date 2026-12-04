@@ -1,0 +1,11 @@
+{"file":"AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/RetainersOld.cs","entries":[
+{"en":"Data Not Ready","zh":"数据未就绪"},
+{"en":"Inventory slots: ","zh":"背包空位："},
+{"en":"Ventures: ","zh":"探险币："},
+{"en":"The plugin will automatically disable itself at < 2 Ventures or inventory slots available.","zh":"当剩余探险币或背包空位少于 2 个时，插件会自动禁用自身。"},
+{"en":"Name","zh":"名称"},
+{"en":"Venture","zh":"探险"},
+{"en":"Interaction","zh":"交互"},
+{"en":"Retainer {(C.NoNames ? i + 1 : ret.Name)}","zh":"雇员 {(C.NoNames ? i + 1 : ret.Name)}"},
+{"en":"No Venture","zh":"无探险"}
+]}

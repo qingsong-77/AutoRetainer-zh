@@ -1,0 +1,13 @@
+path: AutoRetainer/Internal/Memory.cs
+  期望字节数: 6268
+  git blob sha: a7790c7114e691da9efa0783a56c916246959088
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/Memory.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\Memory.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\Memory.cs.json
+
+path: AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs
+  期望字节数: 5719
+  git blob sha: 020d95e63005f96e9dbac5cf05791ce0508e6010
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\VoyageCalculator\Calculator.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\VoyageCalculator\Calculator.cs.json

@@ -1,0 +1,20 @@
+path: AutoRetainer/Scheduler/Tasks/TaskDepositGil.cs
+  期望字节数: 1418
+  git blob sha: 35639829c74c5f3cebd6997f33c27e03abf95b5a
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskDepositGil.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskDepositGil.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskDepositGil.cs.json
+
+path: AutoRetainer/Internal/FFXIVInstanceMonitor.cs
+  期望字节数: 1407
+  git blob sha: ad2ec0e263d9b0ce99fca61ca84ca02089f93ba9
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/FFXIVInstanceMonitor.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\FFXIVInstanceMonitor.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\FFXIVInstanceMonitor.cs.json
+
+path: AutoRetainer/Modules/Safety.cs
+  期望字节数: 1401
+  git blob sha: 18e638e0116f3c704aef091b11d92ad74858c497
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Safety.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Safety.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Safety.cs.json

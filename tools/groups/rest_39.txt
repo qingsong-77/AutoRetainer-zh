@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskRepairAll.cs
+  期望字节数: 1757
+  git blob sha: 22b37a9acb7c47b0e952bf2d257f17852c000dfe
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskRepairAll.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskRepairAll.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskRepairAll.cs.json
+
+path: AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs
+  期望字节数: 1742
+  git blob sha: deee98c582e86fd67b941053da31942ea735399b
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\VoyageCalculator\WaitOverlay.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\VoyageCalculator\WaitOverlay.cs.json
+
+path: AutoRetainer/Helpers/ItemLevel.cs
+  期望字节数: 1741
+  git blob sha: a53fd9dadec31663fa63958721a2d601123feb18
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Helpers/ItemLevel.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Helpers\ItemLevel.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Helpers\ItemLevel.cs.json

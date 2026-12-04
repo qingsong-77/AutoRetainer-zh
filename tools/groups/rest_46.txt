@@ -1,0 +1,20 @@
+path: AutoRetainer/Global.cs
+  期望字节数: 1332
+  git blob sha: 8a9c057d02b6e11e1ab153e751309342d974148d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Global.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Global.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Global.cs.json
+
+path: AutoRetainer/Services/AddonWatcher.cs
+  期望字节数: 1331
+  git blob sha: ee4f8fb8b97e48d959162690211677d09b6457f5
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/AddonWatcher.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\AddonWatcher.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\AddonWatcher.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskCleanupUi.cs
+  期望字节数: 1319
+  git blob sha: 54f97dd17ce71d9031d2cbc360d821fa0062d605
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskCleanupUi.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskCleanupUi.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskCleanupUi.cs.json

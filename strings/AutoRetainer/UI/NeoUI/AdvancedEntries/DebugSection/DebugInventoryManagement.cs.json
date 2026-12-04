@@ -1,0 +1,15 @@
+{
+  "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugInventoryManagement.cs",
+  "entries": [
+    { "en": "Inventories", "zh": "背包" },
+    { "en": "Shop Sell test", "zh": "商店出售测试" },
+    { "en": "type", "zh": "类型" },
+    { "en": "Slot", "zh": "槽位" },
+    { "en": "Sell", "zh": "出售" },
+    { "en": "Enqueue if present", "zh": "存在物品时加入队列" },
+    { "en": "Valid npc: {NpcSaleManager.GetValidNPC()}", "zh": "有效 NPC: {NpcSaleManager.GetValidNPC()}" },
+    { "en": "Interact with target", "zh": "与目标交互" },
+    { "en": "Vendor list", "zh": "商人列表" },
+    { "en": "Copy", "zh": "复制" }
+  ]
+}

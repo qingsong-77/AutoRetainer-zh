@@ -1,0 +1,6 @@
+path: AutoRetainer/Helpers/Censor.cs
+  期望字节数: 39665
+  git blob sha: 56ec47eb544343aab102eff848f4b66441e5e699
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Helpers/Censor.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Helpers\Censor.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Helpers\Censor.cs.json

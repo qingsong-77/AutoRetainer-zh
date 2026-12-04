@@ -1,0 +1,67 @@
+### 文件: AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperTasks.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperTasks.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/10_PartSwapperTasks.json
+仍是英文的字面量：
+- en: "Voyage.SelectManagement"
+  调用: Throttle  比较语境: False
+- en: "Voyage.RegisterSub"
+  调用: Throttle  比较语境: False
+- en: "Found yesno, register request success"
+  调用: Log  比较语境: False
+- en: "Registering sub"
+  调用: Log  比较语境: False
+- en: "VoyageScheduler.ChangeComponent{slot}"
+  调用: None  比较语境: False
+- en: "Executing ContextIconMenu change request on slot {slot} "
+  调用: Log  比较语境: False
+- en: "Executing CompanyCraftSupply request on slot {slot} "
+  调用: Log  比较语境: False
+- en: "Closing components window (CompanyCraftSupply)"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/PartSwapper/PartSwapperUtils.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/10_PartSwapperUtils.json
+仍是英文的字面量：
+- en: "Airship part swap not implemented yet"
+  调用: NotImplementedException  比较语境: True
+- en: "Change: {vesselName}"
+  调用: DebugLog  比较语境: False
+- en: "Change - {partsData.GUID}"
+  调用: DebugLog  比较语境: False
+- en: "index: {slotIndex}, id: {slot->ItemId}, swap: {requiredPart}"
+  调用: Add  比较语境: False
+- en: "Invalid slot index"
+  调用: ArgumentOutOfRangeException  比较语境: True
+- en: "Invalid slot index"
+  调用: ArgumentOutOfRangeException  比较语境: True
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskCalculateAndPickBestExpRoute.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/10_TaskCalculateAndPickBestExpRoute.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskCalculateAndPickBestExpRoute)} (plan: {unlock})"
+  调用: Log  比较语境: False
+- en: "Prioritized point list: {prioList.Select(x => $"
+  调用: Log  比较语境: True
+- en: "Could not calculate best path."
+  调用: Exception  比较语境: False
+- en: "Adding point: {VoyageUtils.GetSubmarineExplorationName(prioList[0].point)} ({prioList[0].justification})"
+  调用: Log  比较语境: False
+- en: "Path {best.Value.path.Select(z => $"
+  调用: Log  比较语境: False
+- en: "Map {map} skipped because it has no zones to unlock"
+  调用: Log  比较语境: False
+- en: "Path was null. Retrying without plan..."
+  调用: Log  比较语境: False
+- en: "Path {path.Select(z => $"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskChangeComponents.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskChangeComponents.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/10_TaskChangeComponents.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskChangeComponents)}"
+  调用: Log  比较语境: False
+- en: "Change {index}"
+  调用: <arrow>  比较语境: False

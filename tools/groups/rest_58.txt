@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/Voyage/Tasks/TaskContinueHET.cs
+  期望字节数: 421
+  git blob sha: adbeafa6cef7aa13aa41fd3c8994e24e66f3757e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskContinueHET.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskContinueHET.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskContinueHET.cs.json
+
+path: AutoRetainer/Modules/GcHandin/GCExpertEntry.cs
+  期望字节数: 416
+  git blob sha: e907fd56c6900c7a09398a13d76b11e15814907a
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/GcHandin/GCExpertEntry.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\GcHandin\GCExpertEntry.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\GcHandin\GCExpertEntry.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskSelectVesselByName.cs
+  期望字节数: 409
+  git blob sha: e789bd18e02f939691f8dc0d80e126919db3cbfb
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskSelectVesselByName.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskSelectVesselByName.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskSelectVesselByName.cs.json

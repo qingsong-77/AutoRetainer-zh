@@ -1,0 +1,20 @@
+path: AutoRetainer/Internal/InventoryManagement/RetainerItemCommand.cs
+  期望字节数: 238
+  git blob sha: 0929267999b9d12ae2bb9550c586c484dd51ce43
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/InventoryManagement/RetainerItemCommand.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\InventoryManagement\RetainerItemCommand.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\InventoryManagement\RetainerItemCommand.cs.json
+
+path: AutoRetainer/Modules/EzIPCManagers/EzIPCManager.cs
+  期望字节数: 196
+  git blob sha: 2d4caeab569330188ca5fa6046e90b7c0b548346
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/EzIPCManagers/EzIPCManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\EzIPCManagers\EzIPCManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\EzIPCManagers\EzIPCManager.cs.json
+
+path: AutoRetainer/Internal/AirshipExplorationInputData2.cs
+  期望字节数: 194
+  git blob sha: 50e45969495a0917c53be9be472be93f207d00a0
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/AirshipExplorationInputData2.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\AirshipExplorationInputData2.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\AirshipExplorationInputData2.cs.json

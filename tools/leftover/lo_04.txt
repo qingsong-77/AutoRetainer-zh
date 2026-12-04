@@ -1,0 +1,56 @@
+### 文件: AutoRetainer/Modules/FPSManager.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/FPSManager.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/04_FPSManager.json
+仍是英文的字面量：
+- en: "FPS restrictions restored"
+  调用: DebugLog  比较语境: False
+- en: "FPS restrictions removed"
+  调用: DebugLog  比较语境: False
+- en: "FPS restrictions restored"
+  调用: DebugLog  比较语境: False
+- en: "ChillFrames.StopRequests"
+  调用:   比较语境: False
+- en: "ChillFrames.StopRequests"
+  调用:   比较语境: False
+
+### 文件: AutoRetainer/Modules/GcHandin/AutoGCHandin.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/GcHandin/AutoGCHandin.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/04_AutoGCHandin.json
+仍是英文的字面量：
+- en: "Handin.HandleConfirmation"
+  调用: None  比较语境: False
+- en: "Delivering Item"
+  调用: DebugLog  比较语境: False
+- en: "Handin.Yesno"
+  调用: None  比较语境: False
+- en: "SelectYesno encountered: {str}"
+  调用: DebugLog  比较语境: False
+- en: "Selecting yes"
+  调用: DebugLog  比较语境: False
+- en: "Handin.HandleConfirmation"
+  调用: Check  比较语境: False
+- en: "Item {itemName} was not found in inventory"
+  调用: GCHandinInterruptedException  比较语境: False
+- en: "Handing in item {itemName} for {nextItem.Value.Seals} seals (index={nextItem.Value.Index})"
+  调用: DebugLog  比较语境: False
+- en: "Auto GC handin completed"
+  调用: GCHandinInterruptedException  比较语境: False
+- en: "Too many seals, please spend them"
+  调用: GCHandinInterruptedException  比较语境: False
+
+### 文件: AutoRetainer/Modules/GcHandin/GCContinuation.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/GcHandin/GCContinuation.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/04_GCContinuation.json
+仍是英文的字面量：
+- en: "Don't use it"
+  调用: Obsolete  比较语境: False
+- en: "Don't use it"
+  调用: Obsolete  比较语境: False
+- en: "Don't use it"
+  调用: Obsolete  比较语境: False
+- en: "Venture amount is too low, is {set}, expected 1 or more"
+  调用: Exception  比较语境: False
+- en: "Setting {set} ventures"
+  调用: DebugLog  比较语境: False
+- en: "GCCont.OpenItem"
+  调用: Throttle  比较语境: False

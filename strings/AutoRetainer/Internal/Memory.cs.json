@@ -1,0 +1,1 @@
+{"file":"AutoRetainer/Internal/Memory.cs","entries":[{"en":"Attempted to sell protected item: {ExcelItemHelper.GetName(slotPtr->ItemId)}","zh":"尝试出售受保护的物品：{ExcelItemHelper.GetName(slotPtr->ItemId)}"},{"en":"Requested inventory slot {type}({slot}) had no item in it to sell.","zh":"请求的背包格位 {type}({slot}) 中没有可出售的物品。"},{"en":"Could not find Shop.","zh":"找不到商店窗口。"}]}

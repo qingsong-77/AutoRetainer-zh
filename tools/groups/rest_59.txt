@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/GcHandin/ReaderGrandCompanySupplyList.cs
+  期望字节数: 395
+  git blob sha: d652431fcc9bb5f0a6ee11728164d6252456b849
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/GcHandin/ReaderGrandCompanySupplyList.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\GcHandin\ReaderGrandCompanySupplyList.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\GcHandin\ReaderGrandCompanySupplyList.cs.json
+
+path: AutoRetainer/Services/DataMigrator.cs
+  期望字节数: 348
+  git blob sha: 59284f8bb034c021ba9bcd0f1a8ae25cf1ddf082
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/DataMigrator.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\DataMigrator.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\DataMigrator.cs.json
+
+path: AutoRetainer/Scheduler/Handlers/GenericHandlers.cs
+  期望字节数: 342
+  git blob sha: a133177361643f29f0454508ce912ae6be947790
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Handlers/GenericHandlers.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Handlers\GenericHandlers.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Handlers\GenericHandlers.cs.json

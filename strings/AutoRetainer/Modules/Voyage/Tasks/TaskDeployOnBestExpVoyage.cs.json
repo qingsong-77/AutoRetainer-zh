@@ -1,0 +1,9 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnBestExpVoyage.cs",
+  "entries": [
+    {
+      "en": "Task enqueued: {nameof(TaskCalculateAndPickBestExpRoute)} (plan: {unlock})",
+      "zh": "任务已入队：{nameof(TaskCalculateAndPickBestExpRoute)}（方案：{unlock}）"
+    }
+  ]
+}

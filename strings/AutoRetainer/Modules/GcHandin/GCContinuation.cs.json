@@ -1,0 +1,17 @@
+{
+  "file": "AutoRetainer/Modules/GcHandin/GCContinuation.cs",
+  "entries": [
+    {
+      "en": "Venture amount is too low, is {set}, expected 1 or more",
+      "zh": "探险数量过低，当前为 {set}，至少需要 1"
+    },
+    {
+      "en": "Purchasing {i}'th item {itemInfo.Name} (venture)",
+      "zh": "正在购买第 {i} 件物品 {itemInfo.Name}（探险）"
+    },
+    {
+      "en": "Purchasing {i}'th item {itemInfo.Name}",
+      "zh": "正在购买第 {i} 件物品 {itemInfo.Name}"
+    }
+  ]
+}

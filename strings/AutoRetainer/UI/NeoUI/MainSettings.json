@@ -1,0 +1,23 @@
+{
+  "file": "AutoRetainer/UI/NeoUI/MainSettings.cs",
+  "entries": [
+    {"en": "General", "zh": "常规"},
+    {"en": "Delays", "zh": "延迟"},
+    {"en": "Time Desynchronization Compensation", "zh": "时间不同步补偿"},
+    {"en": "Additional amount of seconds that will be subtracted from venture ending time to help mitigate possible issues of time desynchronization between the game and your PC.", "zh": "额外从探险结束时间中扣除的秒数，用于缓解游戏与电脑之间可能存在的时间不同步问题。"},
+    {"en": "Additional Interaction Delay, frames", "zh": "额外交互延迟（帧）"},
+    {"en": "The lower this value is the faster plugin will use actions. When dealing with low FPS or high latency you may want to increase this value. If you want the plugin to operate faster you may decrease it.", "zh": "该值越小，插件执行操作的速度越快。若帧率较低或延迟较高，建议增大该值。若希望插件运行更快，可以减小该值。"},
+    {"en": "Extra Logging", "zh": "额外日志"},
+    {"en": "This option enables excessive logging for debugging purposes. It will spam your log and cause performance issues while enabled. This option will disable itself upon plugin reload or game restart.", "zh": "此选项会为调试目的启用大量日志记录。启用期间会刷屏日志并造成性能问题。插件重载或游戏重启后此选项会自动关闭。"},
+    {"en": "Operation", "zh": "操作"},
+    {"en": "Assign + Reassign", "zh": "指派 + 重新指派"},
+    {"en": "Automatically assigns enabled retainers to a Quick Venture if they have none already in progress and reassigns current venture.", "zh": "若已启用的雇员当前没有进行中的探险，则自动为其指派快速探险，并重新指派当前探险。"},
+    {"en": "Collect", "zh": "收取"},
+    {"en": "Only collect venture rewards from the retainer, and will not reassign them.\\nHold CTRL when interacting with the Summoning Bell to apply this mode temporarily.", "zh": "仅收取雇员的探险奖励，不会重新指派。\\n与传唤铃交互时按住 CTRL 可临时应用此模式。"},
+    {"en": "Reassign", "zh": "重新指派"},
+    {"en": "Only reassign ventures that retainers are undertaking.", "zh": "仅重新指派雇员正在进行的探险。"},
+    {"en": "RetainerSense", "zh": "雇员感应"},
+    {"en": "AutoRetainer will automatically enable itself when the player is within interaction range of a Summoning Bell. You must remain stationary or the activation will be cancelled.", "zh": "当玩家处于传唤铃的交互范围内时，AutoRetainer 会自动启用。你必须保持静止，否则启用会被取消。"},
+    {"en": "Activation Time", "zh": "启用时间"}
+  ]
+}

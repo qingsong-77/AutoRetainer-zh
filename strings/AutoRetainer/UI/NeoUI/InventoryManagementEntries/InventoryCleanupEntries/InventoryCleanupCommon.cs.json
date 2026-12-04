@@ -1,0 +1,97 @@
+{
+  "file": "AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/InventoryCleanupCommon.cs",
+  "entries": [
+    {
+      "en": "Inventory Cleanup Plan Selection",
+      "zh": "背包清理方案选择"
+    },
+    {
+      "en": "Default Plan",
+      "zh": "默认方案"
+    },
+    {
+      "en": "Add new plan",
+      "zh": "添加新方案"
+    },
+    {
+      "en": "Copy",
+      "zh": "复制"
+    },
+    {
+      "en": "Paste",
+      "zh": "粘贴"
+    },
+    {
+      "en": "Make this plan default. Current default plan will be overwritten. Hold CTRL and click.",
+      "zh": "将此方案设为默认。当前默认方案将被覆盖。按住 CTRL 并点击。"
+    },
+    {
+      "en": "Delete this plan. Hold CTRL and click.",
+      "zh": "删除此方案。按住 CTRL 并点击。"
+    },
+    {
+      "en": "Enter plan name",
+      "zh": "输入方案名称"
+    },
+    {
+      "en": "Used by current character",
+      "zh": "当前角色正在使用"
+    },
+    {
+      "en": "Unassign",
+      "zh": "取消分配"
+    },
+    {
+      "en": "Not used by current character",
+      "zh": "当前角色未使用"
+    },
+    {
+      "en": "Assign",
+      "zh": "分配"
+    },
+    {
+      "en": "Used by {charas.Length} characters in total",
+      "zh": "共 {charas.Length} 个角色使用"
+    },
+    {
+      "en": "Not used by any characters",
+      "zh": "没有角色使用"
+    },
+    {
+      "en": "Combine this plan's lists with default plan:",
+      "zh": "将本方案的列表与默认方案合并："
+    },
+    {
+      "en": "Combine Quick Venture sell list",
+      "zh": "合并快速探险出售列表"
+    },
+    {
+      "en": "Items retrieved from quick ventures included into both this plan and default plan will be sold.",
+      "zh": "通过快速探险获得、且同时列入本方案与默认方案的物品会被出售。"
+    },
+    {
+      "en": "Combine Unconditional sell list",
+      "zh": "合并无条件出售列表"
+    },
+    {
+      "en": "Items included into both this plan and default plan will be sold. If included into both default and current plan, stack size bypass option from current plan will be honored. \\\"Maximum stack size to be sold\\\" option from current plan will override default plan's option. ",
+      "zh": "同时列入本方案与默认方案的物品均会被出售。若同时列入默认方案与当前方案，将以当前方案的堆叠数量绕过选项为准。当前方案的\\\"最大出售堆叠数量\\\"选项将覆盖默认方案的对应选项。"
+    },
+    {
+      "en": "Combine Discard list",
+      "zh": "合并丢弃列表"
+    },
+    {
+      "en": "Items included into both this plan and default plan will be discarded. If included into both default and current plan, stack size bypass option from current plan will be honored. \\\"Maximum stack size to be discarded\\\" option from current plan will override default plan's option. ",
+      "zh": "同时列入本方案与默认方案的物品均会被丢弃。若同时列入默认方案与当前方案，将以当前方案的堆叠数量绕过选项为准。当前方案的\\\"最大丢弃堆叠数量\\\"选项将覆盖默认方案的对应选项。"
+    },
+    {
+      "en": "Combine Protection list",
+      "zh": "合并保护列表"
+    },
+    {
+      "en": "Items included into both this plan and default plan will not be sold automatically or exchanged to Grand Company, even if included into any lists.",
+      "zh": "同时列入本方案与默认方案的物品不会被自动出售，也不会兑换为大国防联军，即使它们被列入其他列表。"
+    }
+  ]
+}

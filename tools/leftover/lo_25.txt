@@ -1,0 +1,87 @@
+### 文件: AutoRetainer/UI/MainWindow/SharedUI.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/MainWindow/SharedUI.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/25_SharedUI.json
+仍是英文的字面量：
+- en: "{Censor.Character(data.Name)} {overrideTitle ?? "
+  调用: CollapsingHeader  比较语境: False
+
+### 文件: AutoRetainer/UI/MainWindow/TroubleshootingUI.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/MainWindow/TroubleshootingUI.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/25_TroubleshootingUI.json
+仍是英文的字面量：
+- en: "{x.Name}@{x.World}"
+  调用: <arrow>  比较语境: False
+- en: "{x.Name}@{x.World}"
+  调用: <arrow>  比较语境: False
+- en: "{Censor.Character(x.Name)} - {Censor.Retainer(ret.Name)}"
+  调用: Add  比较语境: True
+- en: "{Censor.Character(x.Name)} - {Censor.Retainer(ret.Name)}"
+  调用: Add  比较语境: True
+
+### 文件: AutoRetainer/UI/MainWindow/WorkshopUI.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/MainWindow/WorkshopUI.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/25_WorkshopUI.json
+仍是英文的字面量：
+- en: "{data.Name}@{data.World}"
+  调用: if  比较语境: True
+- en: "Player{data.CID}"
+  调用: PushID  比较语境: False
+- en: "popup{data.CID}"
+  调用: OpenPopup  比较语境: False
+- en: "popup{data.CID}"
+  调用: BeginPopup  比较语境: False
+- en: "WorkshopUI planner button"
+  调用: LineCentered  比较语境: False
+- en: "{vessel.Name}##sub"
+  调用: CollectionCheckbox  比较语境: False
+- en: "{VoyageUtils.GetSubmarineExploration(x)?.FancyDestination()}"
+  调用: <arrow>  比较语境: False
+- en: "{plan.Points.Select(x => VoyageUtils.GetSubmarineExploration(x)?.FirstLetter()).Print("
+  调用: Text  比较语境: False
+- en: "{adata.Level}"
+  调用: TextV  比较语境: False
+- en: "{VoyageUtils.Seconds2Time(vessel.GetRemainingSeconds())}"
+  调用: Text  比较语境: False
+- en: "{VoyageUtils.Seconds2Time(vessel.GetRemainingSeconds())}"
+  调用: Text  比较语境: False
+- en: "{data.CID} {vessel.Name} settings"
+  调用: None  比较语境: False
+- en: "{data.CID} {vessel.Name}"
+  调用: IconButton  比较语境: False
+- en: "{x.Name}##{x.GUID}"
+  调用: Selectable  比较语境: False
+- en: "{x.GetPointPlanName()}##{x.GUID}"
+  调用: Selectable  比较语境: False
+
+### 文件: AutoRetainer/UI/NeoUI/AdvancedEntries/CharacterSync.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/UI/NeoUI/AdvancedEntries/CharacterSync.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/25_CharacterSync.json
+仍是英文的字面量：
+- en: "{ocd.NameWithWorld}"
+  调用: Text  比较语境: False
+- en: "Exclude from list"
+  调用: SmallButton  比较语境: False
+- en: "Delete listed characters from AutoRetainer"
+  调用: IconButtonWithText  比较语境: False
+- en: "Prune deleted characters in a single click."
+  调用: TextWrapped  比较语境: False
+- en: "To continue, you need to install JustBackup plugin."
+  调用: TextWrapped  比较语境: False
+- en: "Open Plugin Installer"
+  调用: IconButtonWithText  比较语境: False
+- en: "Open character list now"
+  调用: IconButtonWithText  比较语境: False
+- en: "3. Make sure you are logged with the correct account and copy entire page's content by pressing CTRL+A then CTRL+C"
+  调用: TextWrapped  比较语境: False
+- en: "4. Once finished, click the following button:"
+  调用: TextWrapped  比较语境: False
+- en: "Prepare Character Cleanup"
+  调用: IconButtonWithText  比较语境: False
+- en: "Update Character List"
+  调用: if  比较语境: True
+- en: "{chara}@{world}"
+  调用: None  比较语境: False
+- en: "Did not read any characters"
+  调用: Error  比较语境: False
+- en: "Could not parse character list"
+  调用: Error  比较语境: False

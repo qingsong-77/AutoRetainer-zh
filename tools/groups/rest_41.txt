@@ -1,0 +1,20 @@
+path: AutoRetainer/Scheduler/Handlers/PlayerWorldHandlers.cs
+  期望字节数: 1644
+  git blob sha: d6f4e25b5984facad0ab58bfe8ee1377ff3f794c
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Handlers/PlayerWorldHandlers.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Handlers\PlayerWorldHandlers.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Handlers\PlayerWorldHandlers.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskOpenAllCoffers.cs
+  期望字节数: 1632
+  git blob sha: 79d0959180d134a81f9c3eeeea5d4f2dbfcd1699
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskOpenAllCoffers.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskOpenAllCoffers.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskOpenAllCoffers.cs.json
+
+path: AutoRetainer/Scheduler/Tasks/TaskPostprocessCharacterIPC.cs
+  期望字节数: 1611
+  git blob sha: b31667e603bb7426ee5d136e214125a178aa174f
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskPostprocessCharacterIPC.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskPostprocessCharacterIPC.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskPostprocessCharacterIPC.cs.json

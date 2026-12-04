@@ -1,0 +1,57 @@
+{
+  "file": "AutoRetainer/UI/Overlays/MultiModeOverlay.cs",
+  "entries": [
+    {
+      "en": "AutoRetainer Alert",
+      "zh": "AutoRetainer 提醒"
+    },
+    {
+      "en": "AutoRetainer was requested to temporarily wait for valid character on login screen. \\nLeft click - open AutoRetainer. \\nRight click - abort.",
+      "zh": "AutoRetainer 被要求暂时在登录界面等待有效角色。 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 中止。"
+    },
+    {
+      "en": "A shutdown timer is set.\\nShutting down in {TimeSpan.FromMilliseconds(Shutdown.ShutdownAt - Environment.TickCount64)}\\nForce shutdown in {TimeSpan.FromMilliseconds(Shutdown.ForceShutdownAt - Environment.TickCount64)} \\nLeft click - open AutoRetainer. \\nRight click - clear timer.",
+      "zh": "已设置关机计时器。\\n将在 {TimeSpan.FromMilliseconds(Shutdown.ShutdownAt - Environment.TickCount64)} 后关机\\n将在 {TimeSpan.FromMilliseconds(Shutdown.ForceShutdownAt - Environment.TickCount64)} 后强制关机 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 清除计时器。"
+    },
+    {
+      "en": "AutoRetainer is in postprocessing. \\nLeft click - open AutoRetainer. \\nRight click - abort.",
+      "zh": "AutoRetainer 正在后续处理中。 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 中止。"
+    },
+    {
+      "en": "AutoRetainer is processing tasks. \\nLeft click - open AutoRetainer. \\nRight click - abort.",
+      "zh": "AutoRetainer 正在处理任务。 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 中止。"
+    },
+    {
+      "en": "RetainerSense is active. \\nLeft click - open AutoRetainer.",
+      "zh": "RetainerSense 已启用。 \\n左键点击 - 打开 AutoRetainer。"
+    },
+    {
+      "en": "MultiMode enabled. \\nLeft click - open AutoRetainer. \\nRight click - disable Multi Mode.",
+      "zh": "多开模式已启用。 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 关闭多开模式。"
+    },
+    {
+      "en": "Night mode enabled. \\nLeft click - open AutoRetainer. \\nRight click - disable.",
+      "zh": "夜间模式已启用。 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 关闭。"
+    },
+    {
+      "en": "Submarine module enabled. \\nLeft click - open AutoRetainer. \\nRight click - disable submarine module.",
+      "zh": "潜水艇模块已启用。 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 关闭潜水艇模块。"
+    },
+    {
+      "en": "AutoRetainer enabled. \\nLeft click - open AutoRetainer. \\nRight click - disable AutoRetainer.",
+      "zh": "AutoRetainer 已启用。 \\n左键点击 - 打开 AutoRetainer。 \\n右键点击 - 关闭 AutoRetainer。"
+    },
+    {
+      "en": "Some retainers completed their ventures. \\nLeft click - open AutoRetainer;\\nRight click - dismiss.",
+      "zh": "有雇员完成了探险。 \\n左键点击 - 打开 AutoRetainer；\\n右键点击 - 忽略。"
+    },
+    {
+      "en": "Wait for all deployables is globally enabled.",
+      "zh": "已全局启用等待所有部署物。"
+    },
+    {
+      "en": "Wait for all deployables is enabled for this character.",
+      "zh": "已为当前角色启用等待所有部署物。"
+    }
+  ]
+}

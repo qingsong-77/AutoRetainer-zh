@@ -1,0 +1,58 @@
+using AutoRetainer.Internal;
+using AutoRetainer.Scheduler.Tasks;
+using AutoRetainerAPI.Configuration;
+using Dalamud.Memory;
+using FFXIVClientStructs.FFXIV.Component.GUI;
+
+namespace AutoRetainer.Modules.Voyage.Tasks;
+
+internal static unsafe class TaskRedeployPreviousLog
+{
+    internal static void Enqueue(string name, VoyageType type)
+    {
+        VoyageUtils.Log($"Task enqueued: {nameof(TaskRedeployPreviousLog)}");
+        TaskIntelligentRepair.Enqueue(name, type);
+        P.TaskManager.Enqueue(VoyageScheduler.SelectViewPreviousLog);
+        P.TaskManager.Enqueue(VoyageScheduler.WaitUntilFinalizeDeployAddonExists);
+        P.TaskManager.Enqueue(VoyageScheduler.RedeployVessel);
+        P.TaskManager.EnqueueDelay(10, true);
+        P.TaskManager.Enqueue(CheckForFuel);
+        P.TaskManager.Enqueue(VoyageScheduler.DeployVessel);
+        P.TaskManager.Enqueue(VoyageScheduler.WaitForCutscene);
+        P.TaskManager.Enqueue(VoyageScheduler.WaitForNoCutscene);
+    }
+
+    internal static bool? CheckForFuel()
+    {
+        if(TryGetAddonByName<AtkUnitBase>("AirShipExplorationDetail", out var addon) && IsAddonReady(addon))
+        {
+            var fuel = addon->AtkValues[1].String.Value;
+            if(fuel != null)
+            {
+                var values = MemoryHelper.ReadStringNullTerminated((nint)fuel).Split("/");
+                if(values.Length == 2 && uint.TryParse(values[0], out var req) && uint.TryParse(values[1], out var have))
+                {
+                    if(req > have)
+                    {
+                        P.TaskManager.Abort();
+                        S.AnomalyWindow.Add($"[探险] 燃料不足！该角色已被排除在潜水艇处理之外。");
+                        Data.WorkshopEnabled = false;
+                        P.TaskManager.BeginStack();
+                        P.TaskManager.Enqueue(VoyageScheduler.CancelDeployVessel);
+                        P.TaskManager.Enqueue(VoyageScheduler.WaitUntilFinalizeDeployAddonExists);
+                        P.TaskManager.Enqueue(VoyageScheduler.FinalizeVessel);
+                        P.TaskManager.Enqueue(VoyageScheduler.SelectQuitVesselMenu);
+                        P.TaskManager.Enqueue(VoyageScheduler.SelectQuitVesselSelectorMenu);
+                        P.TaskManager.Enqueue(VoyageScheduler.SelectExitMainPanel);
+                        P.TaskManager.InsertStack();
+                    }
+                    else
+                    {
+                        return true;
+                    }
+                }
+            }
+        }
+        return false;
+    }
+}

@@ -1,0 +1,6 @@
+path: AutoRetainer/Modules/Multi/MultiMode.cs
+  期望字节数: 39747
+  git blob sha: 9cb687693fbc3267e87f6f253e6d33759e08829b
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Multi/MultiMode.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Multi\MultiMode.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Multi\MultiMode.cs.json

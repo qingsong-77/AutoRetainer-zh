@@ -1,0 +1,20 @@
+path: AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs
+  期望字节数: 2513
+  git blob sha: b3b48dfa5bef5050287f9247ad47639fadf74f9d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskAssignHuntingVenture.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskAssignHuntingVenture.cs.json
+
+path: AutoRetainer/Scheduler/ArtisanManager.cs
+  期望字节数: 2453
+  git blob sha: 01b3926904cd82ea36712af82ade133416a730f2
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/ArtisanManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\ArtisanManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\ArtisanManager.cs.json
+
+path: AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs
+  期望字节数: 2429
+  git blob sha: c2fa3afe53b6b11b7be2c1c1bd8b6d5c23e44f6e
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\VoyageCalculator\CurrentSubmarine.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\VoyageCalculator\CurrentSubmarine.cs.json

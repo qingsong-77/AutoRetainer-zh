@@ -1,0 +1,13 @@
+{
+  "file": "AutoRetainer/Helpers/YesAlready.cs",
+  "entries": [
+    {
+      "en": "Disabling Yes Already",
+      "zh": "正在禁用 Yes Already"
+    },
+    {
+      "en": "Enabling Yes Already",
+      "zh": "正在启用 Yes Already"
+    }
+  ]
+}

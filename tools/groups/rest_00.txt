@@ -1,0 +1,6 @@
+path: AutoRetainer/Helpers/Utils.cs
+  期望字节数: 76665
+  git blob sha: d324713b13e9050bd0696f82fbb9baab49569cc2
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Helpers/Utils.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Helpers\Utils.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Helpers\Utils.cs.json

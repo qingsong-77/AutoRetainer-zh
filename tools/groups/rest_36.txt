@@ -1,0 +1,20 @@
+path: AutoRetainer/Scheduler/Handlers/RetainerListHandlers.cs
+  期望字节数: 2193
+  git blob sha: edcc0422b35a2840e504f67471a46f4c7bb74bb1
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Handlers/RetainerListHandlers.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Handlers\RetainerListHandlers.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Handlers\RetainerListHandlers.cs.json
+
+path: AutoRetainer/Modules/NotificationHandler.cs
+  期望字节数: 2070
+  git blob sha: f88e4275068b6b9483ad447b72581f2802d7c9b8
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/NotificationHandler.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\NotificationHandler.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\NotificationHandler.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnUnlockRoute.cs
+  期望字节数: 2055
+  git blob sha: 1a59da7f74b1393bde43dade83586254cf8300eb
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskDeployOnUnlockRoute.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskDeployOnUnlockRoute.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskDeployOnUnlockRoute.cs.json

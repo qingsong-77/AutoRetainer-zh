@@ -1,0 +1,73 @@
+{
+  "file": "AutoRetainer/Internal/ContextMenuManager.cs",
+  "entries": [
+    {
+      "en": "= Item has been protected =",
+      "zh": "= 物品已被保护 ="
+    },
+    {
+      "en": "Item {ExcelItemHelper.GetName(id)} removed from protection list",
+      "zh": "物品 {ExcelItemHelper.GetName(id)} 已从保护列表移除"
+    },
+    {
+      "en": "Hold both CTRL+SHIFT while clicking to remove protection from item",
+      "zh": "按住 CTRL+SHIFT 并点击以移除该物品的保护"
+    },
+    {
+      "en": "- Remove from Quick Venture sell list",
+      "zh": "- 从快速探险出售列表移除"
+    },
+    {
+      "en": "Item {ExcelItemHelper.GetName(id)} removed from Quick Venture sell list",
+      "zh": "物品 {ExcelItemHelper.GetName(id)} 已从快速探险出售列表移除"
+    },
+    {
+      "en": "+ Add to Quick Venture sell list",
+      "zh": "+ 添加到快速探险出售列表"
+    },
+    {
+      "en": "Item {ExcelItemHelper.GetName(id)} added to Quick Venture sell list",
+      "zh": "物品 {ExcelItemHelper.GetName(id)} 已添加到快速探险出售列表"
+    },
+    {
+      "en": "- Remove from Unconditional sell list",
+      "zh": "- 从无条件出售列表移除"
+    },
+    {
+      "en": "Item {ExcelItemHelper.GetName(id)} removed from Unconditional sell list",
+      "zh": "物品 {ExcelItemHelper.GetName(id)} 已从无条件出售列表移除"
+    },
+    {
+      "en": "+ Add to Unconditional sell list",
+      "zh": "+ 添加到无条件出售列表"
+    },
+    {
+      "en": "Item {ExcelItemHelper.GetName(id)} added to Unconditional sell list",
+      "zh": "物品 {ExcelItemHelper.GetName(id)} 已添加到无条件出售列表"
+    },
+    {
+      "en": "- Remove from Discard list",
+      "zh": "- 从丢弃列表移除"
+    },
+    {
+      "en": "Item {ExcelItemHelper.GetName(id)} removed from Discard list",
+      "zh": "物品 {ExcelItemHelper.GetName(id)} 已从丢弃列表移除"
+    },
+    {
+      "en": "+ Add to Discard list",
+      "zh": "+ 添加到丢弃列表"
+    },
+    {
+      "en": "Item {ExcelItemHelper.GetName(id)} added to Discard list",
+      "zh": "物品 {ExcelItemHelper.GetName(id)} 已添加到丢弃列表"
+    },
+    {
+      "en": "Protect item from auto actions",
+      "zh": "保护该物品不被自动操作处理"
+    },
+    {
+      "en": "{ExcelItemHelper.GetName(id)} added to protection list",
+      "zh": "{ExcelItemHelper.GetName(id)} 已添加到保护列表"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{"file":"AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs","entries":[
+{"en":"General Settings","zh":"常规设置"},
+{"en":"Enable Expert Delivery continuation","zh":"启用专家交付延续"},
+{"en":"Multi Mode Expert Delivery","zh":"多开模式专家交付"},
+{"en":"Enable Multi Mode Expert Delivery","zh":"启用多开模式专家交付"},
+{"en":"Only when workstation is not locked","zh":"仅在工房未锁定时"},
+{"en":"Inventory slots remaining to trigger delivery, less or equal","zh":"触发交付的剩余背包格数，小于或等于"},
+{"en":"Only primary inventory is accounted for, not armory","zh":"仅计算主背包，不含兵装库"},
+{"en":"Trigger on venture exhaustion","zh":"探险耗尽时触发"},
+{"en":"This may cause situation where you will just go to GC exchange every login. Make sure you have a purchase plan to buy enough ventures set. ","zh":"这可能导致你每次登录都要前往大国防联军兑换点。请确保已设置购买方案以购买足够的探险。"},
+{"en":"Ventures remaining to trigger delivery, less or equal","zh":"触发交付的剩余探险数，小于或等于"},
+{"en":"Trigger on ceruleum tanks and FC seals exhaustion","zh":"青磷水箱与部队军票耗尽时触发"},
+{"en":"This may cause situation where you will just go to GC exchange every login.","zh":"这可能导致你每次登录都要前往大国防联军兑换点。"},
+{"en":"Ceruleum tanks remaining to trigger delivery, less or equal","zh":"触发交付的剩余青磷水箱数，小于或等于"},
+{"en":"FC points remaining to trigger delivery, less or equal","zh":"触发交付的剩余部队点数，小于或等于"},
+{"en":"Use Priority seal allowance, if possible","zh":"如有可能，使用军票优先配额"},
+{"en":"Exclude {Data.NameWithWorldCensored}##item","zh":"排除 {Data.NameWithWorldCensored}##item"},
+{"en":"Use Free Company seal buff, if possible","zh":"如有可能，使用部队军票增益"},
+{"en":"Exclude {Data.NameWithWorldCensored}","zh":"排除 {Data.NameWithWorldCensored}"},
+{"en":"Buy buff if needed","zh":"需要时购买增益"},
+{"en":"Exclude {Data.NameWithWorldCensored} from buff purchase","zh":"从增益购买中排除 {Data.NameWithWorldCensored}"},
+{"en":"Only when Multi Mode is active","zh":"仅在多开模式启用时"}
+]}

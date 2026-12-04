@@ -1,0 +1,1 @@
+{"file":"AutoRetainer/AutoRetainer.cs","entries":[{"en":"Debug mode {(config.Verbose ? \"enabled\" : \"disabled\")}","zh":"调试模式{(config.Verbose ? \"已启用\" : \"已禁用\")}"},{"en":"Night mode {(C.NightMode ? \"enabled\" : \"disabled\")}","zh":"夜间模式{(C.NightMode ? \"已启用\" : \"已禁用\")}"},{"en":"Shutdown timer cleared","zh":"关机计时已清除"},{"en":"Shutting down in {time}","zh":"将在 {time} 后关机"}]}

@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/NewYesAlreadyManager.cs
+  期望字节数: 1395
+  git blob sha: c72e927238e13177c3054279803bde3a6e9b1235
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/NewYesAlreadyManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\NewYesAlreadyManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\NewYesAlreadyManager.cs.json
+
+path: AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs
+  期望字节数: 1367
+  git blob sha: a6aa376c814b2f04d0b2b996c3af11b039f2826c
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Tasks\TaskInteractWithNearestPanel.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Tasks\TaskInteractWithNearestPanel.cs.json
+
+path: AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExploration.cs
+  期望字节数: 1356
+  git blob sha: 6bbcb43af147aead62ab29d77a3cb98f588e6e35
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/Readers/ReaderAirShipExploration.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\Readers\ReaderAirShipExploration.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\Readers\ReaderAirShipExploration.cs.json

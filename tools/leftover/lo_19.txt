@@ -1,0 +1,61 @@
+### 文件: AutoRetainer/Scheduler/SchedulerMain.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/SchedulerMain.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/19_SchedulerMain.json
+仍是英文的字面量：
+- en: "Plugin is enabled, reason: {reason}"
+  调用: DebugLog  比较语境: False
+- en: "Plugin disabled"
+  调用: DebugLog  比较语境: False
+- en: "Using VentureOverride = {VentureOverride}"
+  调用: DebugLog  比较语境: False
+- en: "Next planned venture: {next}, current venture: {ret.VentureID}"
+  调用: DebugLog  比较语境: False
+- en: "Is last planned venture: {completed}"
+  调用: DebugLog  比较语境: False
+- en: "Next venture ID is zero, planner is to be disabled"
+  调用:   比较语境: False
+- en: "Completed and behavior is {adata.VenturePlan.PlanCompleteBehavior}"
+  调用: DebugLog  比较语境: False
+- en: "Reassigning this venture and disabling planner"
+  调用: DebugLog  比较语境: False
+- en: "Assigning quick venture"
+  调用: DebugLog  比较语境: False
+- en: "Now disabling planner"
+  调用: DebugLog  比较语境: False
+- en: "Scheduling closing and disabling plugin as MultiMode is running"
+  调用: DebugLog  比较语境: False
+- en: "Scheduling closing as Artisan is running"
+  调用: DebugLog  比较语境: False
+- en: "Scheduling plugin disabling (behavior={behavior})"
+  调用: DebugLog  比较语境: False
+- en: "Scheduling retainer list closing (behavior={behavior})"
+  调用: DebugLog  比较语境: False
+- en: "Scheduling retainer list closing (multi mode)"
+  调用: DebugLog  比较语境: False
+- en: "Behavior: {behavior}"
+  调用: DebugLog  比较语境: False
+- en: "Scheduling retainer list closing (behavior={behavior})"
+  调用: DebugLog  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/19_TaskAssignHuntingVenture.json
+仍是英文的字面量：
+- en: "GenericSelectByName({Lang.HuntingVentureNames})"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/19_TaskDeliverItems.json
+仍是英文的字面量：
+- en: "Wait until teleportation completed"
+  调用: <arrow>  比较语境: False
+- en: "Initiate GC delivery"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Scheduler/Tasks/TaskDesynthItems.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Scheduler/Tasks/TaskDesynthItems.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/19_TaskDesynthItems.json
+仍是英文的字面量：
+- en: "Desynthing {ExcelItemHelper.GetName(ExcelItemHelper.Get(item->ItemId), true)} [Container={item->Container},Slot={item->Slot}]"
+  调用: Info  比较语境: False

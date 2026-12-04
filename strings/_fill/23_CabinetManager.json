@@ -1,0 +1,1 @@
+{"file":"AutoRetainer/Services/CabinetManager.cs","entries":[{"en":"Wait until inventory update","zh":"等待背包更新"},{"en":"Store Item {ExcelItemHelper.GetName(id, true)} in cabinet","zh":"将物品 {ExcelItemHelper.GetName(id, true)} 放入收藏柜"},{"en":"Store Item {ExcelItemHelper.GetName(id, true)} in cabinet master task","zh":"将物品 {ExcelItemHelper.GetName(id, true)} 放入收藏柜（主任务）"}]}

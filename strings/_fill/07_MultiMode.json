@@ -1,0 +1,1 @@
+{"file":"AutoRetainer/Modules/Multi/MultiMode.cs","entries":[{"en":"Multi Mode","zh":"多开模式"},{"en":"Would change character to {data?.NameWithWorldCensored ?? \"Logout\"}","zh":"将切换角色为 {data?.NameWithWorldCensored ?? \"Logout\"}"}]}

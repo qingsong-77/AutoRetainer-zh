@@ -1,0 +1,6 @@
+path: AutoRetainer/Modules/Voyage/VoyageCalculator/Unlocks.cs
+  期望字节数: 17368
+  git blob sha: 16f45c0140ff8b4af601f1ce6321d5ce88a29a8f
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/Voyage/VoyageCalculator/Unlocks.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\Voyage\VoyageCalculator\Unlocks.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\Voyage\VoyageCalculator\Unlocks.cs.json

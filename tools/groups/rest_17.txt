@@ -1,0 +1,6 @@
+path: AutoRetainer/Modules/BailoutManager.cs
+  期望字节数: 11340
+  git blob sha: a8ab233ec47c4597f221064f10789ce9732087b7
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/BailoutManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\BailoutManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\BailoutManager.cs.json

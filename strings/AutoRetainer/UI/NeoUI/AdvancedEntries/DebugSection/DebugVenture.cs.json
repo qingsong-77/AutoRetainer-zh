@@ -1,0 +1,15 @@
+{
+  "file": "AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVenture.cs",
+  "entries": [
+    { "en": "Enabled: {addon->AssignButton->IsEnabled}", "zh": "启用: {addon->AssignButton->IsEnabled}" },
+    { "en": "Venture id", "zh": "探险 ID" },
+    { "en": "Venture name", "zh": "探险名称" },
+    { "en": "Clear Venture list", "zh": "清空探险列表" },
+    { "en": "SelectSpecificVenture Name", "zh": "按名称选择指定探险" },
+    { "en": "TaskAssignHuntingVenture", "zh": "任务-指派狩猎探险" },
+    { "en": "TaskAssignFieldExploration", "zh": "任务-指派野外探索" },
+    { "en": "Select", "zh": "选择" },
+    { "en": "Ventures", "zh": "探险列表" },
+    { "en": "GetAvailableVentureNames", "zh": "获取可用探险名称" }
+  ]
+}

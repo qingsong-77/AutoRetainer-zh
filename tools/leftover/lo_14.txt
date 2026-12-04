@@ -1,0 +1,49 @@
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskRedeployVessel.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskRedeployVessel.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/14_TaskRedeployVessel.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskRedeployVessel)} name={name}, type={type}"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskRepairAll.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskRepairAll.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/14_TaskRepairAll.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskRepairAll)}"
+  调用: Log  比较语境: False
+- en: "Repair {itemIndex}"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskSelectVesselByName.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskSelectVesselByName.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/14_TaskSelectVesselByName.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskSelectVesselByName)} ({name})"
+  调用: Log  比较语境: False
+- en: "TaskSelectVesselByName: {name}"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/VoyageCalculator/Build.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/VoyageCalculator/Build.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/14_Build.json
+仍是英文的字面量：
+- en: "{HullIdentifier}{SternIdentifier}{BowIdentifier}{BridgeIdentifier}"
+  调用: None  比较语境: False
+- en: "{identifier.Replace("
+  调用: None  比较语境: False
+- en: "{Rank} - {this}"
+  调用: None  比较语境: False
+- en: "{HullIdentifier}{SternIdentifier}{BowIdentifier}{BridgeIdentifier}"
+  调用: None  比较语境: False
+- en: "{identifier.Replace("
+  调用: None  比较语境: False
+- en: "{ToIdentifier((ushort)(partId - 20))}+"
+  调用: <arrow>  比较语境: False
+- en: "{ToIdentifier((ushort)(partId - 20))}+"
+  调用: <arrow>  比较语境: False
+- en: "{ToIdentifier((ushort)(partId - 20))}+"
+  调用: <arrow>  比较语境: False
+- en: "{ToIdentifier((ushort)(partId - 20))}+"
+  调用: <arrow>  比较语境: False
+- en: "{ToIdentifier((ushort)(partId - 20))}+"
+  调用: <arrow>  比较语境: False

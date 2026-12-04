@@ -1,0 +1,9 @@
+{
+  "file": "AutoRetainer/Modules/Safety.cs",
+  "entries": [
+    {
+      "en": "Unsafe option removed: character {Censor.Character(x.Name)} - {nameof(GCDeliveryType.Show_All_Items)}",
+      "zh": "已移除不安全的选项：角色 {Censor.Character(x.Name)} - {nameof(GCDeliveryType.Show_All_Items)}"
+    }
+  ]
+}

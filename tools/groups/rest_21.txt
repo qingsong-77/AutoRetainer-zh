@@ -1,0 +1,6 @@
+path: AutoRetainer/Internal/InventoryManagement/NpcSaleManager.cs
+  期望字节数: 9949
+  git blob sha: 55ce438cf95c5d453e19194d70368c8bb356e40d
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Internal/InventoryManagement/NpcSaleManager.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Internal\InventoryManagement\NpcSaleManager.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Internal\InventoryManagement\NpcSaleManager.cs.json

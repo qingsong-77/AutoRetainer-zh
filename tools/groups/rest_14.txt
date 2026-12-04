@@ -1,0 +1,6 @@
+path: AutoRetainer/Scheduler/Tasks/TaskTeleportToProperty.cs
+  期望字节数: 12222
+  git blob sha: f9d2c06ac99a9ecfa436a3062728efb5c19739f0
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Scheduler/Tasks/TaskTeleportToProperty.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Scheduler\Tasks\TaskTeleportToProperty.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Scheduler\Tasks\TaskTeleportToProperty.cs.json

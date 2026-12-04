@@ -1,0 +1,17 @@
+{"file":"AutoRetainer/UI/MainWindow/SharedUI.cs","entries":[
+{"en":"This character is located on a data center which you have temporarily disabled. Navigate to configuration to remove it.","zh":"该角色所在的服务器已被你临时禁用。请前往配置将其移除。"},
+{"en":"Configuration","zh":"配置"},
+{"en":"{Censor.Character(data.Name)} {overrideTitle ?? \"Configuration\"}##conf","zh":"{Censor.Character(data.Name)} {overrideTitle ?? \"配置\"}##conf"},
+{"en":"Service Account Selection","zh":"服务账号选择"},
+{"en":"Service Account {data.ServiceAccount + 1}","zh":"服务账号 {data.ServiceAccount + 1}"},
+{"en":"Service Account {i}","zh":"服务账号 {i}"},
+{"en":"Preferred Character","zh":"优先角色"},
+{"en":"When operating in multi mode, if there are no other characters with imminent ventures to collect, it will relog back to your preferred character.","zh":"在多开模式下运行时，若没有其他角色有即将到期的探险可收取，将重新登录回你的优先角色。"},
+{"en":"Character Data Expunge/Reset","zh":"角色数据清除/重置"},
+{"en":"Exclude Character","zh":"排除角色"},
+{"en":"Excluding this character will immediately reset it's settings, remove it from this list and exclude all retainers from being processed. You can still run manual tasks on it's retainers. You can cancel this action in settings.","zh":"排除该角色会立即重置其设置、将其从该列表中移除，并排除其全部雇员不再处理。你仍可对其雇员执行手动任务。此操作可在设置中取消。"},
+{"en":"Reset character data","zh":"重置角色数据"},
+{"en":"Character's saved data will be removed without excluding it. Character data will be regenerated once you log back into this character.","zh":"角色的已保存数据将被删除，但不会排除该角色。重新登录该角色后数据会重新生成。"},
+{"en":"Clear Free company data","zh":"清除部队数据"},
+{"en":"Free company data, airships and submersibles will be removed from this character. Data will be regenerated once available.","zh":"该角色的部队数据、飞空艇与潜水艇信息将被删除。数据在可用后会重新生成。"}
+]}

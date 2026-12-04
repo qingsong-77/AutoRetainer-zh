@@ -1,0 +1,95 @@
+### 文件: AutoRetainer/Modules/IPC.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/IPC.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/05_IPC.json
+仍是英文的字面量：
+- en: "IPC init"
+  调用: Log  比较语境: False
+- en: "AutoRetainer.Init"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetSuppressed"
+  调用:   比较语境: False
+- en: "AutoRetainer.SetSuppressed"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetMultiModeEnabled"
+  调用:   比较语境: False
+- en: "AutoRetainer.SetMultiModeEnabled"
+  调用:   比较语境: False
+- en: "AutoRetainer.SetVenture"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetOfflineCharacterData"
+  调用:   比较语境: False
+- en: "AutoRetainer.WriteOfflineCharacterData"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetAdditionalRetainerData"
+  调用:   比较语境: False
+- en: "AutoRetainer.WriteAdditionalRetainerData"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetRegisteredCIDs"
+  调用:   比较语境: False
+- en: "IPC Shutdown"
+  调用: Log  比较语境: False
+- en: "AutoRetainer.Init"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetSuppressed"
+  调用:   比较语境: False
+- en: "AutoRetainer.SetSuppressed"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetMultiModeEnabled"
+  调用:   比较语境: False
+- en: "AutoRetainer.SetMultiModeEnabled"
+  调用:   比较语境: False
+- en: "AutoRetainer.SetVenture"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetOfflineCharacterData"
+  调用:   比较语境: False
+- en: "AutoRetainer.WriteOfflineCharacterData"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetAdditionalRetainerData"
+  调用:   比较语境: False
+- en: "AutoRetainer.WriteAdditionalRetainerData"
+  调用:   比较语境: False
+- en: "AutoRetainer.GetRegisteredCIDs"
+  调用:   比较语境: False
+- en: "Received retainer postprocess request finish"
+  调用: Log  比较语境: False
+- en: "Received character postprocess request finish"
+  调用: Log  比较语境: False
+- en: "Retainer Postprocess request from {pluginName} already exist"
+  调用: Exception  比较语境: False
+- en: "Retainer Postprocess requested from {pluginName}"
+  调用: Log  比较语境: False
+- en: "Character Postprocess request from {pluginName} already exist"
+  调用: Exception  比较语境: False
+- en: "Character Postprocess requested from {pluginName}"
+  调用: Log  比较语境: False
+- en: "Setting {field.Name} to {field.GetValue(data)}"
+  调用: Verbose  比较语境: False
+- en: "Setting {field.Name} to {field.GetValue(data)}"
+  调用: Verbose  比较语境: False
+- en: "Firing FireSendRetainerToVentureEvent for {retainer}"
+  调用: Log  比较语境: False
+- en: "Firing FireRetainerPostprocessTaskRequestEvent for {retainer}"
+  调用: Log  比较语境: False
+- en: "Firing FireRetainerPostprocessEvent for {retainer} for plugin {pluginName}"
+  调用: Log  比较语境: False
+- en: "Firing FireCharacterPostprocessTaskRequestEvent"
+  调用: Log  比较语境: False
+- en: "Firing FireCharacterPostprocessEvent for plugin {pluginName}"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/MiniTA.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/MiniTA.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/05_MiniTA.json
+仍是英文的字面量：
+- en: "Skip_Yesno_{m.Text}"
+  调用: Throttle  比较语境: False
+- en: "Confirming repair"
+  调用: Log  比较语境: False
+- en: "Confirming registration"
+  调用: Log  比较语境: False
+- en: "Selecting cutscene skipping"
+  调用: DebugLog  比较语境: False
+- en: "Ok: {m.Text} || {m.Text.ContainsPartOf(Svc.Data.GetExcelSheet<Lobby>().GetRow(618).Text)}"
+  调用: Debug  比较语境: False
+- en: "Addon{(nint)m.Addon}"
+  调用: Throttle  比较语境: False

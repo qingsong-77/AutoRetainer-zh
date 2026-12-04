@@ -1,0 +1,153 @@
+{
+  "file": "AutoRetainer/Helpers/Utils.cs",
+  "entries": [
+    {
+      "en": "Insufficient fuel. To ensure stable operation, you must have 30 or more ceruleum tanks, this is a hard requirement. You have only {fuelInInventory} ceruleum tanks. Please replenish your fuel. Character excluded from submarines.",
+      "zh": "燃料不足。为确保稳定运行，你必须拥有 30 个或以上的青磷水罐，这是硬性要求。你目前只有 {fuelInInventory} 个青磷水罐。请补充燃料。该角色已被排除在潜水艇任务之外。"
+    },
+    {
+      "en": "Lifestream plugin is not installed or not enabled. You have to install and enable it in order for {function} to work. Click here if you would like to open an instruction on how to do so.",
+      "zh": "Lifestream 插件未安装或未启用。你必须安装并启用它，{function} 才能正常工作。若需要查看操作说明，请点击此处。"
+    },
+    {
+      "en": "this function",
+      "zh": "此功能"
+    },
+    {
+      "en": "Lifestream is not installed",
+      "zh": "Lifestream 未安装"
+    },
+    {
+      "en": "Lifestream plugin is required to use {function}. Click here for a guide on how to install it.",
+      "zh": "使用 {function} 需要 Lifestream 插件。点击此处查看安装指南。"
+    },
+    {
+      "en": "Item with identifier {item} is invalid",
+      "zh": "标识符为 {item} 的物品无效"
+    },
+    {
+      "en": "Item {data.GetName()} is already present in protection list",
+      "zh": "物品 {data.GetName()} 已在保护列表中"
+    },
+    {
+      "en": "Item {data.GetName()} is protected",
+      "zh": "物品 {data.GetName()} 受保护"
+    },
+    {
+      "en": "Item {data.GetName()} is already present in quick venture sell list",
+      "zh": "物品 {data.GetName()} 已在快速探险出售列表中"
+    },
+    {
+      "en": "Item {data.GetName()} is already present in unconditional sell list",
+      "zh": "物品 {data.GetName()} 已在无条件出售列表中"
+    },
+    {
+      "en": "Item {data.GetName()} is already present in discard list",
+      "zh": "物品 {data.GetName()} 已在丢弃列表中"
+    },
+    {
+      "en": "Item {data.GetName()} is already present in desynthesis list",
+      "zh": "物品 {data.GetName()} 已在分解列表中"
+    },
+    {
+      "en": "Invalid command {kind}",
+      "zh": "无效命令 {kind}"
+    },
+    {
+      "en": "Unnamed Plan {plan.GUID.GetDisplayTag()}",
+      "zh": "未命名方案 {plan.GUID.GetDisplayTag()}"
+    },
+    {
+      "en": "Could not determite accessed grand company",
+      "zh": "无法确定已访问的大国防联军"
+    },
+    {
+      "en": "Requested discard of slot {type}[{slotIndex}], item {ExcelItemHelper.GetName(expectedItem)}, is protected, can not discard",
+      "zh": "请求丢弃槽位 {type}[{slotIndex}]，物品 {ExcelItemHelper.GetName(expectedItem)} 受保护，无法丢弃"
+    },
+    {
+      "en": "Would discard {(nint)slot:X} {ExcelItemHelper.GetName(slot->ItemId, true)} x{slot->Quantity}, {type}[{slotIndex}]",
+      "zh": "将丢弃 {(nint)slot:X} {ExcelItemHelper.GetName(slot->ItemId, true)} x{slot->Quantity}，{type}[{slotIndex}]"
+    },
+    {
+      "en": "Requested discard of slot {type}[{slotIndex}], expected item {ExcelItemHelper.GetName(expectedItem)}, contained {slotIndex}, can not discard",
+      "zh": "请求丢弃槽位 {type}[{slotIndex}]，期望物品 {ExcelItemHelper.GetName(expectedItem)}，实际包含 {slotIndex}，无法丢弃"
+    },
+    {
+      "en": "Private Third Class",
+      "zh": "三等兵"
+    },
+    {
+      "en": "Private Second Class",
+      "zh": "二等兵"
+    },
+    {
+      "en": "Private First Class",
+      "zh": "一等兵"
+    },
+    {
+      "en": "Corporal",
+      "zh": "上等兵"
+    },
+    {
+      "en": "Sergeant Third Class",
+      "zh": "三等军士"
+    },
+    {
+      "en": "Sergeant Second Class",
+      "zh": "二等军士"
+    },
+    {
+      "en": "Sergeant First Class",
+      "zh": "一等军士"
+    },
+    {
+      "en": "Chief Sergeant",
+      "zh": "上等军士"
+    },
+    {
+      "en": "Second Lieutenant",
+      "zh": "少尉"
+    },
+    {
+      "en": "First Lieutenant",
+      "zh": "中尉"
+    },
+    {
+      "en": "Captain",
+      "zh": "上尉"
+    },
+    {
+      "en": "Second Commander",
+      "zh": "少校"
+    },
+    {
+      "en": "First Commander",
+      "zh": "中校"
+    },
+    {
+      "en": "High Commander",
+      "zh": "上校"
+    },
+    {
+      "en": "Rear Marshal",
+      "zh": "准将"
+    },
+    {
+      "en": "Vice Marshal",
+      "zh": "少将"
+    },
+    {
+      "en": "Marshal",
+      "zh": "中将"
+    },
+    {
+      "en": "Grand Marshal",
+      "zh": "上将"
+    },
+    {
+      "en": "Champion",
+      "zh": "冠军"
+    }
+  ]
+}

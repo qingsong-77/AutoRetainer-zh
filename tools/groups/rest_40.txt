@@ -1,0 +1,20 @@
+path: AutoRetainer/Modules/FPSLimiter.cs
+  期望字节数: 1707
+  git blob sha: 540ab2ab5104dec388ecb43396a39b49a27c35f2
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Modules/FPSLimiter.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Modules\FPSLimiter.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Modules\FPSLimiter.cs.json
+
+path: AutoRetainer/Helpers/YesAlready.cs
+  期望字节数: 1654
+  git blob sha: cf8684f2d1b1b0dd87ea11fb3d2ddbaba7f12809
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Helpers/YesAlready.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Helpers\YesAlready.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Helpers\YesAlready.cs.json
+
+path: AutoRetainer/Services/AnomalyWindow.cs
+  期望字节数: 1651
+  git blob sha: 349abd982651711e39a6cfd43fba78b9e8c64571
+  URL: https://raw.githubusercontent.com/PunishXIV/AutoRetainer/master/AutoRetainer/Services/AnomalyWindow.cs
+  原文写到: F:\DSH 空间\AutoRetainer-zh\raw\AutoRetainer\Services\AnomalyWindow.cs
+  译文写到: F:\DSH 空间\AutoRetainer-zh\strings\AutoRetainer\Services\AnomalyWindow.cs.json

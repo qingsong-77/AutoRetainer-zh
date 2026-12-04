@@ -1,0 +1,37 @@
+{
+  "file": "AutoRetainer/Modules/Voyage/VoyageScheduler.cs",
+  "entries": [
+    {
+      "en": "Closing repair window (CompanyCraftSupply)",
+      "zh": "正在关闭修理窗口（CompanyCraftSupply）"
+    },
+    {
+      "en": "Closing repair window (AirShipPartsMenu)",
+      "zh": "正在关闭修理窗口（AirShipPartsMenu）"
+    },
+    {
+      "en": "Found yesno, repair request success",
+      "zh": "找到确认对话框，修理请求成功"
+    },
+    {
+      "en": "Executing CompanyCraftSupply repair request on slot {slot} ",
+      "zh": "正在为栏位 {slot} 执行 CompanyCraftSupply 修理请求 "
+    },
+    {
+      "en": "Executing AirShipPartsMenu repair request on slot {slot} ",
+      "zh": "正在为栏位 {slot} 执行 AirShipPartsMenu 修理请求 "
+    },
+    {
+      "en": "Targeting workshop CP",
+      "zh": "正在选中工房交互点"
+    },
+    {
+      "en": "Locking on workshop CP",
+      "zh": "正在锁定工房交互点"
+    },
+    {
+      "en": "Interacting with workshop CP",
+      "zh": "正在与工房交互点交互"
+    }
+  ]
+}

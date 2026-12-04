@@ -1,0 +1,37 @@
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskInteractWithNearestPanel.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/13_TaskInteractWithNearestPanel.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskInteractWithNearestPanel)} interact={interact}"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskPickSubmarineRoute.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskPickSubmarineRoute.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/13_TaskPickSubmarineRoute.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskPickSubmarineRoute)}, map={map}, points={points.Print()}"
+  调用: Log  比较语境: False
+- en: "PickMap({map})"
+  调用: <arrow>  比较语境: False
+- en: "PickPoint({name})"
+  调用: <arrow>  比较语境: False
+- en: "Task enqueued (immediate): {nameof(TaskPickSubmarineRoute)}, map={map}, points={points.Print()}"
+  调用: Log  比较语境: False
+- en: "PickMap({map})"
+  调用: <arrow>  比较语境: False
+- en: "PickPoint({name})"
+  调用: <arrow>  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskQuitMenu.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskQuitMenu.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/13_TaskQuitMenu.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskQuitMenu)}"
+  调用: Log  比较语境: False
+
+### 文件: AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs
+原始源码: F:/DSH 空间/AutoRetainer-zh/raw/AutoRetainer/Modules/Voyage/Tasks/TaskRedeployPreviousLog.cs
+译文写到: F:/DSH 空间/AutoRetainer-zh/strings/_fill/13_TaskRedeployPreviousLog.json
+仍是英文的字面量：
+- en: "Task enqueued: {nameof(TaskRedeployPreviousLog)}"
+  调用: Log  比较语境: False
