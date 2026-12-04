@@ -16,7 +16,8 @@ param(
     [switch]$SkipBuild
 )
 
-$ErrorActionPreference = "Stop"
+# 不用 ErrorActionPreference=Stop：PowerShell 5.1 会把原生命令写到 stderr 的普通提示
+# （git 进度条、dotnet restore 日志）当成终止性错误。统一改用 $LASTEXITCODE 判定。
 $zh = Split-Path $PSScriptRoot -Parent
 $patched = Join-Path $zh "patched"
 $dev = Join-Path $env:APPDATA "XIVLauncher\addon\Hooks\dev"
@@ -58,11 +59,11 @@ Write-Host "      OK: $dev"
 Write-Host "[3/5] 准备上游源码 ..." -ForegroundColor Cyan
 if (-not (Test-Path $Repo)) {
     if ($SkipClone) { Fail "目录不存在：$Repo" "去掉 -SkipClone 让它自动 clone" }
-    git clone --recursive https://github.com/PunishXIV/AutoRetainer.git $Repo
+    & git clone --recursive https://github.com/PunishXIV/AutoRetainer.git $Repo 2>&1 | ForEach-Object { Write-Host $_ }
     if ($LASTEXITCODE -ne 0) { Fail "git clone 失败" "检查网络 / 代理，或先手动 clone 到 $Repo 再加 -SkipClone" }
 }
 Push-Location $Repo
-git submodule update --init --recursive
+& git submodule update --init --recursive 2>&1 | ForEach-Object { Write-Host $_ }
 if ($LASTEXITCODE -ne 0) { Fail "子模块拉取失败" "git submodule update --init --recursive 需要能访问 github.com" }
 Pop-Location
 Write-Host "      OK: $Repo"
@@ -85,7 +86,7 @@ if ($SkipBuild) { Write-Host "(-SkipBuild) 结束"; exit 0 }
 # ---------- 5. 编译 ----------
 Write-Host "[5/5] 编译 ..." -ForegroundColor Cyan
 $proj = Join-Path $Repo "AutoRetainer\AutoRetainer.csproj"
-& dotnet build $proj -c Release
+& dotnet build $proj -c Release 2>&1 | ForEach-Object { Write-Host $_ }
 if ($LASTEXITCODE -ne 0) {
     Fail "编译失败（报错见上）" "把上面的 error 行贴出来，按国服 API 差异修"
 }
