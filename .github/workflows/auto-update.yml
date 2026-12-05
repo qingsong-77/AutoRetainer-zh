@@ -120,12 +120,18 @@ jobs:
             try { $prev = (Get-Content $pm -Raw | ConvertFrom-Json)[0].AssemblyVersion } catch {}
           }
           $releaseVer = $upstreamVer
+          # 打包流程（本 workflow）变了也要 +1，否则卫月认为"已是最新"不会更新
+          $wfSha = (& git log -1 --format=%H -- .github/workflows/auto-update.yml).Trim()
+          $lastWf = ""
+          if (Test-Path "repo\.last-workflow-sha") { $lastWf = (Get-Content "repo\.last-workflow-sha" -Raw).Trim() }
+          $recipeChanged = ($wfSha -ne $lastWf)
+          Write-Host "打包流程变更: $recipeChanged ($($wfSha.Substring(0,7)) vs '$($lastWf)')"
           if ($prev) {
             $pv = [version]$prev
             $uv = [version]$upstreamVer
             if ($uv -gt $pv) { $releaseVer = $upstreamVer }
-            elseif ($uv -eq $pv -and $env:CHANGED -eq "true") {
-              # 上游没变但汉化内容变了 → 第 4 段 +1，让卫月能识别成"有更新"
+            elseif ($uv -eq $pv -and ($env:CHANGED -eq "true" -or $recipeChanged)) {
+              # 上游没变但汉化内容/打包流程变了 → 第 4 段 +1，让卫月能识别成"有更新"
               $releaseVer = "$($pv.Major).$($pv.Minor).$($pv.Build).$($pv.Revision + 1)"
             }
           }
@@ -150,7 +156,18 @@ jobs:
           $stage = "stage\AutoRetainer"
           Remove-Item -Recurse -Force "stage" -ErrorAction SilentlyContinue
           New-Item -ItemType Directory -Force $stage | Out-Null
-          Get-ChildItem $out -File | Where-Object { $_.Extension -in '.dll', '.json' } | Copy-Item -Destination $stage -Force
+
+          # 必须整目录递归拷贝：插件图标在 res\*.png，只拷 dll/json 会导致图标变成文件名文字
+          Get-ChildItem $out -Recurse -File |
+            Where-Object { $_.Extension -notin '.pdb', '.xml' } |
+            ForEach-Object {
+              $rel = $_.FullName.Substring($out.Length).TrimStart('\', '/')
+              $target = Join-Path $stage $rel
+              New-Item -ItemType Directory -Force (Split-Path $target) | Out-Null
+              Copy-Item $_.FullName $target -Force
+            }
+          Write-Host "打包内容（前 20 项）："
+          Get-ChildItem $stage -Recurse -File | Select-Object -First 20 -ExpandProperty FullName
 
           # 关键：zip 内的 manifest 必须带 AssemblyVersion，否则卫月报
           # "Distributed plugin version does not match repo version, distributed: (空) repo: x.y.z"
@@ -158,6 +175,9 @@ jobs:
           $m | Add-Member -NotePropertyName AssemblyVersion -NotePropertyValue $v -Force
           ($m | ConvertTo-Json -Depth 5) | Out-File "$stage\AutoRetainer.json" -Encoding utf8
           Write-Host "manifest 版本: $((Get-Content "$stage\AutoRetainer.json" -Raw | ConvertFrom-Json).AssemblyVersion)"
+          $png = @(Get-ChildItem $stage -Recurse -Filter *.png -ErrorAction SilentlyContinue)
+          Write-Host "图标文件数: $($png.Count)"
+          if ($png.Count -eq 0) { Write-Warning "没有找到 res\*.png，图标会显示成文件名" }
 
           Compress-Archive -Path "$stage\*" -DestinationPath "AutoRetainer.zip" -Force
           Get-ChildItem "AutoRetainer.zip" | Select-Object Name, Length
@@ -208,6 +228,9 @@ jobs:
           $json = ,@($entry) | ConvertTo-Json -Depth 5
           New-Item -ItemType Directory -Force "repo" | Out-Null
           $json | Out-File "repo\pluginmaster.json" -Encoding utf8
+          # 记录本次打包流程的 commit，下次据此判断"打包逻辑是否变了" → 变了就 +1 版本
+          (& git log -1 --format=%H -- .github/workflows/auto-update.yml).Trim() |
+            Out-File "repo\.last-workflow-sha" -Encoding utf8
           Get-Content "repo\pluginmaster.json" -Raw
 
           # 旧的 docs/（Pages 尝试）不再使用，顺手清掉，避免有人误订阅那个地址
