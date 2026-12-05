@@ -152,12 +152,13 @@ jobs:
         shell: pwsh
         run: |
           $v = "${{ steps.ver.outputs.release }}"
-          $out = "upstream\AutoRetainer\bin\Release"
-          $stage = "stage\AutoRetainer"
+          # 必须转成绝对路径：Get-ChildItem 返回的是绝对路径，用相对长度截取会算错
+          $out = (Resolve-Path "upstream\AutoRetainer\bin\Release").Path.TrimEnd('\', '/')
+          $stage = (Join-Path $env:GITHUB_WORKSPACE "stage\AutoRetainer")
           Remove-Item -Recurse -Force "stage" -ErrorAction SilentlyContinue
           New-Item -ItemType Directory -Force $stage | Out-Null
 
-          # 必须整目录递归拷贝：插件图标在 res\*.png，只拷 dll/json 会导致图标变成文件名文字
+          # 整目录递归拷贝：插件图标在 res\*.png，只拷 dll/json 会导致图标变成文件名文字
           Get-ChildItem $out -Recurse -File |
             Where-Object { $_.Extension -notin '.pdb', '.xml' } |
             ForEach-Object {
@@ -168,6 +169,12 @@ jobs:
             }
           Write-Host "打包内容（前 20 项）："
           Get-ChildItem $stage -Recurse -File | Select-Object -First 20 -ExpandProperty FullName
+          # 硬校验：根目录必须有 dll，否则卫月会报 "Plugin DLL file ... did not exist"
+          if (-not (Test-Path (Join-Path $stage "AutoRetainer.dll"))) {
+            Write-Host "stage 目录结构："
+            Get-ChildItem $stage -Recurse | Select-Object -First 40 -ExpandProperty FullName
+            throw "打包失败：stage 根目录缺少 AutoRetainer.dll"
+          }
 
           # 关键：zip 内的 manifest 必须带 AssemblyVersion，否则卫月报
           # "Distributed plugin version does not match repo version, distributed: (空) repo: x.y.z"
@@ -181,6 +188,16 @@ jobs:
 
           Compress-Archive -Path "$stage\*" -DestinationPath "AutoRetainer.zip" -Force
           Get-ChildItem "AutoRetainer.zip" | Select-Object Name, Length
+
+          # 终极校验：zip 根目录必须有 AutoRetainer.dll 与 AutoRetainer.json
+          $zip = [System.IO.Compression.ZipFile]::OpenRead((Resolve-Path "AutoRetainer.zip").Path)
+          $names = $zip.Entries | ForEach-Object { $_.FullName }
+          $zip.Dispose()
+          Write-Host "zip 内条目数: $($names.Count)"
+          $names | Select-Object -First 10 | ForEach-Object { Write-Host "  $_" }
+          foreach ($need in @("AutoRetainer.dll", "AutoRetainer.json")) {
+            if ($names -notcontains $need) { throw "zip 根目录缺少 $need" }
+          }
 
       # ---------- 4. 发布到固定地址 ----------
       - name: 发布 Release（固定标签 zh → 下载地址永远不变）
