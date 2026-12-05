@@ -6,18 +6,18 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "AutoRetainer/4.6.2.24": {
+      "AutoRetainer/4.6.2.25": {
         "dependencies": {
-          "AutoRetainerAPI": "4.6.2.24",
+          "AutoRetainerAPI": "4.6.2.25",
           "CsvHelper": "33.1.0",
-          "ECommons": "4.6.2.24",
-          "ECommons.IPC": "4.6.2.24",
+          "ECommons": "4.6.2.25",
+          "ECommons.IPC": "4.6.2.25",
           "MemoryPack": "1.21.4",
-          "NightmareUI": "4.6.2.24",
-          "NightmareUI.OtterGuiWrapper": "4.6.2.24",
+          "NightmareUI": "4.6.2.25",
+          "NightmareUI.OtterGuiWrapper": "4.6.2.25",
           "NotificationMasterAPI": "1.0.0.1",
-          "OtterGui": "4.6.2.24",
-          "PunishLib": "4.6.2.24"
+          "OtterGui": "4.6.2.25",
+          "PunishLib": "4.6.2.25"
         },
         "runtime": {
           "AutoRetainer.dll": {}
@@ -85,9 +85,9 @@
           }
         }
       },
-      "AutoRetainerAPI/4.6.2.24": {
+      "AutoRetainerAPI/4.6.2.25": {
         "dependencies": {
-          "ECommons": "4.6.2.24"
+          "ECommons": "4.6.2.25"
         },
         "runtime": {
           "AutoRetainerAPI.dll": {
@@ -96,50 +96,50 @@
           }
         }
       },
-      "ECommons/4.6.2.24": {
+      "ECommons/4.6.2.25": {
         "runtime": {
           "ECommons.dll": {
-            "assemblyVersion": "4.6.2.24",
-            "fileVersion": "4.6.2.24"
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
           }
         }
       },
-      "ECommons.IPC/4.6.2.24": {
+      "ECommons.IPC/4.6.2.25": {
         "dependencies": {
-          "ECommons": "4.6.2.24"
+          "ECommons": "4.6.2.25"
         },
         "runtime": {
           "ECommons.IPC.dll": {
-            "assemblyVersion": "4.6.2.24",
-            "fileVersion": "4.6.2.24"
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
           }
         }
       },
-      "NightmareUI/4.6.2.24": {
+      "NightmareUI/4.6.2.25": {
         "dependencies": {
-          "ECommons": "4.6.2.24"
+          "ECommons": "4.6.2.25"
         },
         "runtime": {
           "NightmareUI.dll": {
-            "assemblyVersion": "4.6.2.24",
-            "fileVersion": "4.6.2.24"
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
           }
         }
       },
-      "NightmareUI.OtterGuiWrapper/4.6.2.24": {
+      "NightmareUI.OtterGuiWrapper/4.6.2.25": {
         "dependencies": {
-          "ECommons": "4.6.2.24",
-          "NightmareUI": "4.6.2.24",
-          "OtterGui": "4.6.2.24"
+          "ECommons": "4.6.2.25",
+          "NightmareUI": "4.6.2.25",
+          "OtterGui": "4.6.2.25"
         },
         "runtime": {
           "NightmareUI.OtterGuiWrapper.dll": {
-            "assemblyVersion": "4.6.2.24",
-            "fileVersion": "4.6.2.24"
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
           }
         }
       },
-      "OtterGui/4.6.2.24": {
+      "OtterGui/4.6.2.25": {
         "dependencies": {
           "JetBrains.Annotations": "2024.3.0",
           "Microsoft.Extensions.DependencyInjection": "9.0.2"
@@ -151,21 +151,21 @@
           }
         }
       },
-      "PunishLib/4.6.2.24": {
+      "PunishLib/4.6.2.25": {
         "dependencies": {
-          "ECommons": "4.6.2.24"
+          "ECommons": "4.6.2.25"
         },
         "runtime": {
           "PunishLib.dll": {
-            "assemblyVersion": "4.6.2.24",
-            "fileVersion": "4.6.2.24"
+            "assemblyVersion": "4.6.2.25",
+            "fileVersion": "4.6.2.25"
           }
         }
       }
     }
   },
   "libraries": {
-    "AutoRetainer/4.6.2.24": {
+    "AutoRetainer/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -219,37 +219,37 @@
       "path": "notificationmasterapi/1.0.0.1",
       "hashPath": "notificationmasterapi.1.0.0.1.nupkg.sha512"
     },
-    "AutoRetainerAPI/4.6.2.24": {
+    "AutoRetainerAPI/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "ECommons/4.6.2.24": {
+    "ECommons/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "ECommons.IPC/4.6.2.24": {
+    "ECommons.IPC/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "NightmareUI/4.6.2.24": {
+    "NightmareUI/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "NightmareUI.OtterGuiWrapper/4.6.2.24": {
+    "NightmareUI.OtterGuiWrapper/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "OtterGui/4.6.2.24": {
+    "OtterGui/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "PunishLib/4.6.2.24": {
+    "PunishLib/4.6.2.25": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
