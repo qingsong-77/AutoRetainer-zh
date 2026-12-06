@@ -2,6 +2,7 @@ using AutoRetainer.Modules.Voyage;
 using AutoRetainer.Scheduler.Tasks;
 using ECommons.Automation;
 using ECommons.Automation.UIInput;
+using ECommons.IPC.Subscribers.AutoRetainer;
 using ECommons.Throttlers;
 using ECommons.UIHelpers.AddonMasterImplementations;
 using FFXIVClientStructs.FFXIV.Client.UI.Agent;
@@ -172,18 +173,28 @@ internal static unsafe class BailoutManager
     {
         if(EzThrottler.Throttle("CheckPluginStates"))
         {
-            if(WrathCombo.Available && WrathCombo.GetAutoRotationState())
+            bool[] plugins = [
+                WrathCombo.Available && WrathCombo.GetAutoRotationState(),
+                BossMod.Available && BossMod.Presets_GetActiveList().Count > 0,
+                Questionable.Available && Questionable.IsRunning()];
+            if(plugins.Any(x => x))
+            {
+                //PluginLog.Debug($"Before: {plugins.Print()}");
+                S.EzIPCManager.IPC_PluginState.OnBeforePluginDisable(plugins);
+                //PluginLog.Debug($"After: {plugins.Print()}");
+            }
+            if(plugins[(int)ActivePlugin.WrathCombo])
             {
                 Svc.Commands.ProcessCommand("/wrath auto off");
                 S.AnomalyWindow.Add("Wrath Combo 的自动循环已开启，AutoRetainer 已将其关闭。");
             }
-            if(BossMod.Available && BossMod.Presets_GetActiveList().Count > 0)
+            if(plugins[(int)ActivePlugin.BossMod])
             {
                 BossMod.Presets_ClearActive();
                 Svc.Commands.ProcessCommand("/vbm ai off");
                 S.AnomalyWindow.Add("Boss Mod 处于启用状态，AutoRetainer 已将其关闭。");
             }
-            if(Questionable.Available && Questionable.IsRunning())
+            if(plugins[(int)ActivePlugin.Questionable])
             {
                 Questionable.Stop(Svc.PluginInterface.InternalName);
                 S.AnomalyWindow.Add("Questionable 处于启用状态，AutoRetainer 已将其关闭。");

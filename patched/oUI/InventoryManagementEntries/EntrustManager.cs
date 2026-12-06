@@ -89,6 +89,9 @@ public class EntrustManager : InventoryManagementBase
             ImGui.Checkbox("仅手动执行", ref selectedPlan.ManualPlan);
             ImGuiEx.HelpMarker("将本方案标记为仅手动执行。仅在手动点击“寄存物品”按钮时处理此方案，绝不自动执行。");
             ImGui.Checkbox("排除保护列表中的物品", ref selectedPlan.ExcludeProtected);
+            ImGuiEx.Checkbox("Make this plan forced", ref selectedPlan.Forced, !selectedPlan.ManualPlan);
+            if(selectedPlan.ManualPlan) selectedPlan.Forced = false;
+            ImGuiEx.HelpMarker("Any forced plan will automatically run on ALL retainers after main plan (if exists). Manual plans can not be made forced.");
             ImGui.Separator();
             ImGuiEx.TreeNodeCollapsingHeader($"寄存分类（已选 {selectedPlan.EntrustCategories.Count} 项）###ecats", () =>
             {
@@ -173,6 +176,15 @@ public class EntrustManager : InventoryManagementBase
                         }
                     }
                 }
+            });
+
+            ImGuiEx.TreeNodeCollapsingHeader($"Blacklist individual items ({selectedPlan.ExcludeItems.Count} selected)###eitems", () =>
+            {
+                ImGuiEx.TextWrapped("These items will be excluded from entrusting, even if they are found among selected categories, items or duplicates.");
+                InventoryManagementCommon.DrawListNew(
+                    itemId => selectedPlan.ExcludeItems.Add(itemId),
+                    itemId => selectedPlan.ExcludeItems.Remove(itemId),
+                    selectedPlan.ExcludeItems);
             });
         }
     }

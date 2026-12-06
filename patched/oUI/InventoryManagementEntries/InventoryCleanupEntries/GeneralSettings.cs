@@ -39,6 +39,9 @@ public class GeneralSettings : InventoryManagementBase
             .Checkbox($"启用右键菜单集成", () => ref InventoryCleanupCommon.SelectedPlan.IMEnableContextMenu)
             .Checkbox($"允许出售/丢弃兵装库中的物品", () => ref InventoryCleanupCommon.SelectedPlan.AllowSellFromArmory)
             .Checkbox("多开模式下将符合条件的物品存入收藏柜", () => ref InventoryCleanupCommon.SelectedPlan.EnableCabinetAutoDelivery, "不在收藏柜中的物品将被存入收藏柜。符合条件的物品同时免于被丢弃、分解、寄存给雇员或交纳给大国防联军（仅在运行多开模式期间）。此功能在多开模式专家交付之前触发。")
+            .Indent()
+            .Checkbox("Only deliver non-gear items", () => ref InventoryCleanupCommon.SelectedPlan.CabinetOnlyNonGear, help:"Items that actually have stats won't be deposited into armoire")
+            .Unindent()
             .Checkbox("多开模式下将符合条件的物品存入幻化柜（需要 Glamour Log 插件）", () => ref InventoryCleanupCommon.SelectedPlan.EnableMirageAutoDelivery)
             .Checkbox($"演示模式", () => ref InventoryCleanupCommon.SelectedPlan.IMDry, "不出售/丢弃物品，仅在聊天栏输出本应出售的物品")
             ;
