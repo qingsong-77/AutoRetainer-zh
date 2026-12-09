@@ -2,7 +2,7 @@
   "Author": "NightmareXIV, kawaii",
   "Name": "AutoRetainer",
   "InternalName": "AutoRetainer",
-  "AssemblyVersion": "4.6.2.31",
+  "AssemblyVersion": "4.6.2.30",
   "Description": "一键收取并重新指派雇员的探险委托，顺带处理部署物、寄存与出售清单。国服简体中文汉化版（源码级汉化，非官方）。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
